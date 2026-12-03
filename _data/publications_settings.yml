@@ -1,0 +1,12 @@
+# Settings for the publications page (/publications/)
+
+# This name is shown in bold in every author list
+highlight_author: "N. Aletras"
+
+# Section headings used when the list is sorted by type (in this order)
+type_labels:
+  journal: "Journal articles"
+  conference: "Conference papers"
+  workshop: "Workshop papers"
+  preprint: "Preprints"
+  thesis: "Thesis"

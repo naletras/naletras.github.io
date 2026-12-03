@@ -1,0 +1,932 @@
+# ---------------------------------------------------------------------------
+# Publications shown on /publications/
+#
+# Newest first. To add a paper, copy a block like the one below to the top:
+#
+# - title: "Paper title"
+#   authors: "A. Author, B. Author and N. Aletras"   # N. Aletras is bolded automatically
+#   year: 2027
+#   venue: "ACL"                                     # as you want it displayed
+#   type: conference          # journal | conference | workshop | preprint | thesis
+#   pdf: "https://aclanthology.org/..."
+#   links:                    # optional extra links (data, code, models, ...)
+#     - label: "code"
+#       url: "https://github.com/..."
+#   award: "Best Paper Award" # optional
+# ---------------------------------------------------------------------------
+
+- title: "Prediction, Behaviorism and Explanation in Legal NLP: Some Deflationary Thoughts"
+  authors: "D. Tsarapatsanis and N. Aletras"
+  year: 2026
+  venue: "EACL Findings"
+  type: conference
+  pdf: "/files/2027_EACL.pdf"
+
+- title: "BusMA: A Bus Communication Substrate for Multi-Agent Systems"
+  authors: "Y. Peng, D. Zhang, X. Wang and N. Aletras"
+  year: 2026
+  venue: "AACL"
+  type: conference
+  pdf: "https://aclanthology.org/2026.aacl-long.31.pdf"
+
+- title: "Think When Unsure: Leveraging Model Confidence to Decide When to Use Chain-of-Thought"
+  authors: "S. Lewis-Lim, X. Tan, Z. Zhao and N. Aletras"
+  year: 2026
+  venue: "AACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2026.findings-aacl.21.pdf"
+
+- title: "MultiHashFormer: Hash-based Generative Language Models"
+  authors: "H. Xue, A. Yamaguchi and N. Aletras"
+  year: 2026
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2026.emnlp-main.1461.pdf"
+
+- title: "When Tokenizers Fail: Byte-Level Chunking for Zero-Shot Transfer to Low-Resource Languages"
+  authors: "S. Kumar, A. Yamaguchi and N. Aletras"
+  year: 2026
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2026.emnlp-main.2139.pdf"
+
+- title: "An Empirical Study on Preference Tuning Generalization and Diversity Under Domain Shift"
+  authors: "C. Karouzos, X. Tan and N. Aletras"
+  year: 2026
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2026.emnlp-main.508.pdf"
+
+- title: "How Much is a Human Right Worth? ECtHR-NPD: A Benchmark for Predicting Non-Pecuniary Damage Awards"
+  authors: "Y. Pu, D. A. Gonzalez-Salzberg, Z. Yuan and N. Aletras"
+  year: 2026
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2026.emnlp-main.1323.pdf"
+
+- title: "Optimal Transport Depth Up-Scaling"
+  authors: "M. Cao, X. Wang and N. Aletras"
+  year: 2026
+  venue: "EMNLP Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2026.findings-emnlp.520.pdf"
+
+- title: "Compliance versus Sensibility: On the Reasoning Controllability in Large Language Models"
+  authors: "X. Tan, M. Valentino, M. Akhter, Y. Zhou, M. Liakata and N. Aletras"
+  year: 2026
+  venue: "EMNLP Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2026.findings-emnlp.1405.pdf"
+
+- title: "Improving Efficiency of Ternary Large Language Models through Pruning"
+  authors: "P. Tropeano, M. Maistro, T. Ruotsalo, C. Lioma and N. Aletras"
+  year: 2026
+  venue: "ClimateNLP Workshop (EMNLP)"
+  type: workshop
+  pdf: "https://aclanthology.org/2026.climatenlp-1.5.pdf"
+
+- title: "StateBridge: Training-free Hidden-state Alignment for Latent Communication in LLM Multi-Agent Systems"
+  authors: "Y. Peng, D. Zhang, X. Wang and N. Aletras"
+  year: 2026
+  venue: "COLM"
+  type: conference
+  pdf: "https://openreview.net/pdf?id=I0f7u57bJ5"
+
+- title: "Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models"
+  authors: "D. Sanchez Villegas, S. Lewis-Lim, N. Aletras and D. Elliott"
+  year: 2026
+  venue: "COLM"
+  type: conference
+  pdf: "https://openreview.net/pdf?id=YV2d7n8uMm"
+
+- title: "Evaluating and Improving Evidence-Grounded Fact-Checking in LLMs via Multi-Round Evidence Ablation"
+  authors: "X. Deng, M. Cao, N. Aletras, X. Wang and M. Stevenson"
+  year: 2026
+  venue: "CIKM"
+  type: conference
+  pdf: "https://dl.acm.org/doi/epdf/10.1145/3799682.3841076"
+
+- title: "On Effectiveness and Efficiency of Agentic Tool-calling and RL Training"
+  authors: "T. Liu, C. Qian, M. Cief, Y. He, D. Dan, N. Aletras and G. Kazai"
+  year: 2026
+  venue: "ICML"
+  type: conference
+  pdf: "https://openreview.net/pdf?id=3oMO1ZQNwT"
+
+- title: "No Shortcuts to Culture: Indonesian Multi-hop Question Answering for Complex Cultural Understanding"
+  authors: "V. A. Permadi, X. Tan, N. Moosavi and N. Aletras"
+  year: 2026
+  venue: "TACL"
+  type: journal
+  pdf: "https://aclanthology.org/2026.tacl-1.56.pdf"
+
+- title: "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates"
+  authors: "A. Yamaguchi, T. Morishita, A. Villavicencio and N. Aletras"
+  year: 2026
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2026.acl-long.865.pdf"
+
+- title: "Enhancing Linguistic Competence of Language Models through Pre-training with Language Learning Tasks"
+  authors: "A. Yamaguchi, M. Mi and N. Aletras"
+  year: 2026
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2026.acl-short.27.pdf"
+
+- title: "Fundamental Reasoning Paradigms Induce Out-of-Domain Generalization in Language Models"
+  authors: "M. Cao, X. Tan, M. Akhter, M. Valentino, M. Liakata, X. Wang and N. Aletras"
+  year: 2026
+  venue: "ACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2026.findings-acl.1653/"
+
+- title: "Compressing Language Models for Specialized Domains"
+  authors: "M. Williams, G. Chrysostomou, V. Jeronymo and N. Aletras"
+  year: 2026
+  venue: "EACL"
+  type: conference
+  pdf: "https://aclanthology.org/2026.eacl-long.347.pdf"
+
+- title: "PATCH: Mitigating PII Leakage in Language Models with Privacy-Aware Targeted Circuit PatcHing"
+  authors: "A. Hughes, V. Duddu, N. Asokan, N. Aletras and N. Ma"
+  year: 2026
+  venue: "EACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2026.findings-eacl.271.pdf"
+
+- title: "Deconstructing Attention: Investigating Design Principles for Effective Language Modeling"
+  authors: "H. Xue, N. S. Moosavi and N. Aletras"
+  year: 2025
+  venue: "AACL"
+  type: conference
+  pdf: "https://aclanthology.org/2025.ijcnlp-long.40.pdf"
+
+- title: "Fine-Tuning on Noisy Instructions: Effects on Generalization and Performance"
+  authors: "A. Alajrami, X. Tan and N. Aletras"
+  year: 2025
+  venue: "AACL"
+  type: conference
+  pdf: "https://aclanthology.org/2025.ijcnlp-long.41.pdf"
+
+- title: "How Can We Effectively Expand the Vocabulary of LLMs with 0.01GB of Target Language Text?"
+  authors: "A. Yamaguchi, A. Villavicencio and N. Aletras"
+  year: 2025
+  venue: "CL"
+  type: journal
+  pdf: "https://direct.mit.edu/coli/article-pdf/52/1/295/2567977/coli.a.581.pdf"
+
+- title: "Adapting Chat Language Models Using Only Target Unlabeled Language Data"
+  authors: "A. Yamaguchi, T. Morishita, A. Villavicencio and N. Aletras"
+  year: 2025
+  venue: "TMLR"
+  type: journal
+  pdf: "https://openreview.net/pdf?id=6IdoIKowfe"
+
+- title: "Analysing Chain of Thought Dynamics: Active Guidance or Unfaithful Post-hoc Rationalisation?"
+  authors: "S. Lewis-Lim, X. Tan, Z. Zhao and N. Aletras"
+  year: 2025
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2025.emnlp-main.1516.pdf"
+
+- title: "Enhancing Logical Reasoning in Language Models via Symbolically-Guided Monte Carlo Process Supervision"
+  authors: "X. Tan, M. Valentino, M. Akhter, M. Liakata and N. Aletras"
+  year: 2025
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2025.emnlp-main.1624.pdf"
+
+- title: "How Private are Language Models in Abstractive Summarization?"
+  authors: "A. Hughes, N. Aletras and N. Ma"
+  year: 2025
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2025.emnlp-main.1531.pdf"
+
+- title: "GreekBarBench: A Challenging Benchmark for Free-Text Legal Reasoning and Citations"
+  authors: "O. Chlapanis, D. Galanis, N. Aletras and I Androutsopoulos"
+  year: 2025
+  venue: "EMNLP Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2025.findings-emnlp.1368.pdf"
+
+- title: "Bridging the Gap: From Ad-hoc to Proactive Search in Conversations"
+  authors: "C. Meng, F. Tonolini, F. Mo, N. Aletras, E. Yilmaz and G. Kazai"
+  year: 2025
+  venue: "SIGIR"
+  type: conference
+  pdf: "https://dl.acm.org/doi/pdf/10.1145/3726302.3729915"
+
+- title: "Self-calibration for Language Model Quantization and Pruning"
+  authors: "M. Williams, G. Chrysostomou and N. Aletras"
+  year: 2025
+  venue: "NAACL"
+  type: conference
+  pdf: "https://aclanthology.org/2025.naacl-long.509.pdf"
+
+- title: "Vocabulary-level Memory Efficiency for Language Model Fine-tuning"
+  authors: "M. Williams and N. Aletras"
+  year: 2025
+  venue: "Representation Learning for NLP Workshop (NAACL)"
+  type: workshop
+  pdf: "https://aclanthology.org/2025.repl4nlp-1.14.pdf"
+
+- title: "A comprehensive survey of self-evolving ai agents: A new paradigm bridging foundation models and lifelong agentic systems"
+  authors: "J. Fang, Y. Peng, X. Zhang, Y. Wang, X. Yi, G. Zhang, Y. Xu, B. Wu, S. Liu, Z. Li, Z. Ren, N. Aletras, X. Wang, H. Zhou and Z. Meng"
+  year: 2025
+  venue: "arXiv"
+  type: preprint
+  pdf: "https://arxiv.org/pdf/2508.07407"
+
+- title: "Enhancing Data Quality through Simple De-duplication: Navigating Responsible Computational Social Science Research"
+  authors: "Y. Mu, M. Jin, X. Song and N. Aletras"
+  year: 2024
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2024.emnlp-main.694.pdf"
+
+- title: "An Empirical Study on Cross-lingual Vocabulary Adaptation for Efficient Language Model Inference"
+  authors: "A. Yamaguchi, A. Villavicencio and N. Aletras"
+  year: 2024
+  venue: "EMNLP Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2024.findings-emnlp.396.pdf"
+
+- title: "Investigating Hallucinations in Pruned Large Language Models for Abstractive Summarization"
+  authors: "G. Chrysostomou, Z. Zhao, M. Williams and N. Aletras"
+  year: 2024
+  venue: "TACL"
+  type: journal
+  pdf: "https://aclanthology.org/2024.tacl-1.64.pdf"
+
+- title: "On the Impact of Calibration Data in Post-training Quantization and Pruning"
+  authors: "M. Williams and N. Aletras"
+  year: 2024
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2024.acl-long.544.pdf"
+
+- title: "Bayesian Prompt Ensembles: Model Uncertainty Estimation for Black-Box Large Language Models"
+  authors: "F. Tonolini, N. Aletras, J. Massiah and G. Kazai"
+  year: 2024
+  venue: "ACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2024.findings-acl.728.pdf"
+
+- title: "Comparing Explanation Faithfulness between Multilingual and Monolingual Fine-tuned Language Models"
+  authors: "Z. Zhao and N. Aletras"
+  year: 2024
+  venue: "NAACL"
+  type: conference
+  pdf: "https://aclanthology.org/2024.naacl-long.178.pdf"
+
+- title: "Who is bragging more online? A large scale analysis of bragging in social media"
+  authors: "M. Jin, D. Preoţiuc-Pietro, A. S. Doğruöz and N. Aletras"
+  year: 2024
+  venue: "LREC-COLING"
+  type: conference
+  pdf: "https://aclanthology.org/2024.lrec-main.1529.pdf"
+
+- title: "Examining the Limitations of Computational Rumor Detection Models Trained on Static Datasets"
+  authors: "Y. Mu, X. Song K. Bontcheva and N. Aletras"
+  year: 2024
+  venue: "LREC-COLING"
+  type: conference
+  pdf: "https://aclanthology.org/2024.lrec-main.595.pdf"
+
+- title: "Navigating Prompt Complexity for Zero-Shot Classification: A Study of Large Language Models in Computational Social Science"
+  authors: "Y. Mu, B. P. Wu, W. Thorne, A. Robinson, N. Aletras, C. Scarton, K. Bontcheva and X. Song"
+  year: 2024
+  venue: "LREC-COLING"
+  type: conference
+  pdf: "https://aclanthology.org/2024.lrec-main.1055.pdf"
+
+- title: "RISE: Robust Early-exiting Internal Classifiers for Suicide Risk Evaluation"
+  authors: "R. Soun, A. Neerkaje, R. Sawhney, N. Aletras and P. Nakov"
+  year: 2024
+  venue: "LREC-COLING"
+  type: conference
+  pdf: "https://aclanthology.org/2024.lrec-main.1232.pdf"
+
+- title: "Improving Multimodal Classification of Social Media Posts by Leveraging Image-Text Auxiliary tasks"
+  authors: "D. Sanchez Villegas, D. Preoţiuc-Pietro and N. Aletras"
+  year: 2024
+  venue: "EACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2024.findings-eacl.76.pdf"
+
+- title: "Predicting and Analyzing the Popularity of False Rumors in Weibo"
+  authors: "Y. Mu, P. Niu, K. Bontcheva and N. Aletras"
+  year: 2024
+  venue: "Expert Systems with Applications"
+  type: journal
+  pdf: "https://www.sciencedirect.com/science/article/pii/S0957417423032931/pdfft?md5=e64ee6f9c440aa94b8f800c9bf692b43&pid=1-s2.0-S0957417423032931-main.pdf"
+
+- title: "Understanding the Role of Input Token Characters in Language Models: How Does Information Loss Affect Performance?"
+  authors: "A. Alajrami, K. Margatina and N. Aletras"
+  year: 2023
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2023.emnlp-main.563.pdf"
+
+- title: "Regulation and NLP (RegNLP): Taming Large Language Models"
+  authors: "C. Goanta, N. Aletras, I. Chalkidis, S. Ranchordás, G. Spanakis"
+  year: 2023
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2023.emnlp-main.539.pdf"
+
+- title: "Pit One Against Many: Leveraging Attention-head Embeddings for Parameter-efficient Multi-head Attention"
+  authors: "H. Xue and N. Aletras"
+  year: 2023
+  venue: "EMNLP Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2023.findings-emnlp.695.pdf"
+
+- title: "Active Learning Principles for In-Context Learning with Large Language Models"
+  authors: "K. Margatina, T. Schick, N. Aletras, J. Dwivedi-Yu"
+  year: 2023
+  venue: "EMNLP Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2023.findings-emnlp.334.pdf"
+
+- title: "A Multimodal Analysis of Influencer Content on Twitter"
+  authors: "D. Sanchez Villegas, C. Goanta and N. Aletras"
+  year: 2023
+  venue: "AACL"
+  type: conference
+  award: "Area Chair Award: Society and NLP"
+  pdf: "https://aclanthology.org/2023.ijcnlp-main.15.pdf"
+
+- title: "We Need to Talk About Classification Evaluation Metrics in NLP"
+  authors: "P. Vickers, L. Barrault, E. Monti and N. Aletras"
+  year: 2023
+  venue: "AACL"
+  type: conference
+  pdf: "https://aclanthology.org/2023.ijcnlp-main.33.pdf"
+
+- title: "Incorporating Attribution Importance for Improving Faithfulness Metrics"
+  authors: "Z. Zhao and N. Aletras"
+  year: 2023
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2023.acl-long.261.pdf"
+
+- title: "Trading Syntax Trees for Wordpieces: Target-oriented Opinion Words Extraction with Wordpieces and Aspect Enhancement"
+  authors: "S. Mensah, K. Sun and N. Aletras"
+  year: 2023
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2023.acl-short.86.pdf"
+
+- title: "Schema-guided User Satisfaction Modeling for Task-oriented Dialogues"
+  authors: "Y. Feng, Y. Jiao, A. Prasad, N. Aletras, E. Yilmaz and G. Kazai"
+  year: 2023
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2023.acl-long.116.pdf"
+
+- title: "On the Limitations of Simulating Active Learning"
+  authors: "K. Margatina and N. Aletras"
+  year: 2023
+  venue: "ACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2023.findings-acl.269.pdf"
+
+- title: "Rethinking Semi-supervised Learning with Language Models"
+  authors: "Z. Shi, F. Tonolini, N. Aletras, E. Yilmaz, G. Kazai and Y. Jiao"
+  year: 2023
+  venue: "ACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2023.findings-acl.347.pdf"
+
+- title: "Robust Weak Supervision with Variational Auto-Encoders"
+  authors: "F. Tonolini, N. Aletras, Y. Jiao and G. Kazai"
+  year: 2023
+  venue: "ICML"
+  type: conference
+  pdf: "https://proceedings.mlr.press/v202/tonolini23a/tonolini23a.pdf"
+
+- title: "Is there a permanent campaign for online political advertising? Investigating partisan and non-party campaign activity in the UK between 2018-2021"
+  authors: "K. Dommett, S. Mensah, J. Zhu, T. Stafford and N. Aletras"
+  year: 2023
+  venue: "Journal of Political Marketing"
+  type: journal
+  pdf: "https://www.tandfonline.com/doi/epdf/10.1080/15377857.2023.2175102?needAccess=true&role=button"
+
+- title: "Self-training through Classifier Disagreement for Cross-Domain Opinion Target Extraction"
+  authors: "K. Sun, R. Zhang, S. Mensah, N. Aletras, Y. Mao and X. Liu"
+  year: 2023
+  venue: "WWW"
+  type: conference
+  pdf: "https://arxiv.org/pdf/2302.14719.pdf"
+
+- title: "It's about Time: Rethinking Evaluation on Rumor Detection Benchmarks using Chronological Splits"
+  authors: "Y. Mu, K. Bontcheva and N. Aletras"
+  year: 2023
+  venue: "EACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2023.findings-eacl.55.pdf"
+
+- title: "HashFormers: Towards Vocabulary-independent Pre-trained Transformers"
+  authors: "H. Xue and N. Aletras"
+  year: 2022
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2022.emnlp-main.536.pdf"
+
+- title: "On the Impact of Temporal Concept Drift on Model Explanations"
+  authors: "Z. Zhao, G. Chrysostomou, K. Bontcheva and N. Aletras"
+  year: 2022
+  venue: "EMNLP Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2022.findings-emnlp.298.pdf"
+
+- title: "A Hierarchical N-Gram Framework for Zero-Shot Link Prediction"
+  authors: "M. Li, J. Chen, S. Mensah, N. Aletras, X. Yang and Y. Ye"
+  year: 2022
+  venue: "EMNLP Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2022.findings-emnlp.184.pdf"
+
+- title: "Improving Graph-Based Text Representations with Character and Word Level N-grams"
+  authors: "W. Li and N. Aletras"
+  year: 2022
+  venue: "AACL"
+  type: conference
+  pdf: "https://aclanthology.org/2022.aacl-short.29.pdf"
+
+- title: "Domain Classification-based Source-specific Term Penalization for Domain Adaptation in Hate-speech Detection"
+  authors: "T. Bose, N. Aletras, I. Illina and D. Fohr"
+  year: 2022
+  venue: "COLING"
+  type: conference
+  pdf: "https://aclanthology.org/2022.coling-1.578.pdf"
+
+- title: "Combining Humor and Sarcasm for Improving Political Parody Detection"
+  authors: "X. Ao, D. Sanchez Villegas, D. Preoţiuc-Pietro and N. Aletras"
+  year: 2022
+  venue: "NAACL"
+  type: conference
+  pdf: "https://aclanthology.org/2022.naacl-main.131.pdf"
+
+- title: "Towards Suicide Ideation Detection Through Online Conversational Context"
+  authors: "R. Sawhney, S. Agarwal, A. T. Neerkaje, N. Aletras, P. Nakov and L. Flek"
+  year: 2022
+  venue: "SIGIR"
+  type: conference
+  pdf: "https://dl.acm.org/doi/pdf/10.1145/3477495.3532068"
+
+- title: "Identifying and Characterizing Active Citizens who Refute Misinformation in Social Media"
+  authors: "Y. Mu, P. Niu and N. Aletras"
+  year: 2022
+  venue: "ACM WebSci"
+  type: conference
+  pdf: "https://arxiv.org/pdf/2204.10080v1.pdf"
+
+- title: "Node-Feature Convolution for Graph Convolutional Networks"
+  authors: "L. Zhang, H. Song, N. Aletras and H. Lu"
+  year: 2022
+  venue: "Pattern Recognition"
+  type: journal
+  pdf: "https://www.sciencedirect.com/science/article/pii/S003132032200142X/pdfft?md5=cc24aa8dd2af220793071c55cfcb125a&pid=1-s2.0-S003132032200142X-main.pdf"
+
+- title: "Automatic Identification and Classification of Bragging in Social Media"
+  authors: "M. Jin, D. Preoţiuc-Pietro, A. S. Doğruöz and N. Aletras"
+  year: 2022
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2022.acl-long.273.pdf"
+
+- title: "An Empirical Study on Explanations in Out-of-Domain Settings"
+  authors: "G. Chrysostomou and N. Aletras"
+  year: 2022
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2022.acl-long.477.pdf"
+
+- title: "On the Importance of Effectively Adapting Pretrained Language Models for Active Learning"
+  authors: "K. Margatina, L. Barrault and N. Aletras"
+  year: 2022
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2022.acl-short.93.pdf"
+
+- title: "How does the pre-training objective affect what large language models learn about linguistic properties?"
+  authors: "A. Alajrami and N. Aletras"
+  year: 2022
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2022.acl-short.16.pdf"
+
+- title: "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English"
+  authors: "I. Chalkidis, A. Jana, D. Hartung, M. Bommarito, I. Androutsopoulos, D. M. Katz and N. Aletras"
+  year: 2022
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2022.acl-long.297.pdf"
+
+- title: "Translation Error Detection as Rationale Extraction"
+  authors: "M. Fomicheva, L. Specia and N. Aletras"
+  year: 2022
+  venue: "ACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2022.findings-acl.327.pdf"
+
+- title: "Dynamically Refined Regularization for Improving Cross-corpora Hate Speech Detection"
+  authors: "T. Bose, N. Aletras, I. Illina and D. Fohr"
+  year: 2022
+  venue: "ACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2022.findings-acl.32.pdf"
+
+- title: "Flexible Instance-specific Rationalization of NLP Models"
+  authors: "G. Chrysostomou and N. Aletras"
+  year: 2022
+  venue: "AAAI"
+  type: conference
+  pdf: "https://arxiv.org/pdf/2104.08219.pdf"
+
+- title: "Active Learning by Acquiring Contrastive Examples"
+  authors: "K. Margatina, G. Vernikos, L. Barrault and N. Aletras"
+  year: 2021
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2021.emnlp-main.51.pdf"
+
+- title: "Point-of-Interest Type Prediction using Text and Images"
+  authors: "D. Sanchez Villegas and N. Aletras"
+  year: 2021
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2021.emnlp-main.614.pdf"
+
+- title: "Enjoy the Salience: Towards Better Transformer-based Faithful Explanations with Word Salience"
+  authors: "G. Chrysostomou and N. Aletras"
+  year: 2021
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2021.emnlp-main.645.pdf"
+
+- title: "An Empirical Study on Leveraging Position Embeddings for Target-oriented Opinion Words Extraction"
+  authors: "S. Mensah, K. Sun and N. Aletras"
+  year: 2021
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2021.emnlp-main.722.pdf"
+
+- title: "Frustratingly Simple Pretraining Alternatives to Masked Language Modeling"
+  authors: "A. Yamaguchi, G. Chrysostomou, K. Margatina and N. Aletras"
+  year: 2021
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2021.emnlp-main.249.pdf"
+
+- title: "Improving the Faithfulness of Attention-based Explanations with Task-specific Information for Text Classification"
+  authors: "G. Chrysostomou and N. Aletras"
+  year: 2021
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2021.acl-long.40.pdf"
+
+- title: "In Factuality: Efficient Integration of Relevant Facts for Visual Question Answering"
+  authors: "P. Vickers, N. Aletras, E. Monti and L. Barrault"
+  year: 2021
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2021.acl-short.60.pdf"
+
+- title: "On the Ethical Limits of Natural Language Processing on Legal Text"
+  authors: "D. Tsarapatsanis and N. Aletras"
+  year: 2021
+  venue: "ACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2021.findings-acl.314.pdf"
+
+- title: "Analyzing Online Political Advertisements"
+  authors: "D. Sanchez Villegas, S. Mokaram and N. Aletras"
+  year: 2021
+  venue: "ACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2021.findings-acl.321.pdf"
+
+- title: "Knowledge Distillation for Quality Estimation"
+  authors: "A. Gajbhiye, M. Fomicheva, F. Alva-Manchego, F. Blain, A. Obamuyide, N. Aletras and L. Specia"
+  year: 2021
+  venue: "ACL Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2021.findings-acl.452.pdf"
+
+- title: "Modeling the Severity of Complaints in Social Media"
+  authors: "M. Jin and N. Aletras"
+  year: 2021
+  venue: "NAACL"
+  type: conference
+  pdf: "https://aclanthology.org/2021.naacl-main.180.pdf"
+
+- title: "Paragraph-level Rationale Extraction through Regularization: A case study on European Court of Human Rights Cases"
+  authors: "I. Chalkidis, M. Fregadiotis, D. Tsarapatsanis, N. Aletras, I. Androutsopoulos and P. Malakatsiotis"
+  year: 2021
+  venue: "NAACL"
+  type: conference
+  pdf: "https://aclanthology.org/2021.naacl-main.22.pdf"
+
+- title: "Unsupervised Quality Estimation for Neural Machine Translation"
+  authors: "M. Fomicheva, S. Sun, L. Yankovskaya, F. Blain, F. Guzman, M. Fishel, N. Aletras, V. Chaudhary and L. Specia"
+  year: 2020
+  venue: "TACL"
+  type: journal
+  pdf: "https://www.mitpressjournals.org/doi/pdf/10.1162/tacl_a_00330"
+
+- title: "Complaint Identification in Social Media with Transformer Networks"
+  authors: "M. Jin and N. Aletras"
+  year: 2020
+  venue: "COLING"
+  type: conference
+  pdf: "https://aclanthology.org/2020.coling-main.157.pdf"
+
+- title: "An Empirical Study on Large-Scale Multi-Label Text Classification including Few and Zero-Shot Labels"
+  authors: "I. Chalkidis, M. Fregadiotis, S. Kotitsas, P. Malakatsiotis, N. Aletras and I. Androutsopoulos"
+  year: 2020
+  venue: "EMNLP"
+  type: conference
+  pdf: "https://aclanthology.org/2020.emnlp-main.607.pdf"
+
+- title: "LEGAL-BERT: The Muppets straight out of Law School"
+  authors: "I. Chalkidis, M. Fregadiotis, P. Malakatsiotis, N. Aletras and I. Androutsopoulos"
+  year: 2020
+  venue: "EMNLP Findings"
+  type: conference
+  pdf: "https://aclanthology.org/2020.findings-emnlp.261.pdf"
+  links:
+    - label: "pre-trained models"
+      url: "https://huggingface.co/nlpaueb"
+
+- title: "Point-of-Interest Type Inference from Social Media Text"
+  authors: "D. Sanchez Villegas, D. Preoţiuc-Pietro and N. Aletras"
+  year: 2020
+  venue: "AACL"
+  type: conference
+  pdf: "https://aclanthology.org/2020.aacl-main.80.pdf"
+
+- title: "Analyzing Political Parody in Social Media"
+  authors: "A. Maronikolakis, D. Sanchez Villegas, D. Preoţiuc-Pietro and N. Aletras"
+  year: 2020
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/2020.acl-main.403.pdf"
+  links:
+    - label: "data"
+      url: "https://archive.org/details/parody_data_acl20"
+
+- title: "Automatic Generation of Topic Labels"
+  authors: "A. Alokaili, N. Aletras and M. Stevenson"
+  year: 2020
+  venue: "SIGIR"
+  type: conference
+  pdf: "https://arxiv.org/ftp/arxiv/papers/2006/2006.00127.pdf"
+  links:
+    - label: "data and code"
+      url: "https://github.com/areejokaili/topic_labelling"
+
+- title: "Identifying Twitter Users who Repost Unreliable News Sources with Linguistic Information"
+  authors: "Y. Mu and N. Aletras"
+  year: 2020
+  venue: "PeerJ Computer Science"
+  type: journal
+  pdf: "https://peerj.com/articles/cs-325.pdf"
+
+- title: "Quality In, Quality Out: Learning from Actual Mistakes"
+  authors: "F. Blain, N. Aletras and L. Specia"
+  year: 2020
+  venue: "EAMT"
+  type: conference
+  pdf: "https://aclanthology.org/2020.eamt-1.16.pdf"
+
+- title: "Journalist-in-the-Loop: Continuous Learning as a Service for Rumour Analysis"
+  authors: "T. Karmakharm, N. Aletras and K. Bontcheva"
+  year: 2019
+  venue: "EMNLP (demo)"
+  type: conference
+  pdf: "https://aclanthology.org/D19-3020.pdf"
+  links:
+    - label: "demo"
+      url: "https://tweetveracity.gate.ac.uk/"
+
+- title: "Neural Legal Judgment Prediction in English"
+  authors: "I. Chalkidis, I. Androutsopoulos and N. Aletras"
+  year: 2019
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/P19-1424"
+
+- title: "Automatically Identifying Complaints in Social Media"
+  authors: "D. Preoţiuc-Pietro, M. Gaman and N. Aletras"
+  year: 2019
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/P19-1495"
+
+- title: "Re-Ranking Words to Improve Interpretability of Automatically Generated Topics"
+  authors: "A. Alokaili, N. Aletras and M. Stevenson"
+  year: 2019
+  venue: "IWCS"
+  type: conference
+  pdf: "https://arxiv.org/pdf/1903.12542.pdf"
+
+- title: "Extreme Multi-Label Legal Text Classification: A case study in EU Legislation"
+  authors: "I. Chalkidis, M. Fregadiotis, P. Malakatsiotis, N. Aletras and I. Androutsopoulos"
+  year: 2019
+  venue: "Natural Legal Language Processing Workshop (NAACL)"
+  type: workshop
+  pdf: "https://aclanthology.org/W19-2209"
+
+- title: "Nowcasting the Stance of Social Media Users in a Sudden Vote: The Case of the Greek Referendum"
+  authors: "A. Tsakalidis, N. Aletras, M. Liakata and A. Cristea"
+  year: 2018
+  venue: "ACM CIKM"
+  type: conference
+  pdf: "https://arxiv.org/pdf/1808.08538.pdf"
+
+- title: "Predicting Twitter User Socioeconomic Attributes with Network and Language Information"
+  authors: "N. Aletras,  B. P. Chamberlain"
+  year: 2018
+  venue: "ACM HyperText"
+  type: conference
+  pdf: "https://arxiv.org/pdf/1804.04095.pdf"
+
+- title: "Multimodal Topic Labelling"
+  authors: "I. Soroduc, J. H. Lau, N. Aletras,  T. Baldwin "
+  year: 2017
+  venue: "EACL"
+  type: conference
+  pdf: "https://aclanthology.org/E17-2111.pdf"
+
+- title: "Labeling Topics with Images using Neural Networks"
+  authors: "N. Aletras and A. Mittal"
+  year: 2017
+  venue: "ECIR"
+  type: conference
+  pdf: "https://arxiv.org/pdf/1608.00470v2.pdf"
+
+- title: "Evaluating Topic Representations for Exploring Document Collections"
+  authors: "N. Aletras, T. Baldwin, J. H. Lau and M. Stevenson"
+  year: 2017
+  venue: "JASIST"
+  type: journal
+  pdf: "http://onlinelibrary.wiley.com/doi/10.1002/asi.23574/epdf"
+
+- title: "Predicting Judicial Decisions of the European Court of Human Rights: A Natural Language Processing Perspective"
+  authors: "N. Aletras, D. Tsarapatsanis, D. Preoţiuc-Pietro and V. Lampos"
+  year: 2016
+  venue: "PeerJ Computer Science"
+  type: journal
+  pdf: "https://peerj.com/articles/cs-93.pdf"
+  links:
+    - label: "html"
+      url: "https://peerj.com/articles/cs-93/"
+    - label: "data"
+      url: "https://figshare.com/s/6f7d9e7c375ff0822564"
+
+- title: "Why are these similar? Investigating item similarity types in a large Digital Library"
+  authors: "A. Gonzalez-Agirre, G. Rigau, E. Agirre, N. Aletras and M. Stevenson"
+  year: 2016
+  venue: "JASIST"
+  type: journal
+  pdf: "http://onlinelibrary.wiley.com/doi/10.1002/asi.23482/epdf"
+
+- title: "Inferring the Socioeconomic Status of Social Media Users based on Behaviour and Language"
+  authors: "V. Lampos, N. Aletras, J. K. Geyti, B. Zou, I. J. Cox"
+  year: 2016
+  venue: "ECIR"
+  type: conference
+  pdf: "/files/ecir16.pdf"
+
+- title: "An Analysis of the User Occupational Class through Twitter Content"
+  authors: "D. Preoţiuc-Pietro, V. Lampos and N. Aletras"
+  year: 2015
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/P15-1169.pdf"
+
+- title: "Studying User Income through Language, Behaviour and Affect in Social Media"
+  authors: "D. Preoţiuc-Pietro, S. Volkova, V. Lampos, Y. Bachrach, N. Aletras"
+  year: 2015
+  venue: "PLOS ONE"
+  type: journal
+  pdf: "http://www.plosone.org/article/fetchObject.action?uri=info:doi/10.1371/journal.pone.0138717&representation=PDF"
+  links:
+    - label: "data"
+      url: "http://figshare.com/articles/Twitter_User_Income_Dataset/1515997"
+
+- title: "TM 2015 -- Topic Models: Post-Processing and Applications Workshop"
+  authors: "N. Aletras, J. H. Lau, T. Baldwin, M. Stevenson"
+  year: 2015
+  venue: "ACM CIKM"
+  type: conference
+  pdf: "/files/tm_cikm15.pdf"
+
+- title: "A Hybrid Distributional and Knowledge-based Model of Lexical Semantics"
+  authors: "N. Aletras and M. Stevenson"
+  year: 2015
+  venue: "*SEM"
+  type: conference
+  pdf: "https://aclanthology.org/S15-1003.pdf"
+
+- title: "Representing Topics Labels for Exploring Digital Libraries"
+  authors: "N. Aletras, T. Baldwin, J. H. Lau and M. Stevenson"
+  year: 2014
+  venue: "IEEE/ACM JCDL"
+  type: conference
+  pdf: "/files/dl20140_submission_100.pdf"
+
+- title: "Labelling Topics using Unsupervised Graph-based Methods"
+  authors: "N. Aletras and M. Stevenson"
+  year: 2014
+  venue: "ACL"
+  type: conference
+  pdf: "https://aclanthology.org/P14-2103.pdf"
+
+- title: "Predicting and Characterising User Impact on Twitter"
+  authors: "V. Lampos, N. Aletras, D. Preoţiuc-Pietro and T. Cohn"
+  year: 2014
+  venue: "EACL"
+  type: conference
+  pdf: "https://aclanthology.org/E14-1043.pdf"
+
+- title: "Measuring the Similarity between Automatically Generated Topics"
+  authors: "N. Aletras and M. Stevenson"
+  year: 2014
+  venue: "EACL"
+  type: conference
+  pdf: "https://aclanthology.org/E14-4005.pdf"
+  links:
+    - label: "data"
+      url: "/files/topicSim.zip"
+
+- title: "Interpreting Document Collections with Topic Models"
+  authors: "N. Aletras"
+  year: 2014
+  venue: "PhD Thesis, University of Sheffield"
+  type: thesis
+  pdf: "https://etheses.whiterose.ac.uk/7484/1/Thesis.pdf"
+
+- title: "Representing Topics Using Images"
+  authors: "N. Aletras and M. Stevenson"
+  year: 2013
+  venue: "NAACL-HLT"
+  type: conference
+  pdf: "https://aclanthology.org/N13-1016.pdf"
+
+- title: "Evaluating Topic Coherence Using Distributional Semantics"
+  authors: "N. Aletras and M. Stevenson"
+  year: 2013
+  venue: "IWCS"
+  type: conference
+  pdf: "https://aclanthology.org/W13-0102.pdf"
+  links:
+    - label: "data"
+      url: "/files/TopicCoherence300.tar.gz"
+
+- title: "UBC UOS-TYPED: Regression for typed-similarity"
+  authors: "E. Agirre, N. Aletras, A. Gonzalez-Agirre, G. Rigau, M. Stevenson"
+  year: 2013
+  venue: "*SEM"
+  type: conference
+  pdf: "https://aclanthology.org/S13-1018.pdf"
+
+- title: "PATHS: A System for Accessing Cultural Heritage Collections"
+  authors: "E. Agirre, N. Aletras, P. Clough, S. Fernando, P. Goodale, M. Hall, A. Soroa, M. Stevenson"
+  year: 2013
+  venue: "ACL (demo)"
+  type: conference
+  pdf: "https://aclanthology.org/P13-4026.pdf"
+
+- title: "Computing Similarity between Items in a Digital Library of Cultural Heritage"
+  authors: "N. Aletras, M. Stevenson and P. Clough"
+  year: 2012
+  venue: "ACM JOCCH"
+  type: journal
+  pdf: "https://dl.acm.org/authorize?6886895"
+
+- title: "PATHS - Exploring Digital Cultural Heritage Spaces"
+  authors: "M. Hall, E. Agirre, N. Aletras, R. Bergheim, K. Chandrinos, P. Clough, S. Fernando, K. Fernie, P. Goodale, J. Griffiths, O. Lopez de Lacalle, A. de Polo, A. Soroa and M. Stevenson"
+  year: 2012
+  venue: "TPDL (demo)"
+  type: conference
+  pdf: "https://link.springer.com/content/pdf/10.1007%2F978-3-642-33290-6_59.pdf"
+
+- title: "Computing similarity between cultural heritage items using multimodal features"
+  authors: "N. Aletras and M. Stevenson"
+  year: 2012
+  venue: "LaTeCH Workshop (ACL)"
+  type: workshop
+  pdf: "https://aclanthology.org/W12-1012.pdf"
+
+- title: "User-Centred Design to Support Exploration and Path Creation in Cultural Heritage Collections"
+  authors: "P. Goodale, P. Clough, N. Ford, M. Hall, M. Stevenson, S. Fernando, N. Aletras, K. Fernie, P. Archer and A. de Polo"
+  year: 2012
+  venue: "EuroHCIR2012 Workshop"
+  type: workshop
+  pdf: "/files/goodaleetal2012.pdf"

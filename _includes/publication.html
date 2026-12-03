@@ -1,0 +1,17 @@
+{% comment %}
+  Renders one publication. Expects `pub` (an entry from _data/publications.yml).
+{% endcomment %}
+{%- assign me = site.data.publications_settings.highlight_author | default: "N. Aletras" -%}
+{%- assign me_html = '<strong class="pub__me">' | append: me | append: '</strong>' -%}
+<li class="pub" data-year="{{ pub.year }}" data-type="{{ pub.type }}">
+  <span class="pub__authors">{{ pub.authors | replace: me, me_html }}</span>
+  <span class="pub__year">({{ pub.year }}).</span>
+  {%- assign last = pub.title | strip | slice: -1 %}
+  <cite class="pub__title">{{ pub.title }}{% unless last == "?" or last == "!" or last == "." %}.{% endunless %}</cite>
+  <span class="pub__venue">{{ pub.venue }}</span>
+  {%- if pub.award %} <span class="pub__award"><span aria-hidden="true">🏆</span> {{ pub.award }}</span>{% endif %}
+  <span class="pub__links">
+    {%- if pub.pdf %} <a href="{{ pub.pdf }}">pdf</a>{% endif -%}
+    {%- for l in pub.links %} <a href="{{ l.url }}">{{ l.label }}</a>{% endfor -%}
+  </span>
+</li>

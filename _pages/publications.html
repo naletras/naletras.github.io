@@ -1,0 +1,70 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+description: "Publications by Nikos Aletras on natural language processing: language modelling, interpretability, legal NLP and computational social science."
+author_profile: true
+---
+
+{% include base_path %}
+{% comment %}
+  The list is generated from _data/publications.yml. Edit that file to add or change papers.
+{% endcomment %}
+
+{%- assign pubs = site.data.publications -%}
+{%- assign years = pubs | group_by: "year" | sort: "name" | reverse -%}
+
+<p class="pub-profiles">
+  Also on
+  <a href="{{ site.author.googlescholar }}">Google Scholar</a> ·
+  <a href="{{ site.author.dblp }}">DBLP</a> ·
+  <a href="{{ site.author.acl_anthology }}">ACL Anthology</a>
+</p>
+
+<div class="pub-toolbar" id="pub-toolbar" hidden>
+  <span class="pub-toolbar__label" id="pub-sort-label">Sort by</span>
+  <div class="pub-toolbar__group" role="group" aria-labelledby="pub-sort-label">
+    <button type="button" class="pub-toolbar__btn" data-sort="year" aria-pressed="true">Year</button>
+    <button type="button" class="pub-toolbar__btn" data-sort="type" aria-pressed="false">Type</button>
+  </div>
+  <span class="pub-toolbar__count">{{ pubs | size }} publications</span>
+</div>
+
+<!-- ============ Grouped by year ============ -->
+<div class="pub-view" id="pub-by-year" data-view="year">
+  <nav class="pub-jump" aria-label="Jump to year">
+    {%- for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor -%}
+  </nav>
+  {% for y in years %}
+  <section class="pub-group" aria-labelledby="y{{ y.name }}">
+    <h2 class="pub-group__title" id="y{{ y.name }}">{{ y.name }} <span class="pub-group__count">{{ y.items | size }}</span></h2>
+    <ul class="pub-list">
+      {%- for pub in y.items %}{% include publication.html %}{% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
+
+<!-- ============ Grouped by type ============ -->
+<div class="pub-view" id="pub-by-type" data-view="type" hidden>
+  {%- assign type_order = "journal,conference,workshop,preprint,thesis" | split: "," -%}
+  <nav class="pub-jump" aria-label="Jump to type">
+    {%- for t in type_order -%}
+      {%- assign tp = pubs | where: "type", t -%}
+      {%- if tp.size > 0 %}<a href="#t-{{ t }}">{{ site.data.publications_settings.type_labels[t] }}</a>{% endif -%}
+    {%- endfor -%}
+  </nav>
+  {% for t in type_order %}
+  {%- assign tp = pubs | where: "type", t -%}
+  {%- if tp.size > 0 %}
+  <section class="pub-group" aria-labelledby="t-{{ t }}">
+    <h2 class="pub-group__title" id="t-{{ t }}">{{ site.data.publications_settings.type_labels[t] }} <span class="pub-group__count">{{ tp | size }}</span></h2>
+    <ul class="pub-list">
+      {%- for y in years %}{% for pub in y.items %}{% if pub.type == t %}{% include publication.html %}{% endif %}{% endfor %}{% endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+  {% endfor %}
+</div>
+
+<script src="{{ base_path }}/assets/js/publications.js" defer></script>

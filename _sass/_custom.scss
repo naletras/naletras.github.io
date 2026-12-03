@@ -1,0 +1,238 @@
+/* ==========================================================================
+   Site-specific additions (2026 refresh)
+   ========================================================================== */
+
+.team-photo img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid $border-color;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* ==========================================================================
+   Publications page
+   ========================================================================== */
+
+.pub-profiles {
+  margin: 0 0 1.25em;
+  font-size: $type-size-6;
+  color: $dark-gray;
+}
+
+.pub-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em 0.75em;
+  margin: 0 0 1em;
+  padding: 0.6em 0;
+  border-top: 1px solid $border-color;
+  border-bottom: 1px solid $border-color;
+  font-size: $type-size-6;
+}
+
+.pub-toolbar__label {
+  font-weight: 600;
+  color: $text-color;
+}
+
+.pub-toolbar__group {
+  display: inline-flex;
+  border: 1px solid $light-gray;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.pub-toolbar__btn {
+  margin: 0;
+  padding: 0.4em 1em;
+  border: 0;
+  background: #fff;
+  color: $text-color;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+
+  & + & {
+    border-left: 1px solid $light-gray;
+  }
+
+  &:hover {
+    background: $lighter-gray;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $link-color;
+    outline-offset: -2px;
+  }
+
+  &[aria-pressed="true"] {
+    background: $link-color;
+    color: #fff;
+  }
+}
+
+.pub-toolbar__count {
+  margin-left: auto;
+  color: $dark-gray;
+}
+
+.pub-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 0.9em;
+  margin: 0 0 1.5em;
+  font-size: $type-size-6;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.pub-group {
+  margin-bottom: 1.75em;
+}
+
+.archive .pub-group__title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+  margin: 1.25em 0 0.6em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid $border-color;
+  font-size: $type-size-4;
+  scroll-margin-top: 1em;
+}
+
+.pub-group__count {
+  font-size: $type-size-6;
+  font-weight: normal;
+  color: $dark-gray;
+}
+
+.pub-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pub {
+  margin: 0 0 0.95em;
+  font-size: 0.9em;
+  line-height: 1.55;
+}
+
+.pub__me {
+  color: $darker-gray;
+}
+
+.pub__title {
+  font-style: italic;
+}
+
+.pub__venue {
+  font-weight: 700;
+}
+
+.pub__award {
+  display: inline-block;
+  margin-left: 0.25em;
+  padding: 0 0.5em;
+  border-radius: 4px;
+  background: #fbf1d3;
+  color: #6b4e00;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+.pub__links a {
+  display: inline-block;
+  margin-left: 0.3em;
+  padding: 0 0.45em;
+  border: 1px solid mix(#fff, $link-color, 60%);
+  border-radius: 4px;
+  font-size: 0.8em;
+  line-height: 1.6;
+  text-decoration: none;
+
+  &:hover {
+    background: $link-color;
+    border-color: $link-color;
+    color: #fff;
+  }
+}
+
+/* ==========================================================================
+   Main navigation (replaces the "greedy" nav that hid links on phones)
+   ========================================================================== */
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 0.5em 1em;
+  background: #fff;
+  border: 2px solid $link-color;
+
+  &:focus {
+    left: 1em;
+    top: 1em;
+  }
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4em 2em;
+}
+
+.site-nav__title {
+  color: $darker-gray;
+  font-weight: 700;
+  font-size: $type-size-5;
+  white-space: nowrap;
+}
+
+.masthead__menu .site-nav__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15em 1.25em;
+  clear: none;
+
+  a {
+    display: inline-block;
+    padding: 0.35em 0;
+    color: $masthead-link-color;
+
+    &:hover {
+      color: $masthead-link-color-hover;
+    }
+
+    &[aria-current="page"] {
+      color: $darker-gray;
+      box-shadow: inset 0 -2px 0 $link-color;
+    }
+  }
+}
+
+@include breakpoint(max-width $small) {
+  .site-nav {
+    flex-direction: column;
+    gap: 0.25em;
+  }
+
+  .masthead__menu .site-nav__links {
+    gap: 0 1.1em;
+  }
+}
+
+/* Footer text was too faint to read comfortably */
+.page__footer-copyright {
+  color: $dark-gray;
+}
