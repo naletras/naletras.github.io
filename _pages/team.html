@@ -1,0 +1,78 @@
+---
+permalink: /team/
+title: "Team"
+description: "Members and alumni of Nikos Aletras's NLP research group at the University of Sheffield."
+author_profile: true
+---
+{% include base_path %}
+{% comment %}
+  People are listed in _data/team.yml. Edit that file to add or move people.
+{% endcomment %}
+{%- assign team = site.data.team -%}
+
+<figure class="team-photo">
+  <img src="{{ base_path }}/images/team/group-2024-05-800.jpg"
+       srcset="{{ base_path }}/images/team/group-2024-05-800.jpg 800w, {{ base_path }}/images/team/group-2024-05-1600.jpg 1600w"
+       sizes="(min-width: 1024px) 768px, 100vw"
+       width="800" height="600"
+       alt="Group photo of Nikos Aletras's research group standing outside a university building, May 2024">
+  <figcaption>The group, May 2024</figcaption>
+</figure>
+
+{%- assign groups = "research_staff,phd_students" | split: "," -%}
+{% for key in groups %}
+{%- assign g = team[key] -%}
+<section class="team-section" aria-labelledby="team-{{ key }}">
+  <h2 id="team-{{ key }}">{{ g.title }} <span class="pub-group__count">{{ g.members | size }}</span></h2>
+  <ul class="people">
+    {%- for m in g.members %}
+    {%- assign parts = m.name | split: " " %}
+    <li class="person">
+      <span class="person__initials" aria-hidden="true">{{ parts.first | slice: 0 }}{% if parts.size > 1 %}{{ parts.last | slice: 0 }}{% endif %}</span>
+      <span class="person__text">
+        {% if m.url %}<a class="person__name" href="{{ m.url }}">{{ m.name }}</a>{% else %}<span class="person__name">{{ m.name }}</span>{% endif %}
+        {% if m.note %}<span class="person__note">{{ m.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
+      </span>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<aside class="callout">
+  <strong>Interested in joining the group?</strong>
+  See <a href="{{ base_path }}/join/">how to get in touch</a> about PhD and postdoc opportunities.
+</aside>
+
+<section class="team-section" aria-labelledby="alumni">
+  <h2 id="alumni">Past Members and Visitors <span class="pub-group__count">{{ team.alumni | size }}</span></h2>
+  <div class="alumni" role="table" aria-label="Past members and visitors">
+    <div class="alumni__row alumni__row--head" role="row">
+      <span role="columnheader">Name</span>
+      <span role="columnheader">In the group</span>
+      <span role="columnheader">Went on to</span>
+    </div>
+    {%- for a in team.alumni %}
+    <div class="alumni__row" role="row">
+      <span class="alumni__name" role="cell">{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</span>
+      <span class="alumni__role" role="cell">{{ a.role | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+      <span class="alumni__next" role="cell">
+        {%- if a.next -%}
+          {%- for n in a.next -%}{{ n | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% unless forloop.last %} <span class="alumni__arrow" aria-label="then">→</span> {% endunless %}{%- endfor -%}
+        {%- else -%}<span class="alumni__none">–</span>{%- endif -%}
+      </span>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+{% if team.past_photos %}
+<section class="team-section" aria-labelledby="past-photos">
+  <h2 id="past-photos">Past Group Photos</h2>
+  <ul class="photo-links">
+    {%- for p in team.past_photos %}
+    <li><a href="{{ base_path }}{{ p.url }}">{{ p.label }}</a></li>
+    {%- endfor %}
+  </ul>
+</section>
+{% endif %}

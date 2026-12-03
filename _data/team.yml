@@ -1,0 +1,143 @@
+# ---------------------------------------------------------------------------
+# Team page (/team/). Edit this file to add or move people.
+#
+# Current members:   name, url (optional), note (optional)
+# Alumni:            name, url (optional), role (role + years in the group),
+#                    next (list of positions since, most recent last)
+# Markdown links are allowed in "note", "role" and "next".
+# ---------------------------------------------------------------------------
+
+research_staff:
+  title: "Research Staff"
+  members:
+    - name: "Xingwei Tan"
+      url: "https://scholar.google.com/citations?user=GAUKDsYAAAAJ&hl=en"
+    - name: "Atsuki Yamaguchi"
+      url: "https://gucci-j.github.io/about/"
+
+phd_students:
+  title: "PhD Students"
+  members:
+    - name: "Mingzi Cao"
+    - name: "Jo-Ku Cheng"
+      url: "https://chengruogu0915.github.io/"
+      note: "co-supervised w/ Marco Valentino"
+    - name: "Uswatun Hasanah"
+    - name: "Anthony Hughes"
+      note: "co-supervised w/ Ning Ma"
+    - name: "Constantinos Karouzos"
+      url: "https://ckarouzos.github.io/"
+    - name: "Sam Lewis-Lim"
+    - name: "Wenzhe Li"
+      url: "https://scholar.google.com/citations?user=ixVc4s8AAAAJ"
+    - name: "Yanwen Peng"
+    - name: "Vynska Permadi"
+    - name: "Yanyi Pu"
+    - name: "Xinjin Qi"
+
+alumni:
+  - name: "Miles Williams"
+    url: "https://scholar.google.com/citations?user=c_374bAAAAAJ&hl=en"
+    role: "PhD student, 2022-26"
+    next:
+      - "Research Scientist, Samsung AI Center, UK"
+  - name: "Huiyin Xue"
+    url: "https://huiyinxue.github.io/"
+    role: "PhD student, 2021-25"
+    next:
+      - "Research Associate, UKP Lab, Technical University of Darmstadt, Germany"
+  - name: "Ahmed Alajrami"
+    url: "https://aajrami.github.io/"
+    role: "PhD student, 2021-25"
+    next:
+      - "Research Scientist, Samsung Research, UK"
+  - name: "Pietro Tropeano"
+    role: "Visiting PhD student from Copenhagen, 2025"
+  - name: "Katerina Margatina"
+    url: "https://katerinamargatina.github.io/"
+    role: "PhD student, 2019-24"
+    next:
+      - "Applied Scientist, Amazon, USA"
+  - name: "Peter Vickers"
+    url: "https://petervickers.github.io/cv/"
+    role: "PhD student, 2019-24, co-supervised with Loic Barrault"
+    next:
+      - "Research Associate, Northeastern University, USA"
+      - "Research Scientist, Spotify"
+  - name: "Danae Sanchez Villegas"
+    url: "https://danaesavi.github.io/"
+    role: "PhD student, 2019-23; Research Associate, 2023-24"
+    next:
+      - "Research Associate, University of Copenhagen, Denmark"
+  - name: "Cass Zhao"
+    url: "https://casszhao.github.io/cass/"
+    role: "Research Associate, 2021-23"
+    next:
+      - "Lecturer, University of Sheffield"
+  - name: "Samuel Mensah"
+    url: "https://scholar.google.com/citations?user=tqChiOoAAAAJ&hl"
+    role: "Research Associate, 2021-23"
+    next:
+      - "Research Scientist, JP Morgan, UK"
+  - name: "Mali Jin"
+    url: "https://scholar.google.com/citations?user=Br8h1WIAAAAJ"
+    role: "PhD student, 2019-23"
+    next:
+      - "Research Associate, University of Sheffield"
+  - name: "Yida Mu"
+    url: "https://scholar.google.com/citations?user=WuS2yawAAAAJ&hl=en"
+    role: "PhD student, 2019-23"
+    next:
+      - "Research Associate, University of Sheffield"
+  - name: "Shakshi Sarma"
+    role: "Visiting PhD student from University of Tartu, Estonia, 2023"
+  - name: "George Chrysostomou"
+    url: "https://scholar.google.com/citations?user=t3eShIkAAAAJ&hl"
+    role: "PhD student, 2019-22"
+    next:
+      - "Research Scientist, AstraZeneca, UK"
+      - "Bloomberg, UK"
+  - name: "Xiao Ao"
+    role: "MSc student - intern, 2021"
+  - name: "Marina Fomicheva"
+    role: "Research Associate, 2019-21"
+    next:
+      - "Director of Research, context.ai, UK"
+      - "Lead Research Engineer, Epic Games"
+  - name: "Hardy"
+    role: "PhD student, co-supervised with [Andreas Vlachos](https://andreasvlachos.github.io/), 2019-21"
+  # hidden on the old page: * [Atsuki Yamaguchi](https://gucci-j.github.io/about/) (Intern, 2020-21) -> Research Engineer, Hitachi, Japan
+  - name: "Tulika Bose"
+    role: "Visiting PhD student from LORIA-INRIA, 2021"
+  - name: "Areej Alokaili"
+    role: "PhD student, co-supervised with [Mark Stevenson](https://staffwww.dcs.shef.ac.uk/people/M.Stevenson/bio.html), 2018-21"
+    next:
+      - "Assistant Professor, King Saud University, Saudi Arabia"
+  - name: "Ilias Chalkidis"
+    url: "https://iliaschalkidis.github.io/"
+    role: "PhD student, co-supervised with [Ion Androutsopoulos](http://www2.aueb.gr/users/ion//), 2018-21"
+    next:
+      - "Research Associate, University of Copenhagen, Denmark"
+      - "Assistant Professor, University of Copenhagen, Denmark"
+  - name: "Fred Blain"
+    url: "https://fredblain.org/"
+    role: "Research Associate, 2019-20"
+    next:
+      - "Lecturer, University of Wolverhampton, UK"
+      - "Assistant Professor, University of Tilburg, Netherlands"
+  - name: "Twin Karmakharm"
+    url: "https://www.twin.uk.com/"
+    role: "Research Engineer, 2019"
+  - name: "Antonis Maronikolakis"
+    url: "https://antmarakis.github.io/"
+    role: "Intern, 2019"
+    next:
+      - "PhD student, Schütze Lab, LMU Munich, Germany"
+      - "Applied Scientist, Zalando"
+
+# Earlier group photos (shown at the bottom of the page)
+past_photos:
+  - label: "March 2023"
+    url: "/images/team/group-2023-03-1600.jpg"
+  - label: "February 2022"
+    url: "/images/team/group-2022-02-1600.jpg"

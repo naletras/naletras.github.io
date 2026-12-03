@@ -1,0 +1,270 @@
+# ---------------------------------------------------------------------------
+# Talks page (/talks/). Newest first. Copy a block to the top to add a talk.
+#
+# - title: "Talk title"          # optional
+#   event: "Invited talk at ..."  # where / what
+#   month: Jan
+#   year: 2027
+#   slides: "https://..."         # optional
+#   video: "https://..."          # optional
+# ---------------------------------------------------------------------------
+
+- title: "How Private are Language Models in Abstractive Summarization?"
+  event: "Invited talk at AI and the Law Conference organised by the Royal Society, London, UK"
+  month: Sep
+  year: 2025
+
+- title: "Language modelling for the sake of language modelling"
+  event: "Invited talk at the 3rd European Summer School on Artificial Intelligence, Bratislava, Slovakia"
+  month: Jul
+  year: 2025
+
+- title: "How Private are Language Models in Abstractive Summarization?"
+  event: "Invited talk at Doctrine as a Decision Aid: A Symposium at the Interface of Law, Research on Decision-making and Computer Science, Naples, Italy"
+  month: Jun
+  year: 2025
+
+- title: "Multimodal Analysis of Influencer Content"
+  event: "Competition and Markets Authority, UK"
+  month: May
+  year: 2024
+
+- title: "Language modelling for the sake of language modelling"
+  event: "Invited talk at University of Glasgow"
+  month: May
+  year: 2024
+
+- title: "Language modelling for the sake of language modelling"
+  event: "Invited talk at University of Cambridge"
+  month: May
+  year: 2024
+
+- title: "Language modelling for the sake of language modelling"
+  event: "Inaugural Lecture, University of Sheffield"
+  month: Apr
+  year: 2024
+
+- title: "Towards compute efficient language models"
+  event: "Invited talk at MBZUAI"
+  month: May
+  year: 2023
+
+- title: "Towards compute efficient language models"
+  event: "Invited talk at University of Liverpool"
+  month: Feb
+  year: 2023
+
+- title: "Towards compute efficient language models"
+  event: "Invited talk at Cardiff University"
+  month: Feb
+  year: 2023
+
+- title: "How can we improve explanation faithfulness in NLP"
+  event: "Invited talk at Huawei Development Centre, Helsinki, Finland"
+  month: Dec
+  year: 2022
+
+- title: "How can we improve explanation faithfulness in NLP"
+  event: "Invited talk at the Computer Science Colloquium, University of Warwick"
+  month: Oct
+  year: 2022
+
+- title: "How can we improve explanation faithfulness in NLP"
+  event: "Invited talk at the Faculty of Law, University of Copenhagen"
+  month: Sep
+  year: 2022
+
+- title: "How can we improve explanation faithfulness in NLP"
+  event: "Invited talk at the Advances in Data Science and AI Conference, University of Manchester"
+  month: Jun
+  year: 2022
+
+- title: "DERC 2022 seminar series on responsible data science"
+  event: "RMIT University, Melbourne"
+  month: Mar
+  year: 2022
+
+- title: "Natural Language Processing on Legal Text"
+  event: "Invited talk at the 4th International Forum on Computational Law: Data Governance and Legal Tech, Tsinghua University, China"
+  month: Sep
+  year: 2021
+
+- title: "Natural Language Processing on Legal Text"
+  event: "Invited talk at the Royal Statistics Society, London"
+  month: Dec
+  year: 2020
+
+- title: "Legal Judgement Prediction with NLP"
+  event: "Invited talk at \"Ministero della Giustizia - Direzione Generale Sistemi Informativi Automatizzati\", Torino, Italy"
+  month: Dec
+  year: 2020
+
+- title: "Modelling Speech Acts in Social Media Text"
+  event: "DFKI, Berlin, Germany"
+  month: Dec
+  year: 2020
+
+- title: "Legal Judgement Prediction with NLP"
+  event: "Invited talk at the AI, Law and Ethics Workshop, SETN 2020"
+  month: Sep
+  year: 2020
+
+- title: "Legal Judgement Prediction with NLP"
+  event: "Invited talk at PwC, London"
+  month: Feb
+  year: 2020
+
+- title: "Legal Judgement Prediction with NLP"
+  event: "Invited talk at the University of Liverpool, Computer Science Departmental Seminar"
+  month: Nov
+  year: 2019
+
+- title: "Legal Judgement Prediction with NLP"
+  event: "Invited talk at the University of Maastricht, Law and Tech Lab"
+  month: Oct
+  year: 2019
+
+- title: "Legal Judgement Prediction with NLP"
+  event: "Invited talk at the University of Oxford, Law School"
+  month: Oct
+  year: 2019
+
+- title: "Predicting Online User Behaviour with NLP"
+  event: "Invited talk at the Silesian University of Technology, Gliwice, Poland"
+  month: Jun
+  year: 2019
+
+- title: "Predicting Online User Behaviour with NLP"
+  event: "Invited talk at the University of Cambridge"
+  month: May
+  year: 2019
+
+- title: ~
+  event: "Invited talk at the 'AI & Future Crime' sandpit organised by UCL Computer Science"
+  month: Feb
+  year: 2019
+
+- title: ~
+  event: "Invited talk at the Legal Futures Civil Litigation Conference organised by Legal Futures, London"
+  month: Feb
+  year: 2019
+
+- title: "Inferring Social Media User Attributes Using Language and Network Information"
+  event: "Management School, Lancaster University, Lancaster"
+  month: Jan
+  year: 2019
+
+- title: "Inferring Social Media User Attributes Using Language and Network Information"
+  event: "NLP Seminar Series, Athens University of Economics and Business, Athens"
+  month: Jan
+  year: 2019
+
+- title: "Predicting Judicial Decisions with Natural Language Processing"
+  event: "Invited talk at the symposium on \"Justice System and Healthcare in the age of AI\", Institute of Philosophy, Seoul National University, Seoul"
+  month: Nov
+  year: 2018
+
+- title: "Predicting Judicial Decisions with Natural Language Processing"
+  event: "Invited talk at the \"Legal Tech Congress\" organised by the Flemish Bar Association, Brussels"
+  month: Oct
+  year: 2018
+
+- title: "Predicting Judicial Decisions with Natural Language Processing"
+  event: "Invited talk at the \"Artificial Intelligence at the service of the Judiciary\" conference organised by the European Commission for the Efficiency of Justice (CEPEJ), the Council of Europe and the Latvian Court Administration, Riga. Latvia"
+  month: Sep
+  year: 2018
+
+- title: "Oral evidence to the Technology and the Law Policy Commission"
+  event: "The Law Society of England and Wales, London"
+  month: Jul
+  year: 2018
+
+- title: "Labelling Topics Using Neural Networks"
+  event: "Invited talk at Bloomberg, New York"
+  month: Jul
+  year: 2018
+
+- title: "Learning Latent Vector Spaces of Text"
+  event: "Invited talk at Toshiba Research Europe, Cambridge"
+  month: Jun
+  year: 2018
+
+- title: "Predicting and Analysing Online User Behavior with Data Science"
+  event: "Invited talk at the Research Seminar Series, Amazon Research, Cambridge"
+  month: Jun
+  year: 2018
+
+- title: "Predicting Judicial Decisions with AI"
+  event: "Invited talk at the \"Future of the e-Justice in the EU and the new technologies in service of the judiciary\" conference organised by the Bulgarian Presidency of the EU Council and the European Commission, Sofia, Bulgaria"
+  month: May
+  year: 2018
+
+- title: "Learning Latent Vector Spaces of Text"
+  event: "Invited talk at the Machine Learning Seminar Series, Mind Foundry, Oxford"
+  month: May
+  year: 2018
+
+- title: "Predicting Judicial Decisions with AI"
+  event: "Invited talk at the \"Encoding Cultures Encoding Cultures: Living Amongst Intelligent Machines\" event, ZKM Karlsruhe, Germany"
+  month: Apr
+  year: 2018
+
+- title: "Predicting Judicial Decisions of the European Court of Human Rights"
+  event: "Invited talk at the University of Cambridge"
+  month: Feb
+  year: 2018
+
+- title: "Evaluating Machine Learning Algorithms"
+  event: "Roundtable on Uses of Artificial Intelligence in the Criminal Justice System, University of Otago and UEHIRO Centre for Practical Ethics, University of Oxford"
+  month: Nov
+  year: 2017
+
+- title: "Labelling Topics with Neural Networks"
+  event: "Invited talk at the NLIP Seminar Series, Computer Laboratory, University of Cambridge"
+  month: Nov
+  year: 2017
+
+- title: "Predicting Judicial Decisions of the European Court of Human Rights"
+  event: "Invited talk at the University College London"
+  month: Oct
+  year: 2017
+
+- title: "Labelling Topics with Neural Networks"
+  event: "Invited talk at the ReWork Deep Learning Summit, London"
+  month: Sep
+  year: 2017
+
+- title: "Predicting Judicial Decisions of the European Court of Human Rights"
+  event: "Invited talk at the University of Leuven"
+  month: Mar
+  year: 2017
+
+- title: "Predicting User Demographics in Social Networks"
+  event: "Invited talk at the Imperial College London"
+  month: Feb
+  year: 2017
+
+- title: "Predicting Judicial Decisions of the European Court of Human Rights"
+  event: "Invited talk at School of Law, King's College London"
+  month: Dec
+  year: 2016
+
+- title: "Predicting User Demographics in Social Networks"
+  event: "Invited talk at the University of Warwick"
+  month: Mar
+  year: 2016
+
+- title: "Interpreting Document Collections with Topic Models"
+  event: "Invited talk at the University of Melbourne"
+  month: Oct
+  year: 2015
+
+- title: "Interpreting Document Collections with Topic Models"
+  event: "Talk at Amazon, Cambridge"
+  month: Sep
+  year: 2015
+
+- title: "Interpreting Document Collections with Topic Models"
+  event: "Invited talk at the NLIP Seminar Series, Computer Laboratory, University of Cambridge"
+  month: Feb
+  year: 2015

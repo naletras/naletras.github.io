@@ -1,0 +1,270 @@
+# ---------------------------------------------------------------------------
+# Press page (/press/). Newest first.
+#
+# - title: "Headline"
+#   url: "https://..."
+#   source: "Reporter, Outlet (UK)"
+#   year: 2027
+#   lang: el            # optional: language of a non-English headline (el, es, de, ...)
+#   featured: true      # optional: also show in "Featured coverage" at the top
+#   outlet: "BBC"       # short outlet name for the featured card
+# ---------------------------------------------------------------------------
+
+- title: "Fake News στο διαδίκτυο και πόλεμος στην Ουκρανία"
+  url: "https://www.youtube.com/watch?v=3PE0eEgMkEU"
+  source: "Νίκος Παναγιωτόπουλος, ΚΡΗΤΗ TV (GR)"
+  year: 2022
+  lang: el
+
+- title: "Ο Έλληνας ερευνητής που ανακαλύπτει ποιοι διασπείρουν fake news"
+  url: "https://www.youtube.com/watch?v=Eon9veFRJJU"
+  source: "Νίκος Παναγιωτόπουλος, ΚΡΗΤΗ TV (GR)"
+  year: 2021
+  lang: el
+
+- title: "Η καταπολέμηση των Fake News περνά μέσα από τη ρύθμιση"
+  url: "https://www.philenews.com/eidiseis/kosmos/article/1171982/-i-katapolemisi-ton-fake-news-perna-mesa-apo-ti-rythmisi"
+  source: "Ξένια Τούρκη, Ο Φιλελεύθερος (CY)"
+  year: 2021
+  lang: el
+
+- title: "Συνέντευξη στα Νέα"
+  url: "https://www.in.gr/2021/01/30/plus/interviews/o-ellinas-pou-diaprepei-sto-eksoteriko-os-kynigos-ton-fake-news/"
+  source: "Μάρνυ Παπαματθαίου, Τα Νέα (GR)"
+  year: 2021
+  lang: el
+
+- title: "Instant Karma's Gonna Get You On The Social Networks"
+  url: "https://www.forbes.com/sites/enriquedans/2020/12/15/instant-karmas-gonna-get-you-on-the-socialnetworks/"
+  source: "Enrique Dans, Forbes (US)"
+  year: 2020
+  links:
+    - label: "In Spanish"
+      url: "https://www.enriquedans.com/2020/12/aplicando-metricas-de-reputacion-a-los-usuarios.html"
+
+- title: "AI Can Predict Twitter Users Likely to Spread Disinformation Before They Do It"
+  url: "https://cacm.acm.org/news/249371-ai-can-predict-twitter-users-likely-to-spread-disinformation-before-they-do-it/"
+  source: "Communications of the ACM (US)"
+  year: 2020
+  featured: true
+  outlet: "Communications of the ACM"
+
+- title: "How to spot fake news"
+  url: "https://www.telegraph.co.uk/news/2020/12/14/spot-fake-news-trust-tweets-users-talkabout-birthdays-not-religion/"
+  source: "Mason Boycott-Owen, The Telegraph (+printed) (UK)"
+  year: 2020
+
+- title: "Esta Inteligencia Artificial puede predecir qué usuario de Twitter difundirá desinformación antes de que lo haga"
+  url: "https://www.lavanguardia.com/tecnologia/20201215/6122272/inteligencia-artificial-predecir-que-usuario-twitter-difundira-desinformacion-haga.html"
+  source: "Judith Vives, La Vanguardia (ES)"
+  year: 2020
+  lang: es
+
+- title: "Tekoäly voi ennustaa, kuka levittää valeuutisia englanniksi Twitterissä"
+  url: "https://www.hs.fi/tiede/art-2000007687729.html"
+  source: "Timo Paukku, Helsingin Sanomat (FI)"
+  year: 2020
+  lang: fi
+
+- title: "AI ‘pre-cog’ predicts which Twitter users will spread disinformation"
+  url: "https://thenextweb.com/neural/2020/12/15/ai-pre-cog-predicts-which-twitter-users-will-spread-disinformation/"
+  source: "Thomas Macaulay, The Next Web (NL)"
+  year: 2020
+
+- title: "Έλληνας ερευνητής στη Βρετανία δημιούργησε αλγόριθμο πρόβλεψης παραπληροφόρησης στο Twitter"
+  url: "https://www.ert.gr/eidiseis/epistimi/ellinas-ereynitis-sti-vretania-dimioyrgise-algorithmo-provlepsis-parapliroforisis-sto-twitter/"
+  source: "ΕΡΤ (GR)"
+  year: 2020
+  lang: el
+
+- title: "Thuật toán mới đoán đúng đến 80% người sắp đăng tin giả"
+  url: "https://congnghe.tuoitre.vn/cong-nghe-bat-qua-tang-du-dinh-dang-dan-tin-gia-20201216153348522.htm"
+  source: "Tuổi Trẻ (VN)"
+  year: 2020
+  lang: vi
+
+- title: "AI learns to predict the outcomes of human rights court cases"
+  url: "https://www.newscientist.com/article/2212953-ai-learns-to-predict-the-outcomes-of-human-rights-court-cases/"
+  source: "Donna Lu, New Scientist (+printed) (UK)"
+  year: 2019
+  featured: true
+  outlet: "New Scientist"
+
+- title: "Wenn der Richter mit Softwarehilfe urteilt"
+  url: "https://www.dw.com/de/wenn-der-richter-mit-softwarehilfe-urteilt/a-47174579"
+  source: "Doris Pundy, Deutsche Welle (DE)"
+  year: 2019
+  lang: de
+
+- title: "La inteligencia artificial está llevando a gente a la cárcel"
+  url: "https://www.lavanguardia.com/tecnologia/20190123/454261161630/algoritmos-juicios.html"
+  source: "La Vanguardia (ES)"
+  year: 2019
+  lang: es
+
+- title: "Το Twitter «απειλεί» τους δημοσκόπους"
+  url: "http://www.efsyn.gr/arthro/twitter-apeilei-toys-dimoskopoys"
+  source: "Κώστας Ζαφειρόπουλος, Εφημερίδα των Συντακτών (+printed) (GR)"
+  year: 2018
+  lang: el
+
+- title: "Why a computer could help you get a fair trial"
+  url: "https://www.theguardian.com/technology/commentisfree/2017/aug/13/why-a-computer-could-help-you-get-a-fair-trial"
+  source: "John Naughton, The Guardian (UK)"
+  year: 2017
+
+- title: "Augmented eternity and the potential of prediction (Podcast, starting at 15:35)"
+  url: "http://www.abc.net.au/radionational/programs/futuretense/prediction/8319630"
+  source: "Antony Funnell, ABC (AUS)"
+  year: 2017
+
+- title: "AI predicts outcome of human rights cases"
+  url: "http://www.bbc.co.uk/news/technology-37727387"
+  source: "Jane Wakefield, BBC (UK)"
+  year: 2016
+  featured: true
+  outlet: "BBC"
+
+- title: "Could AI replace judges and lawyers? (audio)"
+  url: "http://www.bbc.co.uk/news/av/technology-37749697/could-ai-replace-judges-and-lawyers"
+  source: "BBC Radio 4 (UK)"
+  year: 2016
+
+- title: "Artificial intelligence 'judge' developed by UCL computer scientists"
+  url: "https://www.theguardian.com/technology/2016/oct/24/artificial-intelligence-judge-university-college-london-computer-scientists"
+  source: "Chris Johnston, The Guardian (+printed) (UK)"
+  year: 2016
+  featured: true
+  outlet: "The Guardian"
+
+- title: "AI 'lawyer' correctly predicts outcomes of human rights trials"
+  url: "http://www.wired.co.uk/article/ai-human-rights-court-cases"
+  source: "Victoria Woollaston, Wired (UK)"
+  year: 2016
+
+- title: "WIRED Awake: 10 must-read articles for October 24 (Number 4)"
+  url: "http://www.wired.co.uk/article/wired-awake-241016"
+  source: "Wired (UK)"
+  year: 2016
+
+- title: "Robot judges could soon be helping out with court cases"
+  url: "http://www.independent.co.uk/life-style/gadgets-and-tech/news/ai-judge-robot-european-court-of-human-rights-law-verdicts-artificial-intelligence-a7377351.html"
+  source: "Andrew Griffin, Independent (+printed) (UK)"
+  year: 2016
+
+- title: "Artifically intelligent ‘judge’ developed which can predict court verdicts with 79 per cent accuracy"
+  url: "http://www.telegraph.co.uk/science/2016/10/23/artifically-intelligent-judge-developed-which-can-predict-court/"
+  source: "Sarah Knapton, The Telegraph (UK)"
+  year: 2016
+
+- title: "AI predicts outcomes of human rights trials"
+  url: ""
+  source: "Bex Caygill, University College London News"
+  year: 2016
+
+- title: "Robot Justice: AI Predicts Outcomes of Human Rights Trials"
+  url: "https://blogs.wsj.com/law/2016/10/24/robot-justice-ai-predicts-outcomes-of-human-rights-trials/"
+  source: "Jacob Gershman, The Wall Street Journal (US)"
+  year: 2016
+  featured: true
+  outlet: "The Wall Street Journal"
+
+- title: "How Economists View the Rise of Artificial Intelligence"
+  url: "http://fortune.com/2016/10/28/economists-artificial-intelligence/"
+  source: "Jonathan Vanian, Fortune (US)"
+  year: 2016
+
+- title: "This artificially intelligent judge can predict legal decisions"
+  url: "https://mashable.com/2016/10/24/artificial-intelligence-judge-europe/?geo=US&utm_cid=mash-prod-nav-geo#SIDRVu_lz5q8"
+  source: "Colin Daileda, Mashable (US)"
+  year: 2016
+
+- title: "AI “Judge” Can Predict Rulings in Human Rights Cases"
+  url: "http://www.slate.com/blogs/future_tense/2016/10/24/new_artificial_intelligence_can_predict_human_rights_cases_rulings.html"
+  source: "Laura Wagner, Slate (US)"
+  year: 2016
+
+- title: "Londra, il primo giudice virtuale: a stabilire la sentenza è un software"
+  url: "http://www.repubblica.it/tecnologia/2016/10/24/news/londra_nasce_il_primo_giudice_virtuale-150468998/"
+  source: "Jaime D'Alessandro, La Repubblica (IT)"
+  year: 2016
+  lang: it
+
+- title: "Une intelligence artificielle rend des jugements semblables à ceux des juges"
+  url: "http://www.lefigaro.fr/flash-actu/2016/10/27/97001-20161027FILWWW00051-justice-une-intelligence-artificielle-rend-des-jugements-semblables-a-ceux-des-juges.php"
+  source: "Le Figaro (FR)"
+  year: 2016
+  lang: fr
+
+- title: "Οι Έλληνες που «προβλέπουν» δικαστικές αποφάσεις"
+  url: "http://www.protagon.gr/themata/44341259570-44341259570"
+  source: "Κώστας Γιαννακίδης, Protagon (GR)"
+  year: 2016
+  lang: el
+
+- title: "Τεχνητή νοημοσύνη από Έλληνες ερευνητές μπορεί να προβλέπει αποφάσεις δικαστηρίου"
+  url: "http://www.naftemporiki.gr/story/1163231/texniti-noimosuni-apo-ellines-ereunites-mporei-na-problepei-apofaseis-dikastiriou"
+  source: "Ναυτεμπορική (GR)"
+  year: 2016
+  lang: el
+
+- title: "30 κάτω από 30"
+  url: "http://www.kathimerini.gr/855450/gallery/epikairothta/ellada/30-katw-apo-30"
+  source: "Στράτος Καρακασίδης, Καθημερινή (GR)"
+  year: 2016
+  lang: el
+
+- title: "Tweets Reveal a Twitter User's Income Bracket"
+  url: "https://www.scientificamerican.com/article/tweets-reveal-a-twitter-user-s-income-bracket/"
+  source: "Rachel Nuwer, Scientific American (+printed) (US)"
+  year: 2015
+
+- title: "Your tweets can reveal how much money you earn"
+  url: "http://qz.com/517022/your-tweets-can-reveal-how-much-money-you-earn/"
+  source: "Aamna Mohdin, Quartz (US)"
+  year: 2015
+
+- title: "What you do on Twitter reveals how much money you make"
+  url: "http://www.washingtonpost.com/news/wonkblog/wp/2015/10/23/what-you-do-on-twitter-reveals-how-much-money-you-make/"
+  source: "Cristina Rivero, The Washington Post (US)"
+  year: 2015
+  featured: true
+  outlet: "The Washington Post"
+
+- title: "The words you use on Twitter predict how much you earn"
+  url: "http://www.telegraph.co.uk/technology/twitter/11913821/The-words-you-use-on-Twitter-predict-how-much-you-earn.html"
+  source: "Helena Horton, The Telegraph (UK)"
+  year: 2015
+
+- title: "How you talk on Twitter can tell the world how much money you make"
+  url: "http://fortune.com/2015/09/30/twitter-language-income/"
+  source: "Derrick Harris, Fortune (US)"
+  year: 2015
+
+- title: "Research using statistical NLP algorithm reveals Twitter users' age, gender and socioeconomic status"
+  url: "http://www.cs.ucl.ac.uk/computer_science_news/article/research-using-statistical-nlp-algorithm-reveals-twitter-users-age-gender-socioeconomic-status/"
+  source: "UCL, Computer Science News"
+  year: 2015
+
+- title: "Twitter Behavior Can Predict Users' Income Level, New Penn Research Shows"
+  url: "http://www.upenn.edu/pennnews/twitter-behavior-can-predict-users-income-level"
+  source: "Michele Berger, UPenn News"
+  year: 2015
+
+- title: "Μια λέξη στο Τwitter, χίλιες έννοιες"
+  url: "http://parallaximag.gr/life/technologia/mia-lexi-sto-twitter-chilies-ennies/"
+  source: "Κύα Τζήμου, Parallaxi (GR)"
+  year: 2015
+  lang: el
+
+- title: "Συνέντευξη στην εφημερίδα Αιχμή Μεσολογγίου"
+  url: "http://www.aixmi-news.gr/index.php?option=com_k2&view=item&id=40356:%CE%BD%CE%AF%CE%BA%CE%BF%CF%82-%CE%B1%CE%BB%CE%B5%CF%84%CF%81%CE%AC%CF%82-%CE%BD%CE%B9%CE%BF%CF%87%CF%89%CF%81%CE%AF%CF%84%CE%B7%CF%82-%CE%BF-%CE%BC%CE%B5%CE%B3%CE%AC%CE%BB%CE%BF%CF%82-%CE%B5%CF%81%CE%B5%CF%85%CE%BD%CE%B7%CF%84%CE%AE%CF%82-%CF%84%CE%BF%CF%85-twitter&Itemid=281"
+  source: "Βάσω Βήττα, Αιχμή (GR)"
+  year: 2015
+  lang: el
+
+- title: "Δείξε μου το twitter σου να σου πω το εισόδημά σου"
+  url: "http://www.kathimerini.gr/832877/article/texnologia/diadiktyo/dei3e-moy-to-twitter-soy-na-soy-pw-to-eisodhma-soy"
+  source: "Καθημερινή (GR)"
+  year: 2015
+  lang: el
