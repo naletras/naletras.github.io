@@ -123,12 +123,12 @@ strong { font-weight: 600; }
 .theme__title { font-weight: 600; }
 .theme dd { margin: 2px 0 0; }
 .theme__summary { margin: 0 0 10px; color: var(--muted); }
-.theme__papers { list-style: none; margin: 0; padding: 0; font-size: 15px; }
-.theme__papers li { display: flex; flex-wrap: wrap; gap: 0 16px; padding: 7px 0; border-top: 1px solid var(--rule); }
-.theme__papers a { flex: 1 1 300px; min-width: 0; display: inline-flex; align-items: baseline; gap: 8px; text-decoration: none; }
-.theme__papers a .icon { color: var(--muted); transform: translateY(2px); }
-.theme__papers a:hover span { text-decoration: underline; text-decoration-color: var(--ink); }
-.theme__venue { color: var(--muted); }
+.subthemes { list-style: none; margin: 0; padding: 0; font-size: 15px; }
+.subtheme { display: flex; flex-wrap: wrap; gap: 2px 16px; padding: 8px 0; border-top: 1px solid var(--rule); }
+.subtheme__title { flex: 0 0 230px; font-weight: 500; }
+.subtheme__papers { flex: 1 1 300px; min-width: 0; color: var(--muted); }
+.subtheme__papers a { color: var(--ink); white-space: nowrap; text-decoration-color: var(--soft); }
+.subtheme__papers a:hover { text-decoration-color: var(--ink); }
 .callout { display: flex; gap: 14px; padding: 18px 20px; background: var(--wash); border-radius: 4px; }
 .callout p { margin: 0; }
 .callout .icon { margin-top: 2px; }
@@ -149,6 +149,18 @@ strong { font-weight: 600; }
 .pub-status:empty { display: none; }
 .side__label { margin: 0 0 4px; }
 .body--wide { max-width: 720px; }
+.jump a[aria-current="true"] { background: var(--pubs); text-decoration: none; padding: 4px 6px; margin: 0 -6px; border-radius: 4px; }
+.pub-bar { display: none; }
+.pub-bar select { font: inherit; color: var(--ink); background: #FFFFFF; border: 1px solid var(--soft); border-radius: 4px; padding: 8px 10px; min-height: 40px; max-width: 100%; }
+.pub-group__title, #pub-by-year, #pub-by-type { scroll-margin-top: 24px; }
+@media (min-width: 960px) {
+  .side--tools { position: sticky; top: 24px; align-self: flex-start; max-height: calc(100vh - 48px); overflow-y: auto; }
+}
+@media (max-width: 959px) {
+  .pub-bar:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; position: sticky; top: 0; z-index: 5; margin: 0 0 8px; padding: 10px 0; background: rgba(255, 255, 255, .97); border-bottom: 1px solid var(--rule); }
+  .side--tools .sort, .side--tools .jump { display: none !important; }
+  .pub-group__title, #pub-by-year, #pub-by-type { scroll-margin-top: 76px; }
+}
 .pub-group { padding-bottom: 36px; }
 .pub-group__title { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 0; padding-bottom: 8px; border-bottom: 1px solid var(--ink); font-size: 16px; font-weight: 600; }
 .pub-group__count { font-weight: 400; color: var(--muted); }
@@ -229,6 +241,8 @@ a.entry__title:hover { text-decoration: underline; text-decoration-color: var(--
   .alumni td { padding: 1px 0; }
   .alumni__none { display: none; }
   .side__profiles { display: none; }
+  .pub__venue { flex-basis: 100%; }
+  .subtheme__title { flex-basis: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) {

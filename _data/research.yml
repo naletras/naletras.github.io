@@ -1,32 +1,113 @@
 # ---------------------------------------------------------------------------
 # Research themes shown on the homepage.
-# "papers" must match titles in _data/publications.yml exactly
-# (venue, year and PDF link are filled in automatically). Newest first.
-# Key papers were chosen in Dec 2026 to balance highly cited work with recent
-# papers at top venues (ACL, EMNLP, NAACL, CL, TACL, COLM).
+#
+# Each theme has a summary and subthemes. Each subtheme lists papers by their
+# exact title in _data/publications.yml (newest first). On the page every paper
+# appears as a short link such as [ACL26] or [EMNLP24 Findings] that opens its
+# PDF; the full title shows on hover. Short venue names are set in
+# _data/publications_settings.yml (short_venues).
+#
+# Chosen in Dec 2026 to balance highly cited work with recent papers at top
+# venues (ACL, EMNLP, NAACL, CL, TACL, COLM).
 # ---------------------------------------------------------------------------
 
 - title: "Efficient language models"
   summary: "Making language models cheaper to train, adapt and run, especially for new domains and languages: vocabulary and tokenizer adaptation, compression, quantization and pruning, and leaner model architectures."
-  papers:
-    - "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates"
-    - "MultiHashFormer: Hash-based Generative Language Models"
-    - "How Can We Effectively Expand the Vocabulary of LLMs with 0.01GB of Target Language Text?"
-    - "On the Impact of Calibration Data in Post-training Quantization and Pruning"
+  subthemes:
+    - title: "Vocabulary and tokenizer adaptation"
+      papers:
+        - "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates"
+        - "When Tokenizers Fail: Byte-Level Chunking for Zero-Shot Transfer to Low-Resource Languages"
+        - "How Can We Effectively Expand the Vocabulary of LLMs with 0.01GB of Target Language Text?"
+        - "Adapting Chat Language Models Using Only Target Unlabeled Language Data"
+        - "An Empirical Study on Cross-lingual Vocabulary Adaptation for Efficient Language Model Inference"
+    - title: "Compression: quantization and pruning"
+      papers:
+        - "Compressing Language Models for Specialized Domains"
+        - "Self-calibration for Language Model Quantization and Pruning"
+        - "On the Impact of Calibration Data in Post-training Quantization and Pruning"
+        - "Investigating Hallucinations in Pruned Large Language Models for Abstractive Summarization"
+    - title: "Leaner architectures and pre-training"
+      papers:
+        - "Enhancing Linguistic Competence of Language Models through Pre-training with Language Learning Tasks"
+        - "MultiHashFormer: Hash-based Generative Language Models"
+        - "Optimal Transport Depth Up-Scaling"
+        - "Understanding the Role of Input Token Characters in Language Models: How Does Information Loss Affect Performance?"
+        - "HashFormers: Towards Vocabulary-independent Pre-trained Transformers"
+        - "How does the pre-training objective affect what large language models learn about linguistic properties?"
+        - "Frustratingly Simple Pretraining Alternatives to Masked Language Modeling"
+    - title: "Learning from less labelled data"
+      papers:
+        - "Active Learning Principles for In-Context Learning with Large Language Models"
+        - "Robust Weak Supervision with Variational Auto-Encoders"
+        - "Rethinking Semi-supervised Learning with Language Models"
+        - "On the Importance of Effectively Adapting Pretrained Language Models for Active Learning"
+        - "Active Learning by Acquiring Contrastive Examples"
 
 - title: "Interpretability and reasoning"
   summary: "Understanding why language models make the predictions they do: faithful explanations, how chain-of-thought shapes model behaviour, and how controllable and reliable model reasoning is."
-  papers:
-    - "Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models"
-    - "Analysing Chain of Thought Dynamics: Active Guidance or Unfaithful Post-hoc Rationalisation?"
-    - "Improving the Faithfulness of Attention-based Explanations with Task-specific Information for Text Classification"
-    - "Paragraph-level Rationale Extraction through Regularization: A case study on European Court of Human Rights Cases"
+  subthemes:
+    - title: "Chain-of-thought and reasoning"
+      papers:
+        - "Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models"
+        - "Fundamental Reasoning Paradigms Induce Out-of-Domain Generalization in Language Models"
+        - "Compliance versus Sensibility: On the Reasoning Controllability in Large Language Models"
+        - "Analysing Chain of Thought Dynamics: Active Guidance or Unfaithful Post-hoc Rationalisation?"
+        - "Enhancing Logical Reasoning in Language Models via Symbolically-Guided Monte Carlo Process Supervision"
+    - title: "Faithful explanations"
+      papers:
+        - "Comparing Explanation Faithfulness between Multilingual and Monolingual Fine-tuned Language Models"
+        - "Incorporating Attribution Importance for Improving Faithfulness Metrics"
+        - "An Empirical Study on Explanations in Out-of-Domain Settings"
+        - "Flexible Instance-specific Rationalization of NLP Models"
+        - "Paragraph-level Rationale Extraction through Regularization: A case study on European Court of Human Rights Cases"
+        - "Enjoy the Salience: Towards Better Transformer-based Faithful Explanations with Word Salience"
+        - "Improving the Faithfulness of Attention-based Explanations with Task-specific Information for Text Classification"
+    - title: "Uncertainty and reliability"
+      papers:
+        - "Think When Unsure: Leveraging Model Confidence to Decide When to Use Chain-of-Thought"
+        - "Bayesian Prompt Ensembles: Model Uncertainty Estimation for Black-Box Large Language Models"
+        - "Unsupervised Quality Estimation for Neural Machine Translation"
+    - title: "Interpretable topic models"
+      papers:
+        - "Automatic Generation of Topic Labels"
+        - "Labelling Topics using Unsupervised Graph-based Methods"
+        - "Measuring the Similarity between Automatically Generated Topics"
+        - "Representing Topics Using Images"
+        - "Evaluating Topic Coherence Using Distributional Semantics"
 
 - title: "NLP for law and society"
   summary: "Language technology for legal text and computational social science, starting with the first NLP approach to predicting judicial decisions in 2016 and continuing with legal benchmarks and the analysis of online content."
-  papers:
-    - "How Much is a Human Right Worth? ECtHR-NPD: A Benchmark for Predicting Non-Pecuniary Damage Awards"
-    - "Enhancing Data Quality through Simple De-duplication: Navigating Responsible Computational Social Science Research"
-    - "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English"
-    - "LEGAL-BERT: The Muppets straight out of Law School"
-    - "Predicting Judicial Decisions of the European Court of Human Rights: A Natural Language Processing Perspective"
+  subthemes:
+    - title: "Legal judgment prediction and benchmarks"
+      papers:
+        - "Prediction, Behaviorism and Explanation in Legal NLP: Some Deflationary Thoughts"
+        - "How Much is a Human Right Worth? ECtHR-NPD: A Benchmark for Predicting Non-Pecuniary Damage Awards"
+        - "GreekBarBench: A Challenging Benchmark for Free-Text Legal Reasoning and Citations"
+        - "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English"
+        - "LEGAL-BERT: The Muppets straight out of Law School"
+        - "Neural Legal Judgment Prediction in English"
+        - "Extreme Multi-Label Legal Text Classification: A case study in EU Legislation"
+        - "Predicting Judicial Decisions of the European Court of Human Rights: A Natural Language Processing Perspective"
+    - title: "Privacy, ethics and regulation"
+      papers:
+        - "PATCH: Mitigating PII Leakage in Language Models with Privacy-Aware Targeted Circuit PatcHing"
+        - "How Private are Language Models in Abstractive Summarization?"
+        - "Regulation and NLP (RegNLP): Taming Large Language Models"
+        - "On the Ethical Limits of Natural Language Processing on Legal Text"
+    - title: "Misinformation and online content"
+      papers:
+        - "Enhancing Data Quality through Simple De-duplication: Navigating Responsible Computational Social Science Research"
+        - "Examining the Limitations of Computational Rumor Detection Models Trained on Static Datasets"
+        - "A Multimodal Analysis of Influencer Content on Twitter"
+        - "It's about Time: Rethinking Evaluation on Rumor Detection Benchmarks using Chronological Splits"
+        - "Automatic Identification and Classification of Bragging in Social Media"
+        - "Identifying Twitter Users who Repost Unreliable News Sources with Linguistic Information"
+        - "Analyzing Political Parody in Social Media"
+        - "Automatically Identifying Complaints in Social Media"
+    - title: "Social media users and society"
+      papers:
+        - "Inferring the Socioeconomic Status of Social Media Users based on Behaviour and Language"
+        - "An Analysis of the User Occupational Class through Twitter Content"
+        - "Studying User Income through Language, Behaviour and Affect in Social Media"
+        - "Predicting and Characterising User Impact on Twitter"

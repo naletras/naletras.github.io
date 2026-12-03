@@ -5,6 +5,7 @@
 {%- assign pubs = site.data.publications -%}
 
 {% if site.data.research %}
+{%- assign short = site.data.publications_settings.short_venues -%}
 <section aria-labelledby="research">
   <h2 class="label" id="research">{% include icon.html name="research" px=17 %}<span>Research themes</span></h2>
   <dl class="themes">
@@ -13,13 +14,30 @@
       <dt class="theme__title">{{ theme.title }}</dt>
       <dd>
         <p class="theme__summary">{{ theme.summary }}</p>
-        {%- if theme.papers %}
-        <ul class="theme__papers">
-          {%- for t in theme.papers %}
-          {%- assign p = pubs | where: "title", t | first %}
-          {%- if p %}
-          <li><a href="{{ p.pdf }}">{% include icon.html name="pdf" px=15 %}<span>{{ p.title }}</span></a><span class="theme__venue">{{ p.venue }} {{ p.year }}</span></li>
-          {%- endif %}
+        {%- if theme.subthemes %}
+        <ul class="subthemes">
+          {%- for st in theme.subthemes %}
+          <li class="subtheme">
+            <span class="subtheme__title">{{ st.title }}</span>
+            <span class="subtheme__papers">[
+              {%- assign n = 0 -%}
+              {%- for t in st.papers -%}
+                {%- assign p = pubs | where: "title", t | first -%}
+                {%- if p -%}
+                  {%- assign yy = p.year | append: "" | slice: 2, 2 -%}
+                  {%- assign v = short[p.venue] | default: p.venue -%}
+                  {%- if v contains " Findings" -%}
+                    {%- assign label = v | remove: " Findings" | append: yy | append: " Findings" -%}
+                  {%- else -%}
+                    {%- assign label = v | append: yy -%}
+                  {%- endif -%}
+                  {%- if n > 0 %}, {% endif -%}
+                  <a href="{{ p.pdf | default: '/publications/' }}" title="{{ p.title | escape }}" aria-label="{{ p.title | escape }} ({{ p.venue }} {{ p.year }})">{{ label }}</a>
+                  {%- assign n = n | plus: 1 -%}
+                {%- endif -%}
+              {%- endfor -%}
+            ]</span>
+          </li>
           {%- endfor %}
         </ul>
         {%- endif %}

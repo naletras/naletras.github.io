@@ -1,5 +1,6 @@
 ---
 permalink: /join/
+layout: page
 title: "Join the group"
 description: "PhD, postdoc and visiting opportunities in Nikos Aletras's NLP group at the University of Sheffield."
 ---

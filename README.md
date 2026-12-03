@@ -8,7 +8,7 @@ Pushing to `master` publishes the site within a minute or two.
 | What | File |
 |---|---|
 | About (homepage) bio | `_pages/about.md` |
-| Homepage research themes | `_data/research.yml` |
+| Homepage research themes, subthemes and their papers | `_data/research.yml` |
 | Publications | `_data/publications.yml` |
 | Team (members, alumni, photos) | `_data/team.yml` |
 | Talks | `_data/talks.yml` |

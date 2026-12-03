@@ -10,3 +10,11 @@ type_labels:
   workshop: "Workshop papers"
   preprint: "Preprints"
   thesis: "Thesis"
+
+# Short venue names for the [ACL26]-style links on the homepage.
+# Venues not listed here are used as they are.
+short_venues:
+  "PeerJ Computer Science": "PeerJ"
+  "PLOS ONE": "PLOS-ONE"
+  "NAACL-HLT": "NAACL"
+  "Natural Legal Language Processing Workshop (NAACL)": "NLLP"

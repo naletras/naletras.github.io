@@ -47,6 +47,16 @@ description: "Publications by Nikos Aletras on natural language processing: lang
   </aside>
 
   <div class="body body--wide">
+    <div class="pub-bar" id="pub-bar" hidden>
+      <div class="sort" role="group" aria-label="Sort publications">
+        <button type="button" data-sort="year" aria-pressed="true">year</button>
+        <button type="button" data-sort="type" aria-pressed="false">type</button>
+      </div>
+      <label class="pub-bar__jump"><span class="visually-hidden">Jump to</span>
+        <select id="pub-jump"><option value="">Jump to…</option></select>
+      </label>
+    </div>
+
     <div id="pub-by-year" data-view="year">
       {%- for y in years %}
       <section class="pub-group" aria-labelledby="y{{ y.name }}">
