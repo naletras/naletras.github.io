@@ -251,6 +251,7 @@ a.entry__title:hover { text-decoration: underline; text-decoration-color: var(--
 .prose > :first-child { margin-top: 0; }
 .prose p { margin: 0 0 16px; }
 .prose h2 { margin: 40px 0 12px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 16px; font-weight: 600; }
+.prose h2 .icon { margin-right: 8px; vertical-align: -3px; color: var(--muted); }
 .prose ul { margin: 0 0 16px; padding-left: 1.1em; }
 .prose li { margin: 6px 0; }
 .prose h3 { margin: 28px 0 10px; font-size: 16px; font-weight: 600; }

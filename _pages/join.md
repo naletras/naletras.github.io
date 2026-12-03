@@ -3,11 +3,17 @@ permalink: /join/
 layout: page
 title: "Join the lab"
 description: "PhD, postdoc and visiting opportunities in Nikos Aletras's NLP lab at the University of Sheffield."
+# Icon for each section heading: the heading's {#name} on the left, an icon from _includes/icon.html on the right.
+icons:
+  phd-students: scholar
+  visiting-phd-researchers: globe
+  postdoctoral-researchers: staff
+  internships: info
 ---
 
 {% include base_path %}
 
-## PhD students
+## PhD students {#phd-students}
 
 **Open positions.** I advertise funded PhD positions on this page as soon as they become available. 
 
@@ -25,11 +31,11 @@ description: "PhD, postdoc and visiting opportunities in Nikos Aletras's NLP lab
 
 **How to apply.** Applications are made online through the University's [application portal](https://www.sheffield.ac.uk/cs/phd-study/apply). PhD cohorts start in October or February.
 
-## Visiting PhD researchers
+## Visiting PhD researchers {#visiting-phd-researchers}
 
 I'm always happy to host visiting PhD students working on topics related to my research, for visits of up to three months. Visits need to be fully funded, so please get in touch once you have funding to cover your travel, accommodation and subsistence for the whole visit. Then email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include a short plan of what you'd like to work on and the dates you have in mind. 
 
-## Postdoctoral researchers
+## Postdoctoral researchers {#postdoctoral-researchers}
 
 **Open positions.** Postdoc positions are advertised on this page, as well as on [jobs.ac.uk](https://www.jobs.ac.uk/) and the [University of Sheffield jobs site](https://jobsite.sheffield.ac.uk/), whenever funding is available. 
 
@@ -37,6 +43,6 @@ I'm always happy to host visiting PhD students working on topics related to my r
 
 **Fellowships.** I'm keen to support applications for [Marie Skłodowska-Curie Actions (MSCA) Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) on topics closely related to my research, from strong candidates with a proven track record of publications in top-tier NLP and ML venues. If this sounds like you, please email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include your CV and a short outline of the project you'd like to propose.
 
-## Internships
+## Internships {#internships}
 
 Thank you for your interest in the lab. Unfortunately, I don't offer in-person or remote internships, whether for undergraduate or master's students or anyone else, so I'm not able to take up internship requests.

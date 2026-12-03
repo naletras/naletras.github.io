@@ -1,12 +1,22 @@
 ---
 layout: default
 ---
-{%- comment -%} Text pages (Teaching, Join, 404): title on the left, text on the right. {%- endcomment -%}
+{%- comment -%}
+  Text pages (Teaching, Join, Writing, 404): title on the left, text on the right.
+  A page can give its section headings icons with an "icons:" list in its front matter.
+{%- endcomment -%}
+{%- assign html = content -%}
+{%- for pair in page.icons -%}
+  {%- capture plain %}<h2 id="{{ pair[0] }}">{% endcapture -%}
+  {%- assign icon_name = pair[1] -%}
+  {%- capture with_icon %}<h2 id="{{ pair[0] }}">{% include icon.html name=icon_name px=17 %}{% endcapture -%}
+  {%- assign html = html | replace: plain, with_icon -%}
+{%- endfor -%}
 <div class="wrap cols">
   <div class="side">
     <h1 class="page-title">{{ page.title }}</h1>
   </div>
   <div class="body prose">
-{{ content }}
+{{ html }}
   </div>
 </div>

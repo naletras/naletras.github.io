@@ -3,6 +3,13 @@ permalink: /writing/
 layout: page
 title: "How to write *ACL papers"
 description: "A short guide by Nikos Aletras on writing papers for ACL, EMNLP, NAACL and other NLP venues: structure, section-by-section advice, clarity and LaTeX tips."
+# Icon for each main section heading: the heading's {#name} on the left, an icon from _includes/icon.html on the right.
+icons:
+  venues: publications
+  general-advice: research
+  structure: dblp
+  clarity: code
+  improving: writing
 ---
 
 {% comment %}
@@ -12,7 +19,7 @@ description: "A short guide by Nikos Aletras on writing papers for ACL, EMNLP, N
 
 <p class="muted">{% include icon.html name="github" px=16 %} v1.4, 1 June 2026. Also on <a href="https://github.com/Niko-Group/paper_writing_info">GitHub</a>.</p>
 
-## Main NLP venues
+## Main NLP venues {#venues}
 
 - Top-tier NLP conferences (\*ACL):
   - ACL, EMNLP, NAACL, EACL, AACL
@@ -60,7 +67,7 @@ To have good chances to get your paper accepted, it should typically make at lea
 
 You need solid and thorough experiments, in-depth analysis, and… it has to be **written very well**!
 
-## General advice
+## General advice {#general-advice}
 
 - Start writing early
 - Keep the sentences (paragraphs) short (brief) and concise
@@ -69,7 +76,7 @@ You need solid and thorough experiments, in-depth analysis, and… it has to be 
 - Highlight the important results, offer an in-depth and convincing analysis
 - **Convince** the reviewers that your paper presents a useful/important contribution for the NLP community!
 
-## Structuring your paper
+## Structuring your paper {#structure}
 
 Typically a long paper should consist of the following sections:
 
@@ -155,7 +162,7 @@ If your paper presents a new dataset, then you should include a dedicated sectio
 - Make sure that the format of the references is correct and capitalisation is OK. Always use bibtex.
 - Cite the published version of the paper instead of the arXiv version when possible.
 
-## Improving paper clarity and LaTeX tips
+## Improving paper clarity and LaTeX tips {#clarity}
 
 - Equations should be well defined and explained in the text.
 - Tables/Figures should be well placed/formatted.
@@ -176,7 +183,7 @@ If your paper presents a new dataset, then you should include a dedicated sectio
   - Beware: LLMs hallucinate. Always double check and post-edit the text and references.
   - Make sure you clean up "GenAIisms" such as delve, meticulous, significant (without providing statistical significance tests); commas should be placed after quoted text (`"quoted text,"` -> `"quoted text",`) etc.
 
-## Improving your writing
+## Improving your writing {#improving}
 
 - Practice... a lot!
 - Have a reading routine by blocking time to read every week. Typically, try to read a good number of papers (the [ACL Anthology](https://aclanthology.org/) and arXiv).
