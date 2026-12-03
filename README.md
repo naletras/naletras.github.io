@@ -15,8 +15,9 @@ Pushing to `master` publishes the site within a minute or two.
 | Press | `_data/press.yml` |
 | Teaching | `_pages/teaching.md` |
 | Join the lab | `_pages/join.md` |
+| Paper writing guide (copy of the `Niko-Group/paper_writing_info` README) | `_pages/writing.md` |
 | Top menu (order, icons, pastel colours) | `_data/navigation.yml` |
-| Greek pages (bio, Teaching, Join) | `_pages/el/` |
+| Greek pages (bio, Teaching, Join, Writing) | `_pages/el/` |
 | Greek menu, headings, buttons and labels | `_data/i18n.yml` |
 | Name, title, contact and profile links | `author:` section of `_config.yml` |
 | PDFs and other downloads | `files/` |
@@ -64,7 +65,7 @@ Each data file starts with a short comment showing a ready-to-copy block. Paste 
 The site is in English at `/` and in Greek at `/el/`. The link beside the name (ΕΛ / EN) opens the same page in the other language.
 
 * **Lists are shared.** Publications, talks, press and team come from the same data files, so a new paper or talk appears in both languages. Paper and talk titles stay in English.
-* **Text pages exist twice.** When you change `_pages/about.md`, `_pages/teaching.md` or `_pages/join.md`, make the same change in the file of the same name in `_pages/el/`.
+* **Text pages exist twice.** When you change `_pages/about.md`, `_pages/teaching.md`, `_pages/join.md` or `_pages/writing.md`, make the same change in the file of the same name in `_pages/el/`.
 * **Labels** (menu, headings, buttons, month names, "code"/"data" link names) are in `_data/i18n.yml`, English under `en:` and Greek under `el:`. Greek menu names are `title_el` in `_data/navigation.yml`.
 * **Greek wording inside data files** is optional and sits next to the English: `title_el`, `summary_el`, `note_el` in `_data/research.yml`; `title_el`, `note_el`, `role_el`, `label_el` in `_data/team.yml`. Where it is missing, the English text is shown.
 * A new page needs `lang: el` and a permalink starting with `/el/` in its Greek file.

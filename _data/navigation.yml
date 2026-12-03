@@ -39,6 +39,12 @@ main:
     icon: press
     tone: "#DCEFC2"
 
+  - title: "Writing"
+    title_el: "Συγγραφή"
+    url: /writing/
+    icon: writing
+    tone: "#BFE9EC"
+
   - title: "Join us"
     title_el: "Γίνε μέλος"
     url: /join/

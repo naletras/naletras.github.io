@@ -95,12 +95,11 @@ strong { font-weight: 600; }
   background: var(--tone, #F2F2F4); text-decoration: none;
   transition: box-shadow .15s ease;
 }
-/* Greek menu names are longer: tighten the menu a little so the header keeps the
-   same one-row layout as the English pages. */
+/* Wide screens: the menu is a tidy block of two rows of four, at the top right.
+   It is the same in English and Greek, whose menu names are longer. */
 @media (min-width: 960px) {
-  html[lang="el"] .brand { flex-basis: 250px; }
-  html[lang="el"] .site-nav ul { gap: 4px; }
-  html[lang="el"] .site-nav a { padding-left: 9px; padding-right: 9px; }
+  .site-nav ul { display: grid; grid-template-columns: repeat(4, auto); justify-content: end; }
+  .site-nav a { display: flex; }
 }
 .site-nav a:hover { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .4); }
 .site-nav a[aria-current="page"] { box-shadow: inset 0 0 0 1.5px var(--ink); font-weight: 600; }
@@ -251,6 +250,12 @@ a.entry__title:hover { text-decoration: underline; text-decoration-color: var(--
 .prose h2 { margin: 40px 0 12px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 16px; font-weight: 600; }
 .prose ul { margin: 0 0 16px; padding-left: 1.1em; }
 .prose li { margin: 6px 0; }
+.prose h3 { margin: 28px 0 10px; font-size: 16px; font-weight: 600; }
+.prose ul ul { margin: 2px 0 6px; }
+.prose blockquote { margin: 0 0 16px; padding: 12px 16px; border-left: 3px solid var(--soft); background: #F7F7F8; border-radius: 0 4px 4px 0; color: #33333A; }
+.prose blockquote p:last-child { margin-bottom: 0; }
+.prose code { padding: 1px 5px; border-radius: 3px; background: #F2F2F4; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; overflow-wrap: anywhere; }
+.prose .muted .icon { vertical-align: -3px; margin-right: 6px; }
 
 /* ---- Footer ---- */
 .site-footer { border-top: 1px solid var(--rule); }
