@@ -122,6 +122,7 @@ strong { font-weight: 600; }
 .bio p { margin: 0; }
 .bio p + .label { margin-top: 56px; }
 .themes { margin: 0; display: flex; flex-direction: column; gap: 28px; }
+.theme:nth-child(even) { margin: 0 -20px; padding: 20px; background: #F7F7F8; border-radius: 6px; }
 .theme__title { font-weight: 600; }
 .theme dd { margin: 2px 0 0; }
 .theme__summary { margin: 0 0 10px; color: var(--muted); }
@@ -244,6 +245,7 @@ a.entry__title:hover { text-decoration: underline; text-decoration-color: var(--
   .alumni__none { display: none; }
   .side__profiles { display: none; }
   .pub__venue { flex-basis: 100%; }
+  .theme:nth-child(even) { margin: 0 -12px; padding: 16px 12px; }
   .subtheme__title { flex-basis: 100%; }
 }
 
