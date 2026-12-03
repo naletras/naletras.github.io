@@ -7,15 +7,22 @@ description: "PhD, postdoc and visiting opportunities in Nikos Aletras's NLP gro
 
 {% include base_path %}
 
-My group is part of the [NLP Group](https://www.sheffield.ac.uk/dcs/research/groups/natural-language-processing) at the School of Computer Science, University of Sheffield. We work on efficient language models, interpretability and reasoning, and NLP for law and society (see the [research themes]({{ base_path }}/#research) and [publications]({{ base_path }}/publications/)).
+My lab is part of the [NLP Group](https://www.sheffield.ac.uk/dcs/research/groups/natural-language-processing) at the School of Computer Science, University of Sheffield. We work on efficient language models, interpretability and reasoning, and NLP for law (see the [research themes]({{ base_path }}/#research) and [publications]({{ base_path }}/publications/)).
 
 ## PhD students
 
-If you are interested in doing a PhD with me on topics related to my research, please email me at {% include email.html %}. It helps if your email includes:
+**Open positions.** Funded PhD positions in my lab are advertised on this page when they become available. There are none at the moment.
 
-* your CV and transcripts (undergraduate and, if you have one, master's);
-* a short description (about one page) of the research questions you would like to work on, and how they relate to the group's work;
-* how you plan to fund your PhD, if you already know (for example a studentship you are applying for or a scholarship).
+**Before you get in touch.** I receive far more enquiries than I can answer, so please check the following first:
+
+* If no position is advertised above, please only get in touch if you have already secured funding or have identified a specific funding source you are applying to. Unfortunately, without funding I am unable to take on PhD students, so I won't be able to help.
+* I am not able to support applications for Commonwealth Scholarships.
+* If you are applying from China, please read the University's [Sheffield–China Scholarships Council PhD Scholarship Programme](https://sheffield.ac.uk/postgraduate/phd/scholarships/csc) page before getting in touch.
+
+**How to get in touch.** If you have confirmed funding, or a specific funding source you are applying to, I would be glad to hear from you. Please email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include:
+
+* your CV;
+* a short paragraph on the topic or area you would like to work on, and how it relates to my lab's research.
 
 **Funding and applications.** Funded studentships in the School are listed on its [PhD opportunities](https://www.sheffield.ac.uk/cs/postgraduate/studentships) page, and the [application process](https://www.sheffield.ac.uk/cs/phd-study/apply) is described on the School's website. Most PhD students start in September or October.
 
