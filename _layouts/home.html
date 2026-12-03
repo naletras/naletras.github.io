@@ -12,8 +12,10 @@ layout: default
     <p class="address">{% include icon.html name="pin" px=18 %}<span>School of Computer Science<br>{{ site.author.employer }}, UK</span></p>
   </aside>
   <div class="body stack">
+    {%- capture bio_h2 %}<h2 class="label" id="bio">{% include icon.html name="bio" px=17 %}{% endcapture -%}
+    {%- capture interests_h2 %}<h2 class="label" id="research-interests">{% include icon.html name="interests" px=17 %}{% endcapture %}
     <section class="bio" aria-label="About">
-{{ content }}
+{{ content | replace: '<h2 id="bio">', bio_h2 | replace: '<h2 id="research-interests">', interests_h2 }}
     </section>
     {% include home/sections.html %}
   </div>
