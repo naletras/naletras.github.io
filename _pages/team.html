@@ -23,7 +23,7 @@ author_profile: true
 {% for key in groups %}
 {%- assign g = team[key] -%}
 <section class="team-section" aria-labelledby="team-{{ key }}">
-  <h2 id="team-{{ key }}">{{ g.title }} <span class="pub-group__count">{{ g.members | size }}</span></h2>
+  <h2 id="team-{{ key }}">{{ g.title }}</h2>
   <ul class="people">
     {%- for m in g.members %}
     {%- assign parts = m.name | split: " " %}
@@ -45,7 +45,7 @@ author_profile: true
 </aside>
 
 <section class="team-section" aria-labelledby="alumni">
-  <h2 id="alumni">Past Members and Visitors <span class="pub-group__count">{{ team.alumni | size }}</span></h2>
+  <h2 id="alumni">Past Members and Visitors</h2>
   <div class="alumni" role="table" aria-label="Past members and visitors">
     <div class="alumni__row alumni__row--head" role="row">
       <span role="columnheader">Name</span>

@@ -11,7 +11,6 @@ author_profile: true
 {%- assign talks = site.data.talks -%}
 {%- assign years = talks | group_by: "year" | sort: "name" | reverse -%}
 
-<p class="pub-profiles">{{ talks | size }} talks and lectures since {{ years.last.name }}.</p>
 
 <nav class="pub-jump" aria-label="Jump to year">
   {%- for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor -%}
@@ -19,7 +18,7 @@ author_profile: true
 
 {% for y in years %}
 <section class="pub-group" aria-labelledby="y{{ y.name }}">
-  <h2 class="pub-group__title" id="y{{ y.name }}">{{ y.name }} <span class="pub-group__count">{{ y.items | size }}</span></h2>
+  <h2 class="pub-group__title" id="y{{ y.name }}">{{ y.name }}</h2>
   <ul class="talk-list">
     {%- for t in y.items %}
     <li class="talk">

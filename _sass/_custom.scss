@@ -151,7 +151,9 @@
 }
 
 .pub__links a {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
   margin-left: 0.3em;
   padding: 0 0.45em;
   border: 1px solid mix(#fff, $link-color, 60%);

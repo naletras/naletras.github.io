@@ -11,7 +11,11 @@
   <span class="pub__venue">{{ pub.venue }}</span>
   {%- if pub.award %} <span class="pub__award"><span aria-hidden="true">🏆</span> {{ pub.award }}</span>{% endif %}
   <span class="pub__links">
-    {%- if pub.pdf %} <a href="{{ pub.pdf }}">pdf</a>{% endif -%}
-    {%- for l in pub.links %} <a href="{{ l.url }}">{{ l.label }}</a>{% endfor -%}
+    {%- if pub.pdf %} <a href="{{ pub.pdf }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> pdf</a>{% endif -%}
+    {%- for l in pub.links -%}
+      {%- assign lab = l.label | downcase -%}
+      {%- if lab contains "code" %}{% assign ic = "fas fa-code" %}{% elsif lab contains "data" %}{% assign ic = "fas fa-database" %}{% elsif lab contains "model" %}{% assign ic = "fas fa-cube" %}{% elsif lab contains "demo" %}{% assign ic = "fas fa-play-circle" %}{% else %}{% assign ic = "fas fa-link" %}{% endif %}
+      <a href="{{ l.url }}"><i class="{{ ic }}" aria-hidden="true"></i> {{ l.label }}</a>
+    {%- endfor -%}
   </span>
 </li>

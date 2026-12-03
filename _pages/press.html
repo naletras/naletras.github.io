@@ -29,14 +29,14 @@ author_profile: true
 </section>
 {% endif %}
 
-<h2 class="press-all">All coverage <span class="pub-group__count">{{ press | size }}</span></h2>
+<h2 class="press-all">All coverage</h2>
 <nav class="pub-jump" aria-label="Jump to year">
   {%- for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor -%}
 </nav>
 
 {% for y in years %}
 <section class="pub-group" aria-labelledby="y{{ y.name }}">
-  <h3 class="pub-group__title" id="y{{ y.name }}">{{ y.name }} <span class="pub-group__count">{{ y.items | size }}</span></h3>
+  <h3 class="pub-group__title" id="y{{ y.name }}">{{ y.name }}</h3>
   <ul class="press-list">
     {%- for p in y.items %}
     <li class="press-item">
