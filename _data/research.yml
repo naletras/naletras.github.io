@@ -1,26 +1,32 @@
 # ---------------------------------------------------------------------------
-# Research themes shown on the homepage. DRAFT: edit freely.
+# Research themes shown on the homepage.
 # "papers" must match titles in _data/publications.yml exactly
-# (venue, year and PDF link are filled in automatically).
+# (venue, year and PDF link are filled in automatically). Newest first.
+# Key papers were chosen in Dec 2026 to balance highly cited work with recent
+# papers at top venues (ACL, EMNLP, NAACL, CL, TACL, COLM).
 # ---------------------------------------------------------------------------
 
 - title: "Efficient language models"
   summary: "Making language models cheaper to train, adapt and run, especially for new domains and languages: vocabulary and tokenizer adaptation, compression, quantization and pruning, and leaner model architectures."
   papers:
-    - "How Can We Effectively Expand the Vocabulary of LLMs with 0.01GB of Target Language Text?"
-    - "Self-calibration for Language Model Quantization and Pruning"
+    - "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates"
     - "MultiHashFormer: Hash-based Generative Language Models"
+    - "How Can We Effectively Expand the Vocabulary of LLMs with 0.01GB of Target Language Text?"
+    - "On the Impact of Calibration Data in Post-training Quantization and Pruning"
 
 - title: "Interpretability and reasoning"
   summary: "Understanding why language models make the predictions they do: faithful explanations, how chain-of-thought shapes model behaviour, and how controllable and reliable model reasoning is."
   papers:
-    - "Improving the Faithfulness of Attention-based Explanations with Task-specific Information for Text Classification"
+    - "Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models"
     - "Analysing Chain of Thought Dynamics: Active Guidance or Unfaithful Post-hoc Rationalisation?"
-    - "Compliance versus Sensibility: On the Reasoning Controllability in Large Language Models"
+    - "Improving the Faithfulness of Attention-based Explanations with Task-specific Information for Text Classification"
+    - "Paragraph-level Rationale Extraction through Regularization: A case study on European Court of Human Rights Cases"
 
 - title: "NLP for law and society"
   summary: "Language technology for legal text and computational social science, starting with the first NLP approach to predicting judicial decisions in 2016 and continuing with legal benchmarks and the analysis of online content."
   papers:
-    - "Predicting Judicial Decisions of the European Court of Human Rights: A Natural Language Processing Perspective"
+    - "How Much is a Human Right Worth? ECtHR-NPD: A Benchmark for Predicting Non-Pecuniary Damage Awards"
+    - "Enhancing Data Quality through Simple De-duplication: Navigating Responsible Computational Social Science Research"
     - "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English"
-    - "A Multimodal Analysis of Influencer Content on Twitter"
+    - "LEGAL-BERT: The Muppets straight out of Law School"
+    - "Predicting Judicial Decisions of the European Court of Human Rights: A Natural Language Processing Perspective"

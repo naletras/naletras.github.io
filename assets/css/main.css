@@ -132,9 +132,6 @@ strong { font-weight: 600; }
 .callout { display: flex; gap: 14px; padding: 18px 20px; background: var(--wash); border-radius: 4px; }
 .callout p { margin: 0; }
 .callout .icon { margin-top: 2px; }
-.news-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
-.news-list li { display: flex; flex-wrap: wrap; gap: 2px 20px; padding: 10px 0; border-bottom: 1px solid var(--rule); }
-.news-list__date { flex: 0 0 72px; color: var(--muted); }
 
 /* ---- Publications ---- */
 .side--tools { display: flex; flex-direction: column; gap: 28px; }

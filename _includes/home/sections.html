@@ -1,6 +1,6 @@
 {%- comment -%}
-  Homepage sections under the bio: research themes (_data/research.yml),
-  the PhD call-out, and News (_data/news.yml, shown only when it has items).
+  Homepage sections under the bio: research themes (_data/research.yml)
+  and the PhD call-out.
 {%- endcomment -%}
 {%- assign pubs = site.data.publications -%}
 
@@ -34,14 +34,3 @@
   {% include icon.html name="join" px=20 %}
   <p><strong>Prospective PhD students.</strong> If you are interested in doing a PhD with me related to topics of my research, please drop me an email (<a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>). <a href="{{ '/join/' | relative_url }}">How to get in touch</a></p>
 </aside>
-
-{% if site.data.news and site.data.news.size > 0 %}
-<section aria-labelledby="news">
-  <h2 class="label" id="news">{% include icon.html name="news" px=17 %}<span>News</span></h2>
-  <ul class="news-list">
-    {%- for n in site.data.news limit: 6 %}
-    <li><span class="news-list__date">{{ n.date }}</span><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
-    {%- endfor %}
-  </ul>
-</section>
-{% endif %}

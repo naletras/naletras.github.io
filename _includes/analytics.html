@@ -1,0 +1,19 @@
+{%- comment -%}
+  Visitor analytics, set in the analytics: section of _config.yml.
+  Only added to the live site (GitHub Pages builds with JEKYLL_ENV=production).
+{%- endcomment -%}
+{%- assign an = site.analytics -%}
+{%- if jekyll.environment == "production" and an.provider -%}
+{%- case an.provider -%}
+{%- when "goatcounter" -%}{% if an.goatcounter_code %}
+<script data-goatcounter="https://{{ an.goatcounter_code }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{%- endif -%}
+{%- when "cloudflare" -%}{% if an.cloudflare_token %}
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ an.cloudflare_token }}"}'></script>
+{%- endif -%}
+{%- when "google" -%}{% if an.google_id %}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ an.google_id }}"></script>
+<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '{{ an.google_id }}');</script>
+{%- endif -%}
+{%- endcase -%}
+{%- endif -%}

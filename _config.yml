@@ -35,13 +35,18 @@ social:
     - "https://github.com/naletras"
     - "https://twitter.com/nikaletras"
 
-# Analytics
-# The old Google Universal Analytics script was removed (Google shut UA down).
-# To add analytics later set provider to "google" (GA4 tag id in tracking_id) or "custom".
+# Analytics (off until a provider and its code are filled in)
+# Visits are counted only on the live site, never in a local preview.
+#   goatcounter: free for personal sites, no cookies. Sign up at goatcounter.com,
+#                pick a code (e.g. "nikosaletras"), put it in goatcounter_code.
+#   cloudflare:  free, no cookies. Cloudflare dashboard > Web Analytics > Add a site,
+#                copy the token from the snippet into cloudflare_token.
+#   google:      Google Analytics 4 (uses cookies). Put the G-XXXXXXX id in google_id.
 analytics:
-  provider               : false
-  google:
-    tracking_id          :
+  provider          : false        # goatcounter | cloudflare | google | false
+  goatcounter_code  :
+  cloudflare_token  :
+  google_id         :
 
 
 # Site Author (shown in the profile sidebar)
