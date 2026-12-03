@@ -1,20 +1,41 @@
 {%- comment -%}
   One publication, from _data/publications.yml (expects `pub`).
-  On the Greek pages the paper stays in English and only the link labels are translated.
+  On the Greek pages the title is title_el (if set), author names come from
+  _data/authors_el.yml and the link labels from _data/i18n.yml.
   Title links to the PDF; N. Aletras is highlighted; extra links get an icon chosen by their label.
 {%- endcomment -%}
 {%- assign me = site.data.publications_settings.highlight_author | default: "N. Aletras" -%}
 {%- assign me_html = '<span class="pub__me">' | append: me | append: '</span>' -%}
-{%- capture search %}{{ pub.title }} {{ pub.authors }} {{ pub.venue }} {{ pub.year }}{% endcapture -%}
-<li class="pub"{% if lang != "en" %} lang="en"{% endif %} data-search="{{ search | downcase | strip_newlines | escape }}">
+{%- assign title = pub.title -%}{%- assign authors = pub.authors -%}{%- assign title_lang = "en" -%}
+{%- if lang == "el" -%}
+  {%- if pub.title_el %}{% assign title = pub.title_el %}{% assign title_lang = "el" %}{% endif -%}
+  {%- comment %} Author names in Greek, one by one, from _data/authors_el.yml {% endcomment -%}
+  {%- assign names = pub.authors | replace: " and ", ", " | split: "," -%}
+  {%- assign authors = "" -%}
+  {%- for n in names -%}
+    {%- assign name = n | strip -%}
+    {%- if name == "" %}{% continue %}{% endif -%}
+    {%- assign name = site.data.authors_el[name] | default: name -%}
+    {%- if authors == "" %}{% assign authors = name %}{% else %}{% assign authors = authors | append: "|" | append: name %}{% endif -%}
+  {%- endfor -%}
+  {%- assign names = authors | split: "|" -%}
+  {%- assign authors = "" -%}
+  {%- for name in names -%}
+    {%- if forloop.first %}{% assign authors = name %}{% elsif forloop.last %}{% assign authors = authors | append: " και " | append: name %}{% else %}{% assign authors = authors | append: ", " | append: name %}{% endif -%}
+  {%- endfor -%}
+  {%- assign me = site.data.authors_el[me] | default: me -%}
+  {%- assign me_html = '<span class="pub__me">' | append: me | append: '</span>' -%}
+{%- endif -%}
+{%- capture search %}{{ pub.title }} {{ pub.authors }} {{ pub.venue }} {{ pub.year }}{% if lang == "el" %} {{ title }} {{ authors }}{% endif %}{% endcapture -%}
+<li class="pub" data-search="{{ search | downcase | strip_newlines | escape }}">
   <div class="pub__main">
-    {%- if pub.pdf %}<a class="pub__title" href="{{ pub.pdf }}">{{ pub.title }}</a>{% else %}<span class="pub__title">{{ pub.title }}</span>{% endif %}
-    <span class="pub__authors">{{ pub.authors | replace: me, me_html }}</span>
+    {%- if pub.pdf %}<a class="pub__title" href="{{ pub.pdf }}"{% if title_lang != lang %} lang="{{ title_lang }}"{% endif %}>{{ title }}</a>{% else %}<span class="pub__title"{% if title_lang != lang %} lang="{{ title_lang }}"{% endif %}>{{ title }}</span>{% endif %}
+    <span class="pub__authors">{{ authors | replace: me, me_html }}</span>
     {%- if pub.award %}
     <span class="pub__award">{% include icon.html name="award" px=15 %}<span>{{ pub.award }}</span></span>
     {%- endif %}
     {%- if pub.pdf or pub.links %}
-    <span class="pub__links"{% if lang != "en" %} lang="{{ lang }}"{% endif %}>
+    <span class="pub__links">
       {%- if pub.pdf %}<a href="{{ pub.pdf }}">{% include icon.html name="pdf" px=15 %}<span>PDF</span></a>{% endif -%}
       {%- for l in pub.links -%}
         {%- assign lab = l.label | downcase -%}

@@ -43,7 +43,7 @@
               {%- endif -%}
             {%- endfor -%}
             {%- assign bases = bases | split: "|" -%}{%- assign tails = tails | split: "|" -%}{%- assign found = found | split: "|" -%}
-            <span class="subtheme__papers"{% if lang != "en" %} lang="en"{% endif %}>[
+            <span class="subtheme__papers">[
               {%- for pt in found -%}
                 {%- assign p = pubs | where: "title", pt | first -%}
                 {%- assign i = forloop.index0 -%}
@@ -59,9 +59,10 @@
                 {%- assign letter = "" -%}
                 {%- if total > 1 -%}{%- assign letter = "abcdefghijklmnopqrstuvwxyz" | slice: before, 1 -%}{%- endif -%}
                 {%- assign label = bases[i] | append: letter | append: tails[i] -%}
+                {%- assign ptitle = p.title -%}{%- if lang == "el" and p.title_el %}{% assign ptitle = p.title_el %}{% endif -%}
                 {%- unless forloop.first %}, {% endunless -%}
                 {%- assign fallback = root | append: '/publications/' -%}
-                <a href="{{ p.pdf | default: fallback }}" title="{{ p.title | escape }}" aria-label="{{ label }}: {{ p.title | escape }}">{{ label }}</a>
+                <a href="{{ p.pdf | default: fallback }}" title="{{ ptitle | escape }}" aria-label="{{ label }}: {{ ptitle | escape }}">{{ label }}</a>
               {%- endfor -%}
             ]</span>
           </li>

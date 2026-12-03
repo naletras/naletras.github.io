@@ -40,7 +40,7 @@ main:
     tone: "#DCEFC2"
 
   - title: "Join us"
-    title_el: "Ελάτε μαζί μας"
+    title_el: "Γίνε μέλος"
     url: /join/
     icon: join
     tone: "#FBEFAE"
