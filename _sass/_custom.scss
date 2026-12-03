@@ -97,7 +97,8 @@
   margin-bottom: 1.75em;
 }
 
-.archive .pub-group__title {
+.archive .pub-group__title,
+.page__content .pub-group__title {
   display: flex;
   align-items: baseline;
   gap: 0.5em;
@@ -235,4 +236,340 @@
 /* Footer text was too faint to read comfortably */
 .page__footer-copyright {
   color: $dark-gray;
+}
+
+
+/* ==========================================================================
+   Shared bits: call-out box, "more" links
+   ========================================================================== */
+
+.callout {
+  margin: 1.75em 0;
+  padding: 1em 1.25em;
+  border-left: 4px solid $link-color;
+  border-radius: 0 6px 6px 0;
+  background: mix(#fff, $link-color, 94%);
+  font-size: 0.95em;
+  line-height: 1.6;
+
+  strong {
+    color: $darker-gray;
+  }
+}
+
+.more-link {
+  margin-top: 0.5em;
+  font-size: $type-size-6;
+  font-weight: 600;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+/* ==========================================================================
+   Homepage sections
+   ========================================================================== */
+
+.home-section {
+  margin-top: 2.25em;
+
+  > h2 {
+    margin-bottom: 0.75em;
+    padding-bottom: 0.3em;
+    border-bottom: 1px solid $border-color;
+  }
+}
+
+.themes {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1em;
+
+  @include breakpoint($medium) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.theme {
+  padding: 1em 1.1em;
+  border: 1px solid $border-color;
+  border-top: 3px solid $link-color;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.page__content .theme__title {
+  margin: 0 0 0.4em;
+  font-size: $type-size-5;
+}
+
+.page__content .theme__summary {
+  margin: 0 0 0.75em;
+  font-size: 0.85em;
+  line-height: 1.55;
+}
+
+.theme__papers {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8em;
+  line-height: 1.45;
+
+  li {
+    margin: 0 0 0.6em;
+    padding-left: 0.8em;
+    border-left: 2px solid $border-color;
+  }
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.theme__venue {
+  display: block;
+  color: $dark-gray;
+  font-weight: 600;
+}
+
+.news-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    gap: 1em;
+    margin-bottom: 0.5em;
+    font-size: 0.9em;
+  }
+}
+
+.news-list__date {
+  flex: 0 0 5.5em;
+  color: $dark-gray;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Talks
+   ========================================================================== */
+
+.talk-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.talk {
+  margin: 0 0 0.9em;
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.talk__title {
+  display: block;
+  color: $darker-gray;
+  font-weight: 700;
+}
+
+.talk__date {
+  color: $dark-gray;
+  white-space: nowrap;
+
+  &::before {
+    content: "· ";
+  }
+}
+
+/* ==========================================================================
+   Team
+   ========================================================================== */
+
+.team-section {
+  margin-top: 2em;
+}
+
+.page__content .team-section h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid $border-color;
+}
+
+.people {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13.5em, 1fr));
+  gap: 0.75em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+  margin: 0;
+  padding: 0.6em 0.75em;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  line-height: 1.35;
+}
+
+.person__initials {
+  flex: 0 0 2.6em;
+  width: 2.6em;
+  height: 2.6em;
+  border-radius: 50%;
+  background: mix(#fff, $link-color, 85%);
+  color: mix(#000, $link-color, 20%);
+  font-size: 0.85em;
+  font-weight: 700;
+  line-height: 2.6em;
+  text-align: center;
+}
+
+.person__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.person__name {
+  font-weight: 600;
+  font-size: 0.95em;
+}
+
+a.person__name {
+  text-decoration: none;
+}
+
+.person__note {
+  color: $dark-gray;
+  font-size: 0.75em;
+}
+
+.alumni {
+  font-size: 0.85em;
+  line-height: 1.45;
+}
+
+.alumni__row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.1em;
+  padding: 0.6em 0;
+  border-bottom: 1px solid $border-color;
+
+  @include breakpoint($medium) {
+    grid-template-columns: 11em 1fr 1.3fr;
+    gap: 1em;
+  }
+}
+
+.alumni__row--head {
+  display: none;
+  color: $dark-gray;
+  font-size: 0.85em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+
+  @include breakpoint($medium) {
+    display: grid;
+  }
+}
+
+.alumni__name {
+  font-weight: 600;
+}
+
+.alumni__role {
+  color: $dark-gray;
+}
+
+.alumni__arrow {
+  color: $link-color;
+}
+
+.alumni__none {
+  color: $light-gray;
+}
+
+.photo-links {
+  display: flex;
+  gap: 1.5em;
+  padding: 0;
+  list-style: none;
+}
+
+/* ==========================================================================
+   Press
+   ========================================================================== */
+
+.press-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14em, 1fr));
+  gap: 0.75em;
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+}
+
+.press-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
+  margin: 0;
+  padding: 0.9em 1em;
+  border: 1px solid $border-color;
+  border-radius: 6px;
+  line-height: 1.4;
+}
+
+.press-card__outlet {
+  color: $darker-gray;
+  font-size: 0.75em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.press-card__title {
+  font-size: 0.9em;
+  text-decoration: none;
+}
+
+.press-card__year {
+  color: $dark-gray;
+  font-size: 0.75em;
+}
+
+.page__content h2.press-all {
+  margin-top: 1.5em;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+}
+
+.press-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.press-item {
+  margin: 0 0 0.7em;
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.press-item__source {
+  display: block;
+  color: $dark-gray;
+  font-size: 0.9em;
 }

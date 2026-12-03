@@ -7,12 +7,15 @@ Pushing to `master` publishes the site within a minute or two.
 
 | What | File |
 |---|---|
-| About (homepage) | `_pages/about.md` |
-| Publications | `_data/publications.yml` (the page itself is `_pages/publications.html`) |
-| Team | `_pages/team.md` |
+| About (homepage) bio | `_pages/about.md` |
+| Homepage research themes | `_data/research.yml` |
+| Homepage news (optional) | `_data/news.yml` |
+| Publications | `_data/publications.yml` |
+| Team (members, alumni, photos) | `_data/team.yml` |
+| Talks | `_data/talks.yml` |
+| Press | `_data/press.yml` |
 | Teaching | `_pages/teaching.md` |
-| Talks | `_pages/talks.md` |
-| Press | `_pages/press.md` |
+| Join the group | `_pages/join.md` |
 | Top navigation | `_data/navigation.yml` |
 | Name, title, sidebar links, CV link | `author:` section of `_config.yml` |
 | PDFs and other downloads | `files/` |
@@ -45,6 +48,15 @@ Open `_data/publications.yml` (on GitHub: open the file, press the pencil icon) 
 ```
 
 Keep the two-space indentation, and put quotes around text that contains a colon (`:`).
+
+## Adding a talk, press item, team member or news item
+
+Each data file starts with a short comment showing a ready-to-copy block. Paste a new block at the top (newest first) and keep the indentation.
+
+* **Talks** (`_data/talks.yml`): `title`, `event`, `month`, `year`; optional `slides` and `video` links.
+* **Press** (`_data/press.yml`): `title`, `url`, `source`, `year`; `featured: true` plus `outlet: "BBC"` also shows it at the top.
+* **Team** (`_data/team.yml`): add current members under `research_staff` or `phd_students`. When someone leaves, move them to `alumni` with their `role` and where they went `next`.
+* **News** (`_data/news.yml`): replace the `[]` with items. The News section appears on the homepage only when there is at least one item.
 
 ## Adding the CV
 
