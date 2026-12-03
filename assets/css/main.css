@@ -95,11 +95,14 @@ strong { font-weight: 600; }
   background: var(--tone, #F2F2F4); text-decoration: none;
   transition: box-shadow .15s ease;
 }
-/* Wide screens: the menu is a tidy block of two rows of four, at the top right.
-   It is the same in English and Greek, whose menu names are longer. */
+/* Wide screens: all eight menu items sit in one row at the top right, so they are
+   a little more compact here. Same in English and Greek, whose names are longer. */
 @media (min-width: 960px) {
-  .site-nav ul { display: grid; grid-template-columns: repeat(4, auto); justify-content: end; }
-  .site-nav a { display: flex; }
+  .site-header__inner { column-gap: 24px; }
+  .brand { flex-basis: 240px; }
+  .site-nav ul { gap: 4px; }
+  .site-nav a { gap: 5px; min-height: 36px; padding: 6px 8px; font-size: 14.5px; }
+  .site-nav .icon { width: 14px; height: 14px; }
 }
 .site-nav a:hover { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .4); }
 .site-nav a[aria-current="page"] { box-shadow: inset 0 0 0 1.5px var(--ink); font-weight: 600; }
