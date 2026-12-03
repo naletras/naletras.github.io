@@ -1,19 +1,38 @@
-# Main navigation links (shown in the top bar, in this order)
+# Main menu (top right of every page), in this order.
+#   icon: one of the names in _includes/icon.html
+#   tone: the pastel "token" colour behind the menu item
 main:
-  - title: "publications"
+  - title: "About"
+    url: /
+    icon: about
+    tone: "#DCD3FB"
+
+  - title: "Publications"
     url: /publications/
+    icon: publications
+    tone: "#C8EEDB"
 
-  - title: "team"
+  - title: "Team"
     url: /team/
+    icon: team
+    tone: "#FFD9C6"
 
-  - title: "teaching"
+  - title: "Teaching"
     url: /teaching/
+    icon: teaching
+    tone: "#CFE4FA"
 
-  - title: "talks"
+  - title: "Talks"
     url: /talks/
+    icon: talks
+    tone: "#F8D3E2"
 
-  - title: "press"
+  - title: "Press"
     url: /press/
+    icon: press
+    tone: "#DCEFC2"
 
-  - title: "join us"
+  - title: "Join us"
     url: /join/
+    icon: join
+    tone: "#FBEFAE"

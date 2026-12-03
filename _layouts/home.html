@@ -1,5 +1,20 @@
 ---
-layout: single
+layout: default
 ---
+{%- comment -%}
+  Homepage: photo and contact links on the left; bio (from _pages/about.md),
+  research themes and the PhD call-out on the right.
+{%- endcomment -%}
+<div class="wrap cols">
+  <aside class="side side--profile" aria-label="Profile">
+    <img class="portrait" src="{{ '/images/me.jpg' | relative_url }}" width="576" height="576" alt="Portrait of {{ site.author.name }}">
+    {% include contact-links.html %}
+    <p class="address">{% include icon.html name="pin" px=18 %}<span>School of Computer Science<br>{{ site.author.employer }}, UK</span></p>
+  </aside>
+  <div class="body stack">
+    <section class="bio" aria-label="About">
 {{ content }}
-{% include home/sections.html %}
+    </section>
+    {% include home/sections.html %}
+  </div>
+</div>

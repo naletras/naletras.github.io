@@ -1,0 +1,25 @@
+{%- comment -%}
+  Site header: name and role on the left, the main menu on the right.
+  Menu items, icons and their pastel colours come from _data/navigation.yml.
+{%- endcomment -%}
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <div class="brand">
+      {%- if page.url == "/" %}
+      <h1 class="brand__name"><a href="{{ '/' | relative_url }}">{{ site.author.name }}</a></h1>
+      {%- else %}
+      <p class="brand__name"><a href="{{ '/' | relative_url }}">{{ site.author.name }}</a></p>
+      {%- endif %}
+      <p class="brand__role">{{ site.author.bio }}, {{ site.author.employer }}</p>
+    </div>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        {%- for link in site.data.navigation.main %}
+        {%- assign current = false -%}
+        {%- if page.url == link.url %}{% assign current = true %}{% endif %}
+        <li><a href="{{ link.url | relative_url }}" style="--tone: {{ link.tone }}"{% if current %} aria-current="page"{% endif %}>{% include icon.html name=link.icon %}<span>{{ link.title }}</span></a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

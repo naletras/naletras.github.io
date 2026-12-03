@@ -1,10 +1,9 @@
 ---
+layout: default
 permalink: /press/
 title: "Press"
 description: "Media coverage of Nikos Aletras's research, including legal judgement prediction and online misinformation."
-author_profile: true
 ---
-{% include base_path %}
 {% comment %}
   Press items are listed in _data/press.yml (newest first). Edit that file to add coverage.
 {% endcomment %}
@@ -12,39 +11,47 @@ author_profile: true
 {%- assign featured = press | where: "featured", true -%}
 {%- assign years = press | group_by: "year" | sort: "name" | reverse -%}
 
-<p>Here is a selection of media coverage of my research and various interviews.</p>
+<div class="wrap page-rows">
+  <div class="row row--first">
+    <div class="row__label"><h1 class="page-title">Press</h1></div>
+    <div class="row__body">
+      <p class="lede">Here is a selection of media coverage of my research and various interviews.</p>
+      <nav class="jump" aria-label="Jump to year">
+        {%- for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor -%}
+      </nav>
+    </div>
+  </div>
 
-{% if featured.size > 0 %}
-<section class="press-featured" aria-labelledby="featured">
-  <h2 id="featured">Featured coverage</h2>
-  <ul class="press-cards">
-    {%- for p in featured %}
-    <li class="press-card">
-      <span class="press-card__outlet">{{ p.outlet | default: p.source }}</span>
-      <a class="press-card__title" href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</a>
-      <span class="press-card__year">{{ p.year }}</span>
-    </li>
-    {%- endfor %}
-  </ul>
-</section>
-{% endif %}
+  {% if featured.size > 0 %}
+  <section class="row" aria-labelledby="featured">
+    <div class="row__label"><h2 class="label" id="featured">{% include icon.html name="star" px=17 %}<span>Featured coverage</span></h2></div>
+    <ul class="row__body entries">
+      {%- for p in featured %}
+      <li class="entry">
+        <span class="entry__date entry__date--wide">{{ p.outlet | default: p.source }}</span>
+        <span class="entry__main"><a class="entry__title" href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title | escape_once }}</a><span class="entry__meta">{{ p.year }}</span></span>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {% endif %}
 
-<h2 class="press-all">All coverage</h2>
-<nav class="pub-jump" aria-label="Jump to year">
-  {%- for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor -%}
-</nav>
-
-{% for y in years %}
-<section class="pub-group" aria-labelledby="y{{ y.name }}">
-  <h3 class="pub-group__title" id="y{{ y.name }}">{{ y.name }}</h3>
-  <ul class="press-list">
-    {%- for p in y.items %}
-    <li class="press-item">
-      {% if p.url != "" %}<a class="press-item__title" href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</a>{% else %}<span class="press-item__title"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</span>{% endif %}
-      <span class="press-item__source">{{ p.source }}</span>
-      {%- for l in p.links %} <span class="pub__links"><a href="{{ l.url }}">{{ l.label }}</a></span>{% endfor %}
-    </li>
-    {%- endfor %}
-  </ul>
-</section>
-{% endfor %}
+  {%- for y in years %}
+  <section class="row" aria-labelledby="y{{ y.name }}">
+    <div class="row__label"><h2 class="label label--year" id="y{{ y.name }}">{% include icon.html name="press" px=17 %}<span>{{ y.name }}</span></h2></div>
+    <ul class="row__body entries">
+      {%- for p in y.items %}
+      <li class="entry">
+        <span class="entry__main">
+          {%- if p.url != "" and p.url %}<a class="entry__title" href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title | escape_once }}</a>{% else %}<span class="entry__title"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title | escape_once }}</span>{% endif %}
+          <span class="entry__meta">{{ p.source | escape_once }}</span>
+          {%- if p.links %}
+          <span class="pub__links">{% for l in p.links %}<a href="{{ l.url }}">{% include icon.html name="link" px=15 %}<span>{{ l.label }}</span></a>{% endfor %}</span>
+          {%- endif %}
+        </span>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+</div>

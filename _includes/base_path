@@ -1,5 +1,2 @@
-{% if site.url %}
-  {% assign base_path = site.url | append: site.baseurl %}
-{% else %}
-  {% assign base_path = site.github.url %}
-{% endif %}
+{%- comment -%} Paths are relative to the site root, so the site also works on a local preview. {%- endcomment -%}
+{%- assign base_path = site.baseurl -%}

@@ -16,8 +16,8 @@ Pushing to `master` publishes the site within a minute or two.
 | Press | `_data/press.yml` |
 | Teaching | `_pages/teaching.md` |
 | Join the group | `_pages/join.md` |
-| Top navigation | `_data/navigation.yml` |
-| Name, title, sidebar links | `author:` section of `_config.yml` |
+| Top menu (order, icons, pastel colours) | `_data/navigation.yml` |
+| Name, title, contact and profile links | `author:` section of `_config.yml` |
 | PDFs and other downloads | `files/` |
 | Images (photos, favicons, link-preview card) | `images/` |
 
@@ -59,16 +59,26 @@ Each data file starts with a short comment showing a ready-to-copy block. Paste 
 * **News** (`_data/news.yml`): replace the `[]` with items. The News section appears on the homepage only when there is at least one item.
 
 
+## Design
+
+* Layouts: `_layouts/` (`default`, `home` for the front page, `page` for text pages such as Teaching and Join).
+* Header and menu: `_includes/header.html`. Each menu item's icon and pastel colour are set in `_data/navigation.yml`.
+* Icons: `_includes/icon.html` (inline SVG line icons, e.g. `{% include icon.html name="pdf" %}`).
+* Styles: `assets/css/main.css` (plain CSS, no build step). Colours are at the top under "Tokens".
+* Font: Karla, self-hosted in `assets/fonts/` (SIL Open Font License).
+* Publications sort and search: `assets/js/publications.js`. Without JavaScript the list shows by year.
+
 ## Previewing locally (optional)
 
 ```bash
 bundle install
-bundle exec jekyll serve
+bundle exec jekyll serve --config _config.yml,_config.dev.yml
 ```
 
 Then open http://localhost:4000.
 
 ## Credits
 
-The layout is based on [AcademicPages](https://github.com/academicpages/academicpages.github.io), a fork of the
+The site started from [AcademicPages](https://github.com/academicpages/academicpages.github.io), a fork of the
 [Minimal Mistakes](https://mademistakes.com/work/minimal-mistakes-jekyll-theme/) theme by Michael Rose (MIT licence, see `LICENSE`).
+The current layout and styles were written for this site. Karla is by Jonny Pinhorn and the Karla Project Authors (SIL Open Font License, `assets/fonts/Karla-OFL.txt`).

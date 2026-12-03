@@ -1,21 +1,27 @@
-{% comment %}
-  Renders one publication. Expects `pub` (an entry from _data/publications.yml).
-{% endcomment %}
+{%- comment -%}
+  One publication, from _data/publications.yml (expects `pub`).
+  Title links to the PDF; N. Aletras is highlighted; extra links get an icon chosen by their label.
+{%- endcomment -%}
 {%- assign me = site.data.publications_settings.highlight_author | default: "N. Aletras" -%}
-{%- assign me_html = '<strong class="pub__me">' | append: me | append: '</strong>' -%}
-<li class="pub" data-year="{{ pub.year }}" data-type="{{ pub.type }}">
-  <span class="pub__authors">{{ pub.authors | replace: me, me_html }}</span>
-  <span class="pub__year">({{ pub.year }}).</span>
-  {%- assign last = pub.title | strip | slice: -1 %}
-  <cite class="pub__title">{{ pub.title }}{% unless last == "?" or last == "!" or last == "." %}.{% endunless %}</cite>
-  <span class="pub__venue">{{ pub.venue }}</span>
-  {%- if pub.award %} <span class="pub__award"><span aria-hidden="true">🏆</span> {{ pub.award }}</span>{% endif %}
-  <span class="pub__links">
-    {%- if pub.pdf %} <a href="{{ pub.pdf }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> pdf</a>{% endif -%}
-    {%- for l in pub.links -%}
-      {%- assign lab = l.label | downcase -%}
-      {%- if lab contains "code" %}{% assign ic = "fas fa-code" %}{% elsif lab contains "data" %}{% assign ic = "fas fa-database" %}{% elsif lab contains "model" %}{% assign ic = "fas fa-cube" %}{% elsif lab contains "demo" %}{% assign ic = "fas fa-play-circle" %}{% else %}{% assign ic = "fas fa-link" %}{% endif %}
-      <a href="{{ l.url }}"><i class="{{ ic }}" aria-hidden="true"></i> {{ l.label }}</a>
-    {%- endfor -%}
-  </span>
+{%- assign me_html = '<span class="pub__me">' | append: me | append: '</span>' -%}
+{%- capture search %}{{ pub.title }} {{ pub.authors }} {{ pub.venue }} {{ pub.year }}{% endcapture -%}
+<li class="pub" data-search="{{ search | downcase | strip_newlines | escape }}">
+  <div class="pub__main">
+    {%- if pub.pdf %}<a class="pub__title" href="{{ pub.pdf }}">{{ pub.title }}</a>{% else %}<span class="pub__title">{{ pub.title }}</span>{% endif %}
+    <span class="pub__authors">{{ pub.authors | replace: me, me_html }}</span>
+    {%- if pub.award %}
+    <span class="pub__award">{% include icon.html name="award" px=15 %}<span>{{ pub.award }}</span></span>
+    {%- endif %}
+    {%- if pub.pdf or pub.links %}
+    <span class="pub__links">
+      {%- if pub.pdf %}<a href="{{ pub.pdf }}">{% include icon.html name="pdf" px=15 %}<span>PDF</span></a>{% endif -%}
+      {%- for l in pub.links -%}
+        {%- assign lab = l.label | downcase -%}
+        {%- if lab contains "code" %}{% assign ic = "code" %}{% elsif lab contains "data" %}{% assign ic = "data" %}{% elsif lab contains "model" %}{% assign ic = "models" %}{% elsif lab contains "demo" %}{% assign ic = "demo" %}{% else %}{% assign ic = "link" %}{% endif -%}
+        <a href="{{ l.url }}">{% include icon.html name=ic px=15 %}<span>{{ l.label }}</span></a>
+      {%- endfor -%}
+    </span>
+    {%- endif %}
+  </div>
+  <span class="pub__venue">{{ pub.venue }} {{ pub.year }}</span>
 </li>

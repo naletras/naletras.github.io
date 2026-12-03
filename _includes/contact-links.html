@@ -1,0 +1,39 @@
+{%- comment -%}
+  Contact and profile links with icons, from the author: section of _config.yml.
+  {% include contact-links.html profiles_only=true %} shows the bibliographic profiles only.
+{%- endcomment -%}
+{%- assign a = site.author -%}
+<ul class="links" aria-label="{% if include.profiles_only %}Publication profiles{% else %}Contact and profiles{% endif %}">
+  {%- unless include.profiles_only %}{% if a.email %}
+  <li><a href="mailto:{{ a.email }}">{% include icon.html name="email" px=18 %}<span>{{ a.email }}</span></a></li>
+  {%- endif %}{% endunless %}
+  {%- if a.googlescholar %}
+  <li><a href="{{ a.googlescholar }}">{% include icon.html name="scholar" px=18 %}<span>Google Scholar</span></a></li>
+  {%- endif %}
+  {%- if a.dblp %}
+  <li><a href="{{ a.dblp }}">{% include icon.html name="dblp" px=18 %}<span>DBLP</span></a></li>
+  {%- endif %}
+  {%- if a.acl_anthology %}
+  <li><a href="{{ a.acl_anthology }}">{% include icon.html name="acl" px=18 %}<span>ACL Anthology</span></a></li>
+  {%- endif %}
+  {%- if a.orcid %}
+  <li><a href="{{ a.orcid }}">{% include icon.html name="orcid" px=18 %}<span>ORCID</span></a></li>
+  {%- endif %}
+  {%- unless include.profiles_only %}
+  {%- if a.github %}
+  <li><a href="https://github.com/{{ a.github }}">{% include icon.html name="github" px=18 %}<span>GitHub</span></a></li>
+  {%- endif %}
+  {%- if a.twitter %}
+  <li><a href="https://x.com/{{ a.twitter }}">{% include icon.html name="x" px=18 %}<span>X</span></a></li>
+  {%- endif %}
+  {%- if a.bluesky %}
+  <li><a href="https://bsky.app/profile/{{ a.bluesky }}">{% include icon.html name="bluesky" px=18 %}<span>Bluesky</span></a></li>
+  {%- endif %}
+  {%- if a.linkedin %}
+  <li><a href="https://www.linkedin.com/in/{{ a.linkedin }}">{% include icon.html name="linkedin" px=18 %}<span>LinkedIn</span></a></li>
+  {%- endif %}
+  {%- if a.huggingface %}
+  <li><a href="https://huggingface.co/{{ a.huggingface }}">{% include icon.html name="huggingface" px=18 %}<span>Hugging Face</span></a></li>
+  {%- endif %}
+  {%- endunless %}
+</ul>

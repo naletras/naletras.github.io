@@ -1,38 +1,43 @@
 ---
+layout: default
 permalink: /talks/
 title: "Talks"
 description: "Invited talks, keynotes and lectures by Nikos Aletras."
-author_profile: true
 ---
-{% include base_path %}
 {% comment %}
   Talks are listed in _data/talks.yml (newest first). Edit that file to add a talk.
 {% endcomment %}
 {%- assign talks = site.data.talks -%}
 {%- assign years = talks | group_by: "year" | sort: "name" | reverse -%}
 
+<div class="wrap page-rows">
+  <div class="row row--first">
+    <div class="row__label"><h1 class="page-title">Talks</h1></div>
+    <nav class="row__body jump" aria-label="Jump to year">
+      {%- for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor -%}
+    </nav>
+  </div>
 
-<nav class="pub-jump" aria-label="Jump to year">
-  {%- for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor -%}
-</nav>
-
-{% for y in years %}
-<section class="pub-group" aria-labelledby="y{{ y.name }}">
-  <h2 class="pub-group__title" id="y{{ y.name }}">{{ y.name }}</h2>
-  <ul class="talk-list">
-    {%- for t in y.items %}
-    <li class="talk">
-      {% if t.title %}<span class="talk__title">{{ t.title }}</span>{% endif %}
-      <span class="talk__event">{{ t.event }}</span>
-      <span class="talk__date">{{ t.month }} {{ t.year }}</span>
-      {%- if t.slides or t.video %}
-      <span class="pub__links">
-        {%- if t.slides %} <a href="{{ t.slides }}">slides</a>{% endif -%}
-        {%- if t.video %} <a href="{{ t.video }}">video</a>{% endif -%}
-      </span>
-      {%- endif %}
-    </li>
-    {%- endfor %}
-  </ul>
-</section>
-{% endfor %}
+  {%- for y in years %}
+  <section class="row" aria-labelledby="y{{ y.name }}">
+    <div class="row__label"><h2 class="label label--year" id="y{{ y.name }}">{% include icon.html name="talks" px=17 %}<span>{{ y.name }}</span></h2></div>
+    <ul class="row__body entries">
+      {%- for t in y.items %}
+      <li class="entry">
+        <span class="entry__date">{{ t.month }}</span>
+        <span class="entry__main">
+          {%- if t.title %}<span class="entry__title">{{ t.title | escape_once }}</span>{% endif %}
+          <span class="entry__meta">{{ t.event | escape_once }}</span>
+          {%- if t.slides or t.video %}
+          <span class="pub__links">
+            {%- if t.slides %}<a href="{{ t.slides }}">{% include icon.html name="slides" px=15 %}<span>Slides</span></a>{% endif -%}
+            {%- if t.video %}<a href="{{ t.video }}">{% include icon.html name="video" px=15 %}<span>Video</span></a>{% endif -%}
+          </span>
+          {%- endif %}
+        </span>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+</div>

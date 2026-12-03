@@ -1,70 +1,47 @@
-{% include base_path %}
+{%- comment -%}
+  Homepage sections under the bio: research themes (_data/research.yml),
+  the PhD call-out, and News (_data/news.yml, shown only when it has items).
+{%- endcomment -%}
 {%- assign pubs = site.data.publications -%}
 
-{%- comment -%} Research themes (from _data/research.yml) {%- endcomment -%}
 {% if site.data.research %}
-<section class="home-section" aria-labelledby="research">
-  <h2 id="research">Research themes</h2>
-  <div class="themes">
+<section aria-labelledby="research">
+  <h2 class="label" id="research">{% include icon.html name="research" px=17 %}<span>Research themes</span></h2>
+  <dl class="themes">
     {%- for theme in site.data.research %}
-    <article class="theme">
-      <h3 class="theme__title">{{ theme.title }}</h3>
-      <p class="theme__summary">{{ theme.summary }}</p>
-      {%- if theme.papers %}
-      <ul class="theme__papers">
-        {%- for t in theme.papers %}
-        {%- assign p = pubs | where: "title", t | first %}
-        {%- if p %}
-        <li><a href="{{ p.pdf }}">{{ p.title }}</a> <span class="theme__venue">{{ p.venue }} {{ p.year }}</span></li>
+    <div class="theme">
+      <dt class="theme__title">{{ theme.title }}</dt>
+      <dd>
+        <p class="theme__summary">{{ theme.summary }}</p>
+        {%- if theme.papers %}
+        <ul class="theme__papers">
+          {%- for t in theme.papers %}
+          {%- assign p = pubs | where: "title", t | first %}
+          {%- if p %}
+          <li><a href="{{ p.pdf }}">{% include icon.html name="pdf" px=15 %}<span>{{ p.title }}</span></a><span class="theme__venue">{{ p.venue }} {{ p.year }}</span></li>
+          {%- endif %}
+          {%- endfor %}
+        </ul>
         {%- endif %}
-        {%- endfor %}
-      </ul>
-      {%- endif %}
-    </article>
+      </dd>
+    </div>
     {%- endfor %}
-  </div>
+  </dl>
 </section>
 {% endif %}
 
-<aside class="callout" id="join">
-  <strong>Prospective PhD students.</strong>
-  If you are interested in doing a PhD with me related to topics of my research, please drop me an email
-  (<a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>).
-  <a href="{{ base_path }}/join/">How to get in touch&nbsp;→</a>
+<aside class="callout" id="join" aria-label="Prospective PhD students">
+  {% include icon.html name="join" px=20 %}
+  <p><strong>Prospective PhD students.</strong> If you are interested in doing a PhD with me related to topics of my research, please drop me an email (<a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>). <a href="{{ '/join/' | relative_url }}">How to get in touch</a></p>
 </aside>
 
-{%- comment -%} News (only if _data/news.yml has items) {%- endcomment -%}
 {% if site.data.news and site.data.news.size > 0 %}
-<section class="home-section" aria-labelledby="news">
-  <h2 id="news">News</h2>
+<section aria-labelledby="news">
+  <h2 class="label" id="news">{% include icon.html name="news" px=17 %}<span>News</span></h2>
   <ul class="news-list">
     {%- for n in site.data.news limit: 6 %}
-    <li><span class="news-list__date">{{ n.date }}</span> <span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
+    <li><span class="news-list__date">{{ n.date }}</span><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
     {%- endfor %}
   </ul>
-</section>
-{% endif %}
-
-<section class="home-section" aria-labelledby="recent-pubs">
-  <h2 id="recent-pubs">Recent publications</h2>
-  <ul class="pub-list">
-    {%- for pub in pubs limit: 5 %}{% include publication.html %}{% endfor %}
-  </ul>
-  <p class="more-link"><a href="{{ base_path }}/publications/">All publications&nbsp;→</a></p>
-</section>
-
-{% if site.data.talks %}
-<section class="home-section" aria-labelledby="recent-talks">
-  <h2 id="recent-talks">Recent talks</h2>
-  <ul class="talk-list">
-    {%- for t in site.data.talks limit: 3 %}
-    <li class="talk">
-      {% if t.title %}<span class="talk__title">{{ t.title }}</span>{% endif %}
-      <span class="talk__event">{{ t.event }}</span>
-      <span class="talk__date">{{ t.month }} {{ t.year }}</span>
-    </li>
-    {%- endfor %}
-  </ul>
-  <p class="more-link"><a href="{{ base_path }}/talks/">All talks&nbsp;→</a></p>
 </section>
 {% endif %}
