@@ -8,113 +8,68 @@
 # Site Settings
 locale                   : "en-US"
 title                    : "Nikos Aletras"
-title_separator          : "-"
+title_separator          : "|"
 name                     : &name "Nikos Aletras"
-description              : &description "personal description"
-url                      : https://nikosaletras.com #the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
+description              : &description "Nikos Aletras is a Professor of Natural Language Processing at the University of Sheffield, working on efficient language modelling, interpretability, and NLP for law and computational social science."
+url                      : https://nikosaletras.com
+baseurl                  : ""
 repository               : "naletras/naletras.github.io"
-teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
-breadcrumbs              : false # true, false (default)
+teaser                   :
+breadcrumbs              : false
 words_per_minute         : 160
 future                   : true
-read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false #change to true to add link to talkmap on talks page
+read_more                : "disabled"
 comments:
-  provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
-  disqus:
-    shortname            :
-  discourse:
-    server               : # https://meta.discourse.org/t/embedding-discourse-comments-via-javascript/31963 , e.g.: meta.discourse.org
-  facebook:
-    appid                :
-    num_posts            : # 5 (default)
-    colorscheme          : # "light" (default), "dark"
-staticman:
-  allowedFields          : ['name', 'email', 'url', 'message']
-  branch                 : "gh-pages" # "master", "gh-pages"
-  commitMessage          : "New comment."
-  filename               : comment-{@timestamp}
-  format                 : "yml"
-  moderation             : true
-  path                   : "_data/comments/{options.slug}"
-  requiredFields         : ['name', 'email', 'message']
-  transforms:
-    email                : "md5"
-  generatedFields:
-    date:
-      type               : "date"
-      options:
-        format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
+  provider               : false
 atom_feed:
   path                   : # blank (default) uses feed.xml
 
 # SEO Related
 google_site_verification :
 bing_site_verification   :
-alexa_site_verification  :
-yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &twitter
-facebook:
-  username               :
-  app_id                 :
-  publisher              :
-og_image                 :  # Open Graph/Twitter default site image
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
+  username               : "nikaletras"
+og_image                 : "social-card.png" # 1200x630 image in /images/ used for link previews
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
-
+  type                   : Person
+  name                   : "Nikos Aletras"
+  links:
+    - "https://scholar.google.co.uk/citations?user=uxRWFhoAAAAJ"
+    - "https://dblp.org/pid/118/9116.html"
+    - "https://aclanthology.org/people/nikolaos-aletras/"
+    - "https://orcid.org/0000-0003-4285-1965"
+    - "https://github.com/naletras"
+    - "https://twitter.com/nikaletras"
 
 # Analytics
+# The old Google Universal Analytics script was removed (Google shut UA down).
+# To add analytics later set provider to "google" (GA4 tag id in tracking_id) or "custom".
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               : false
   google:
     tracking_id          :
 
 
-# Site Author
+# Site Author (shown in the profile sidebar)
 author:
-  name             : # "Nikos Aletras (Νίκος Αλετράς)"
+  name             : "Nikos Aletras"
   avatar           : "me.jpg"
-  bio              : # "Senior Lecturer in NLP"
-  location         : #"Location"
-  employer         : #University of Sheffield
-  pubmed           : 
-  googlescholar    : "https://scholar.google.co.uk/citations?user=uxRWFhoAAAAJ&hl=en"
-  email            :
-  researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : # "naletras"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  linkedin         :
-  orcid            : 
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           :
+  bio              : "Professor of Natural Language Processing"
+  employer         : "University of Sheffield"
+  location         : "Sheffield, UK"
+  email            : "n dot aletras at sheffield dot ac dot uk"
+  cv               : # e.g. "/files/nikos_cv.pdf" (leave empty to hide the CV link)
+  googlescholar    : "https://scholar.google.co.uk/citations?user=uxRWFhoAAAAJ"
+  dblp             : "https://dblp.org/pid/118/9116.html"
+  acl_anthology    : "https://aclanthology.org/people/nikolaos-aletras/"
+  orcid            : "https://orcid.org/0000-0003-4285-1965"
+  github           : "naletras"
   twitter          : "nikaletras"
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
+  linkedin         :
+  bluesky          : # e.g. "yourhandle.bsky.social"
+  huggingface      : # e.g. "your-username"
 
 
 # Reading Files
@@ -135,6 +90,8 @@ exclude:
   - Gruntfile.js
   - LICENSE
   - README
+  - README.md
+  - scripts
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins
@@ -173,77 +130,19 @@ kramdown:
   enable_coderay: false
 
 
-# Collections
-collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
-  publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
-    output: true
-    permalink: /:collection/:path/
-
-
 # Defaults
 defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: true
-      share: true
-      related: true
-  # _pages
   - scope:
       path: ""
       type: pages
     values:
       layout: single
       author_profile: true
-  # _teaching
+  # keep the (outdated) CV PDF out of the sitemap until it is updated and linked
   - scope:
-      path: ""
-      type: teaching
+      path: "files/nikos_cv.pdf"
     values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _publications
-  - scope:
-      path: ""
-      type: publications
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
+      sitemap: false
 
 # Sass/SCSS
 sass:
@@ -255,7 +154,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Europe/London
 
 
 # Plugins
@@ -267,6 +166,7 @@ plugins:
   - jekyll-redirect-from
 # mimic GitHub Pages with --safe
 whitelist:
+  - jekyll-redirect-from
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
