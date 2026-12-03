@@ -912,7 +912,7 @@
 
 - title: "Paragraph-level Rationale Extraction through Regularization: A case study on European Court of Human Rights Cases"
   title_el: "Εξαγωγή αιτιολογήσεων σε επίπεδο παραγράφου μέσω κανονικοποίησης: μελέτη περίπτωσης σε υποθέσεις του Ευρωπαϊκού Δικαστηρίου Δικαιωμάτων του Ανθρώπου"
-  authors: "I. Chalkidis, M. Fregadiotis, D. Tsarapatsanis, N. Aletras, I. Androutsopoulos and P. Malakatsiotis"
+  authors: "I. Chalkidis, M. Fergadiotis, D. Tsarapatsanis, N. Aletras, I. Androutsopoulos and P. Malakasiotis"
   year: 2021
   venue: "NAACL"
   type: conference
@@ -942,7 +942,7 @@
 
 - title: "An Empirical Study on Large-Scale Multi-Label Text Classification including Few and Zero-Shot Labels"
   title_el: "Εμπειρική μελέτη της ταξινόμησης κειμένου πολλαπλών ετικετών μεγάλης κλίμακας, με ετικέτες με λίγα ή καθόλου παραδείγματα"
-  authors: "I. Chalkidis, M. Fregadiotis, S. Kotitsas, P. Malakatsiotis, N. Aletras and I. Androutsopoulos"
+  authors: "I. Chalkidis, M. Fergadiotis, S. Kotitsas, P. Malakasiotis, N. Aletras and I. Androutsopoulos"
   year: 2020
   venue: "EMNLP"
   type: conference
@@ -950,7 +950,7 @@
 
 - title: "LEGAL-BERT: The Muppets straight out of Law School"
   title_el: "LEGAL-BERT: τα Muppets κατευθείαν από τη Νομική"
-  authors: "I. Chalkidis, M. Fregadiotis, P. Malakatsiotis, N. Aletras and I. Androutsopoulos"
+  authors: "I. Chalkidis, M. Fergadiotis, P. Malakasiotis, N. Aletras and I. Androutsopoulos"
   year: 2020
   venue: "EMNLP Findings"
   type: conference
@@ -1051,7 +1051,7 @@
 
 - title: "Extreme Multi-Label Legal Text Classification: A case study in EU Legislation"
   title_el: "Ακραία ταξινόμηση νομικών κειμένων πολλαπλών ετικετών: μελέτη περίπτωσης στη νομοθεσία της ΕΕ"
-  authors: "I. Chalkidis, M. Fregadiotis, P. Malakatsiotis, N. Aletras and I. Androutsopoulos"
+  authors: "I. Chalkidis, M. Fergadiotis, P. Malakasiotis, N. Aletras and I. Androutsopoulos"
   year: 2019
   venue: "Natural Legal Language Processing Workshop (NAACL)"
   type: workshop

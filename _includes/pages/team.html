@@ -5,15 +5,18 @@
 {%- assign team = site.data.team -%}
 
 <div class="wrap page-rows">
-  <h1 class="visually-hidden">{{ page.title }}</h1>
-
-  <figure class="team-photo">
-    <img src="{{ '/images/team/group-2024-05-1200.jpg' | relative_url }}"
-         srcset="{{ '/images/team/group-2024-05-800.jpg' | relative_url }} 800w, {{ '/images/team/group-2024-05-1200.jpg' | relative_url }} 1200w, {{ '/images/team/group-2024-05-1600.jpg' | relative_url }} 1600w"
-         sizes="(min-width: 1180px) 1052px, 92vw" width="1200" height="900"
-         alt="{{ t.team_photo_alt }}">
-    <figcaption>{% include icon.html name="photo" %}<span>{{ t.team_photo_caption }}</span></figcaption>
-  </figure>
+  <section class="row row--first">
+    <div class="row__label"><h1 class="page-title">{{ page.title }}</h1></div>
+    <div class="row__body">
+      <figure class="team-photo">
+        <img src="{{ '/images/team/group-2024-05-1200.jpg' | relative_url }}"
+             srcset="{{ '/images/team/group-2024-05-800.jpg' | relative_url }} 800w, {{ '/images/team/group-2024-05-1200.jpg' | relative_url }} 1200w, {{ '/images/team/group-2024-05-1600.jpg' | relative_url }} 1600w"
+             sizes="(min-width: 960px) 700px, 92vw" width="1200" height="900"
+             alt="{{ t.team_photo_alt }}">
+        <figcaption>{% include icon.html name="photo" %}<span>{{ t.team_photo_caption }}</span></figcaption>
+      </figure>
+    </div>
+  </section>
 
   {%- assign groups = "research_staff,phd_students" | split: "," -%}
   {%- for key in groups %}
