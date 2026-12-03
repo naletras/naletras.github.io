@@ -1,0 +1,5 @@
+{%- comment -%}
+  The email address written out in words (no link), so it is harder for spam
+  bots to collect: n dot aletras at sheffield dot ac dot uk becomes "n dot aletras at sheffield dot ac dot uk".
+{%- endcomment -%}
+{{- site.author.email | replace: ".", " dot " | replace: "@", " at " -}}

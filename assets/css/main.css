@@ -108,8 +108,10 @@ strong { font-weight: 600; }
 /* ---- Lists of links with icons (contact, profiles) ---- */
 .links { list-style: none; margin: 0; padding: 0; }
 .links a { display: flex; align-items: center; gap: 10px; padding: 8px 0; text-decoration: none; }
+.links__text { display: flex; align-items: flex-start; gap: 10px; padding: 8px 0; }
+.links__text .icon { margin-top: 3px; }
 .links .icon { color: var(--muted); }
-.links span { text-decoration: underline; text-decoration-color: var(--soft); text-underline-offset: 3px; }
+.links a span { text-decoration: underline; text-decoration-color: var(--soft); text-underline-offset: 3px; }
 .links a:hover span { text-decoration-color: var(--ink); }
 
 /* ---- Home ---- */

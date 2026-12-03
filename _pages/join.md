@@ -11,7 +11,7 @@ My group is part of the [NLP Group](https://www.sheffield.ac.uk/dcs/research/gro
 
 ## PhD students
 
-If you are interested in doing a PhD with me on topics related to my research, please email me at [{{ site.author.email }}](mailto:{{ site.author.email }}). It helps if your email includes:
+If you are interested in doing a PhD with me on topics related to my research, please email me at {% include email.html %}. It helps if your email includes:
 
 * your CV and transcripts (undergraduate and, if you have one, master's);
 * a short description (about one page) of the research questions you would like to work on, and how they relate to the group's work;

@@ -66,7 +66,6 @@
     "@type": "CollegeOrUniversity",
     "name": {{ site.author.employer | jsonify }}
   },
-  "email": {{ site.author.email | prepend: "mailto:" | jsonify }},
   "image": {{ site.author.avatar | prepend: "/images/" | prepend: seo_url | jsonify }},
   "url": {{ seo_url | append: "/" | jsonify }},
   "sameAs": {{ site.social.links | jsonify }}
