@@ -1,0 +1,26 @@
+# ---------------------------------------------------------------------------
+# Research themes shown on the homepage. DRAFT: edit freely.
+# "papers" must match titles in _data/publications.yml exactly
+# (venue, year and PDF link are filled in automatically).
+# ---------------------------------------------------------------------------
+
+- title: "Efficient language models"
+  summary: "Making language models cheaper to train, adapt and run, especially for new domains and languages: vocabulary and tokenizer adaptation, compression, quantization and pruning, and leaner model architectures."
+  papers:
+    - "How Can We Effectively Expand the Vocabulary of LLMs with 0.01GB of Target Language Text?"
+    - "Self-calibration for Language Model Quantization and Pruning"
+    - "MultiHashFormer: Hash-based Generative Language Models"
+
+- title: "Interpretability and reasoning"
+  summary: "Understanding why language models make the predictions they do: faithful explanations, how chain-of-thought shapes model behaviour, and how controllable and reliable model reasoning is."
+  papers:
+    - "Improving the Faithfulness of Attention-based Explanations with Task-specific Information for Text Classification"
+    - "Analysing Chain of Thought Dynamics: Active Guidance or Unfaithful Post-hoc Rationalisation?"
+    - "Compliance versus Sensibility: On the Reasoning Controllability in Large Language Models"
+
+- title: "NLP for law and society"
+  summary: "Language technology for legal text and computational social science, starting with the first NLP approach to predicting judicial decisions in 2016 and continuing with legal benchmarks and the analysis of online content."
+  papers:
+    - "Predicting Judicial Decisions of the European Court of Human Rights: A Natural Language Processing Perspective"
+    - "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English"
+    - "A Multimodal Analysis of Influencer Content on Twitter"

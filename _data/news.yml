@@ -1,0 +1,8 @@
+# ---------------------------------------------------------------------------
+# News items for the homepage (newest first). The News section only appears
+# when this list has at least one item. Remove the "[]" below and add items:
+#
+# - date: "Nov 2026"
+#   text: "Four papers accepted at EMNLP 2026."   # Markdown links allowed
+# ---------------------------------------------------------------------------
+[]

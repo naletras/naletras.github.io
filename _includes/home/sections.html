@@ -1,0 +1,70 @@
+{% include base_path %}
+{%- assign pubs = site.data.publications -%}
+
+{%- comment -%} Research themes (from _data/research.yml) {%- endcomment -%}
+{% if site.data.research %}
+<section class="home-section" aria-labelledby="research">
+  <h2 id="research">Research themes</h2>
+  <div class="themes">
+    {%- for theme in site.data.research %}
+    <article class="theme">
+      <h3 class="theme__title">{{ theme.title }}</h3>
+      <p class="theme__summary">{{ theme.summary }}</p>
+      {%- if theme.papers %}
+      <ul class="theme__papers">
+        {%- for t in theme.papers %}
+        {%- assign p = pubs | where: "title", t | first %}
+        {%- if p %}
+        <li><a href="{{ p.pdf }}">{{ p.title }}</a> <span class="theme__venue">{{ p.venue }} {{ p.year }}</span></li>
+        {%- endif %}
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+{% endif %}
+
+<aside class="callout" id="join">
+  <strong>Prospective PhD students.</strong>
+  If you are interested in doing a PhD with me related to topics of my research, please drop me an email
+  (<a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>).
+  <a href="{{ base_path }}/join/">How to get in touch&nbsp;→</a>
+</aside>
+
+{%- comment -%} News (only if _data/news.yml has items) {%- endcomment -%}
+{% if site.data.news and site.data.news.size > 0 %}
+<section class="home-section" aria-labelledby="news">
+  <h2 id="news">News</h2>
+  <ul class="news-list">
+    {%- for n in site.data.news limit: 6 %}
+    <li><span class="news-list__date">{{ n.date }}</span> <span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
+    {%- endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<section class="home-section" aria-labelledby="recent-pubs">
+  <h2 id="recent-pubs">Recent publications</h2>
+  <ul class="pub-list">
+    {%- for pub in pubs limit: 5 %}{% include publication.html %}{% endfor %}
+  </ul>
+  <p class="more-link"><a href="{{ base_path }}/publications/">All {{ pubs | size }} publications&nbsp;→</a></p>
+</section>
+
+{% if site.data.talks %}
+<section class="home-section" aria-labelledby="recent-talks">
+  <h2 id="recent-talks">Recent talks</h2>
+  <ul class="talk-list">
+    {%- for t in site.data.talks limit: 3 %}
+    <li class="talk">
+      {% if t.title %}<span class="talk__title">{{ t.title }}</span>{% endif %}
+      <span class="talk__event">{{ t.event }}</span>
+      <span class="talk__date">{{ t.month }} {{ t.year }}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+  <p class="more-link"><a href="{{ base_path }}/talks/">All talks&nbsp;→</a></p>
+</section>
+{% endif %}
