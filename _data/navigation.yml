@@ -1,19 +1,16 @@
-# main links links
+# Main navigation links (shown in the top bar, in this order)
 main:
+  - title: "publications"
+    url: /publications/
 
   - title: "team"
     url: /team/
 
-  - title: "publications"
-    url: /publications/    
-
   - title: "teaching"
-    url: /teaching/   
-  
+    url: /teaching/
+
   - title: "talks"
-    url: /talks/ 
-    
+    url: /talks/
+
   - title: "press"
     url: /press/
-        
-  
