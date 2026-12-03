@@ -1,6 +1,7 @@
 ---
-title: "Teaching"
 permalink: /teaching/
+title: "Teaching"
+description: "Teaching and guest lectures by Nikos Aletras, University of Sheffield."
 author_profile: true
 ---
 

@@ -1,6 +1,7 @@
 ---
-title: "Press"
 permalink: /press/
+title: "Press"
+description: "Media coverage of Nikos Aletras's research, including legal judgement prediction and online misinformation."
 author_profile: true
 ---
 

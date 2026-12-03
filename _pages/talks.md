@@ -1,10 +1,8 @@
 ---
 permalink: /talks/
 title: "Talks"
+description: "Invited talks, keynotes and lectures by Nikos Aletras."
 author_profile: true
-<!-- redirect_from: 
-  - /team/
-  - /team.html -->
 ---
 
 {% include base_path %}
