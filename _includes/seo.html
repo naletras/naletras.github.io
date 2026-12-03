@@ -3,16 +3,30 @@
 <!-- begin SEO -->
 {% assign seo_url = site.url | append: site.baseurl %}
 
+{% assign seo_t = site.data.i18n[page.lang] | default: site.data.i18n.en %}
 {% if page.seo_title %}
   {% assign seo_title = page.seo_title %}
 {% elsif page.title %}
-  {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
+  {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: seo_t.name %}
 {% else %}
-  {% assign seo_title = site.title %}
+  {% assign seo_title = seo_t.name %}
 {% endif %}
 {% assign seo_title = seo_title | strip_html | strip_newlines | strip | escape_once %}
 
 {% assign canonical_url = page.url | replace: "index.html", "" | prepend: seo_url %}
+{% assign seo_lang = page.lang | default: "en" %}
+{% if seo_lang == "el" %}
+  {% assign en_url = page.url | remove_first: "/el" | prepend: seo_url %}
+  {% assign el_url = canonical_url %}
+  {% assign og_locale = "el_GR" %}
+  {% assign home_path = "/el/" %}
+{% else %}
+  {% assign en_url = canonical_url %}
+  {% assign el_url = page.url | prepend: "/el" | prepend: seo_url %}
+  {% assign og_locale = site.locale | replace: "-", "_" | default: "en_US" %}
+  {% assign home_path = "/" %}
+{% endif %}
+{% assign seo_t = site.data.i18n[seo_lang] %}
 
 {% assign seo_description = page.description | default: site.description %}
 {% assign seo_description = seo_description | markdownify | strip_html | strip_newlines | strip | escape_once %}
@@ -25,12 +39,17 @@
 
 <title>{{ seo_title }}</title>
 <meta name="description" content="{{ seo_description }}">
-<meta name="author" content="{{ site.author.name }}">
+<meta name="author" content="{{ seo_t.name }}">
 <link rel="canonical" href="{{ canonical_url }}">
+{% unless page.translated == false %}
+<link rel="alternate" hreflang="en" href="{{ en_url }}">
+<link rel="alternate" hreflang="el" href="{{ el_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ en_url }}">
+{% endunless %}
 
-<meta property="og:type" content="{% if page.url == '/' %}profile{% else %}website{% endif %}">
-<meta property="og:locale" content="{{ site.locale | replace: '-', '_' | default: 'en_US' }}">
-<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:type" content="{% if page.url == home_path %}profile{% else %}website{% endif %}">
+<meta property="og:locale" content="{{ og_locale }}">
+<meta property="og:site_name" content="{{ seo_t.name }}">
 <meta property="og:title" content="{{ seo_title }}">
 <meta property="og:description" content="{{ seo_description }}">
 <meta property="og:url" content="{{ canonical_url }}">
@@ -38,7 +57,7 @@
 <meta property="og:image" content="{{ seo_image }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{{ site.author.name }}, {{ site.author.bio }}, {{ site.author.employer }}">
+<meta property="og:image:alt" content="{{ seo_t.name }}, {{ seo_t.role }}, {{ seo_t.employer }}">
 {% endif %}
 
 <meta name="twitter:card" content="{% if seo_image %}summary_large_image{% else %}summary{% endif %}">
@@ -50,7 +69,7 @@
 <meta name="twitter:description" content="{{ seo_description }}">
 {% if seo_image %}<meta name="twitter:image" content="{{ seo_image }}">{% endif %}
 
-{% if page.url == '/' %}
+{% if page.url == home_path %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -67,7 +86,7 @@
     "name": {{ site.author.employer | jsonify }}
   },
   "image": {{ site.author.avatar | prepend: "/images/" | prepend: seo_url | jsonify }},
-  "url": {{ seo_url | append: "/" | jsonify }},
+  "url": {{ seo_url | append: home_path | jsonify }},
   "sameAs": {{ site.social.links | jsonify }}
 }
 </script>

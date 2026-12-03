@@ -2,30 +2,33 @@
   Homepage sections under the bio: research themes (_data/research.yml)
   and the PhD call-out.
 {%- endcomment -%}
+{%- include lang.html -%}
 {%- assign pubs = site.data.publications -%}
 
 {% if site.data.research %}
 {%- assign short = site.data.publications_settings.short_venues -%}
 <section aria-labelledby="research">
-  <h2 class="label" id="research">{% include icon.html name="research" px=17 %}<span>Research themes</span></h2>
+  <h2 class="label" id="research">{% include icon.html name="research" px=17 %}<span>{{ t.research_themes }}</span></h2>
   <dl class="themes">
     {%- for theme in site.data.research %}
     <div class="theme">
-      <dt class="theme__title">{{ theme.title }}</dt>
+      <dt class="theme__title">{% if lang == "el" and theme.title_el %}{{ theme.title_el }}{% else %}{{ theme.title }}{% endif %}</dt>
       <dd>
-        <p class="theme__summary">{{ theme.summary }}</p>
+        <p class="theme__summary">{% if lang == "el" and theme.summary_el %}{{ theme.summary_el }}{% else %}{{ theme.summary }}{% endif %}</p>
         {%- if theme.subthemes %}
         <ul class="subthemes">
           {%- for st in theme.subthemes %}
           <li class="subtheme">
-            <span class="subtheme__title">{{ st.title }}{% if st.note %}<span class="subtheme__note">{% include icon.html name="past" px=13 %}{{ st.note }}</span>{% endif %}</span>
+            {%- assign st_title = st.title -%}{%- assign st_note = st.note -%}
+            {%- if lang == "el" -%}{%- if st.title_el %}{% assign st_title = st.title_el %}{% endif -%}{%- if st.note_el %}{% assign st_note = st.note_el %}{% endif -%}{%- endif %}
+            <span class="subtheme__title">{{ st_title }}{% if st_note %}<span class="subtheme__note">{% include icon.html name="past" px=13 %}{{ st_note }}</span>{% endif %}</span>
             {%- comment -%}
               First pass: work out each paper's label (e.g. "EMNLP25" or "EMNLP24 Findings").
               Second pass: print the links; labels that repeat within a subtheme get a, b, c…
             {%- endcomment -%}
             {%- assign bases = "" -%}{%- assign tails = "" -%}{%- assign found = "" -%}
-            {%- for t in st.papers -%}
-              {%- assign p = pubs | where: "title", t | first -%}
+            {%- for pt in st.papers -%}
+              {%- assign p = pubs | where: "title", pt | first -%}
               {%- if p -%}
                 {%- assign yy = p.year | append: "" | slice: 2, 2 -%}
                 {%- assign v = short[p.venue] | default: p.venue -%}
@@ -36,13 +39,13 @@
                 {%- endif -%}
                 {%- assign bases = bases | append: base | append: "|" -%}
                 {%- assign tails = tails | append: tail | append: "|" -%}
-                {%- assign found = found | append: t | append: "|" -%}
+                {%- assign found = found | append: pt | append: "|" -%}
               {%- endif -%}
             {%- endfor -%}
             {%- assign bases = bases | split: "|" -%}{%- assign tails = tails | split: "|" -%}{%- assign found = found | split: "|" -%}
-            <span class="subtheme__papers">[
-              {%- for t in found -%}
-                {%- assign p = pubs | where: "title", t | first -%}
+            <span class="subtheme__papers"{% if lang != "en" %} lang="en"{% endif %}>[
+              {%- for pt in found -%}
+                {%- assign p = pubs | where: "title", pt | first -%}
                 {%- assign i = forloop.index0 -%}
                 {%- assign full = bases[i] | append: tails[i] -%}
                 {%- assign total = 0 -%}{%- assign before = 0 -%}
@@ -57,7 +60,8 @@
                 {%- if total > 1 -%}{%- assign letter = "abcdefghijklmnopqrstuvwxyz" | slice: before, 1 -%}{%- endif -%}
                 {%- assign label = bases[i] | append: letter | append: tails[i] -%}
                 {%- unless forloop.first %}, {% endunless -%}
-                <a href="{{ p.pdf | default: '/publications/' }}" title="{{ p.title | escape }}" aria-label="{{ label }}: {{ p.title | escape }}">{{ label }}</a>
+                {%- assign fallback = root | append: '/publications/' -%}
+                <a href="{{ p.pdf | default: fallback }}" title="{{ p.title | escape }}" aria-label="{{ label }}: {{ p.title | escape }}">{{ label }}</a>
               {%- endfor -%}
             ]</span>
           </li>
@@ -71,7 +75,9 @@
 </section>
 {% endif %}
 
-<aside class="callout" id="join" aria-label="Prospective PhD students">
+{%- capture email %}<span lang="en">{% include email.html %}</span>{% endcapture -%}
+{%- assign join_url = root | append: '/join/' | relative_url -%}
+<aside class="callout" id="join" aria-label="{{ t.phd_callout_title | remove: '.' }}">
   {% include icon.html name="join" px=20 %}
-  <p><strong>Prospective PhD students.</strong> If you are interested in doing a PhD with me related to topics of my research, please drop me an email ({% include email.html %}). See the <a href="{{ '/join/' | relative_url }}">Join us page</a> for funding, applications and what to include.</p>
+  <p><strong>{{ t.phd_callout_title }}</strong> {{ t.phd_callout | replace: "%EMAIL%", email | replace: "%JOIN%", join_url }}</p>
 </aside>

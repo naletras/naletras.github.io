@@ -1,0 +1,9 @@
+{%- comment -%}
+  Sets the language of the current page:
+    lang  "en" or "el" (from the page's front matter, English by default)
+    t     the interface text for that language (_data/i18n.yml)
+    root  "" for English, "/el" for Greek (put in front of links to other pages)
+{%- endcomment -%}
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- if lang == "el" -%}{%- assign root = "/el" -%}{%- else -%}{%- assign root = "" -%}{%- endif -%}

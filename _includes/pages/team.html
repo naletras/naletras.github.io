@@ -1,0 +1,78 @@
+{% comment %}
+  People are listed in _data/team.yml. Edit that file to add or move people.
+{% endcomment %}
+{%- include lang.html -%}
+{%- assign team = site.data.team -%}
+
+<div class="wrap page-rows">
+  <h1 class="visually-hidden">{{ page.title }}</h1>
+
+  <figure class="team-photo">
+    <img src="{{ '/images/team/group-2024-05-1200.jpg' | relative_url }}"
+         srcset="{{ '/images/team/group-2024-05-800.jpg' | relative_url }} 800w, {{ '/images/team/group-2024-05-1200.jpg' | relative_url }} 1200w, {{ '/images/team/group-2024-05-1600.jpg' | relative_url }} 1600w"
+         sizes="(min-width: 1180px) 1052px, 92vw" width="1200" height="900"
+         alt="{{ t.team_photo_alt }}">
+    <figcaption>{% include icon.html name="photo" %}<span>{{ t.team_photo_caption }}</span></figcaption>
+  </figure>
+
+  {%- assign groups = "research_staff,phd_students" | split: "," -%}
+  {%- for key in groups %}
+  {%- assign g = team[key] %}
+  <section class="row" aria-labelledby="team-{{ key }}">
+    <div class="row__label"><h2 class="label" id="team-{{ key }}">{% if key == "research_staff" %}{% include icon.html name="staff" px=17 %}{% else %}{% include icon.html name="team" px=17 %}{% endif %}<span>{% if lang == "el" and g.title_el %}{{ g.title_el }}{% else %}{{ g.title }}{% endif %}</span></h2></div>
+    <div class="row__body">
+      <ul class="people">
+        {%- for m in g.members %}
+        {%- assign parts = m.name | split: " " %}
+        <li class="person">
+          <span class="person__initials" aria-hidden="true">{{ parts.first | slice: 0 }}{% if parts.size > 1 %}{{ parts.last | slice: 0 }}{% endif %}</span>
+          <span>
+            {%- if m.url %}<a class="person__name" href="{{ m.url }}">{{ m.name }}{% include icon.html name="external" px=14 %}</a>{% else %}<span class="person__name">{{ m.name }}</span>{% endif %}
+            {%- assign note = m.note %}{% if lang == "el" and m.note_el %}{% assign note = m.note_el %}{% endif %}
+            {%- if note %}<span class="person__note">{{ note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
+          </span>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </section>
+  {%- endfor %}
+
+  <section class="row" aria-labelledby="alumni">
+    <div class="row__label"><h2 class="label" id="alumni">{% include icon.html name="past" px=17 %}<span>{{ t.alumni }}</span></h2></div>
+    <div class="row__body">
+      <table class="alumni">
+        <thead><tr><th scope="col">{{ t.alumni_name }}</th><th scope="col">{{ t.alumni_role }}</th><th scope="col">{{ t.alumni_next }}</th></tr></thead>
+        <tbody>
+          {%- for a in team.alumni %}
+          <tr>
+            <td class="alumni__name">{% if a.url %}<a href="{{ a.url }}">{{ a.name }}{% include icon.html name="external" px=14 %}</a>{% else %}{{ a.name }}{% endif %}</td>
+            {%- assign role = a.role %}{% if lang == "el" and a.role_el %}{% assign role = a.role_el %}{% endif %}
+            <td class="alumni__role">{{ role | markdownify | remove: '<p>' | remove: '</p>' | strip }}</td>
+            <td class="alumni__next"{% if lang != "en" %} lang="en"{% endif %}>
+              {%- if a.next -%}
+                {%- for n in a.next -%}{{ n | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% unless forloop.last %}<span class="then" role="img" aria-label="{{ t.then }}">{% include icon.html name="then" px=14 %}</span>{% endunless %}{%- endfor -%}
+              {%- else -%}<span class="muted alumni__none">–</span>{%- endif -%}
+            </td>
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  {% if team.past_photos %}
+  <section class="row" aria-labelledby="past-photos">
+    <div class="row__label"><h2 class="label" id="past-photos">{% include icon.html name="photo" px=17 %}<span>{{ t.past_photos }}</span></h2></div>
+    <div class="row__body">
+      <ul class="photos">
+        {%- for p in team.past_photos %}
+        {%- assign thumb = p.url | replace: "-1600", "-800" %}
+        {%- assign plabel = p.label %}{% if lang == "el" and p.label_el %}{% assign plabel = p.label_el %}{% endif %}
+        <li><a href="{{ p.url | relative_url }}"><img src="{{ thumb | relative_url }}" width="800" height="600" loading="lazy" alt="{{ t.lab_photo }}, {{ plabel }}"><span>{% include icon.html name="photo" %}{{ plabel }}</span></a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </section>
+  {% endif %}
+</div>

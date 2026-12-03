@@ -16,6 +16,8 @@ Pushing to `master` publishes the site within a minute or two.
 | Teaching | `_pages/teaching.md` |
 | Join the lab | `_pages/join.md` |
 | Top menu (order, icons, pastel colours) | `_data/navigation.yml` |
+| Greek pages (bio, Teaching, Join) | `_pages/el/` |
+| Greek menu, headings, buttons and labels | `_data/i18n.yml` |
 | Name, title, contact and profile links | `author:` section of `_config.yml` |
 | PDFs and other downloads | `files/` |
 | Images (photos, favicons, link-preview card) | `images/` |
@@ -57,13 +59,23 @@ Each data file starts with a short comment showing a ready-to-copy block. Paste 
 * **Team** (`_data/team.yml`): add current members under `research_staff` or `phd_students`. When someone leaves, move them to `alumni` with their `role` and where they went `next`.
 
 
+## Greek version
+
+The site is in English at `/` and in Greek at `/el/`. The link beside the name (ΕΛ / EN) opens the same page in the other language.
+
+* **Lists are shared.** Publications, talks, press and team come from the same data files, so a new paper or talk appears in both languages. Paper and talk titles stay in English.
+* **Text pages exist twice.** When you change `_pages/about.md`, `_pages/teaching.md` or `_pages/join.md`, make the same change in the file of the same name in `_pages/el/`.
+* **Labels** (menu, headings, buttons, month names, "code"/"data" link names) are in `_data/i18n.yml`, English under `en:` and Greek under `el:`. Greek menu names are `title_el` in `_data/navigation.yml`.
+* **Greek wording inside data files** is optional and sits next to the English: `title_el`, `summary_el`, `note_el` in `_data/research.yml`; `title_el`, `note_el`, `role_el`, `label_el` in `_data/team.yml`. Where it is missing, the English text is shown.
+* A new page needs `lang: el` and a permalink starting with `/el/` in its Greek file.
+
 ## Design
 
 * Layouts: `_layouts/` (`default`, `home` for the front page, `page` for text pages such as Teaching and Join).
 * Header and menu: `_includes/header.html`. Each menu item's icon and pastel colour are set in `_data/navigation.yml`.
 * Icons: `_includes/icon.html` (inline SVG line icons, e.g. `{% include icon.html name="pdf" %}`).
 * Styles: `assets/css/main.css` (plain CSS, no build step). Colours are at the top under "Tokens".
-* Font: Karla, self-hosted in `assets/fonts/` (SIL Open Font License).
+* Font: Karla, self-hosted in `assets/fonts/` (SIL Open Font License). Karla has no Greek letters, so Greek text uses Sofia Sans from the same folder.
 * Publications sort and search: `assets/js/publications.js`. Without JavaScript the list shows by year.
 * Talks and Press year links that stay in view: `assets/js/jump.js`.
 * Email: shown in words only, never as a link. The wording is `email_words` in the `author:` section of `_config.yml`; use `{% include email.html %}` in pages.
@@ -82,4 +94,4 @@ Then open http://localhost:4000.
 
 The site started from [AcademicPages](https://github.com/academicpages/academicpages.github.io), a fork of the
 [Minimal Mistakes](https://mademistakes.com/work/minimal-mistakes-jekyll-theme/) theme by Michael Rose (MIT licence, see `LICENSE`).
-The current layout and styles were written for this site. Karla is by Jonny Pinhorn and the Karla Project Authors (SIL Open Font License, `assets/fonts/Karla-OFL.txt`).
+The current layout and styles were written for this site. Karla is by Jonny Pinhorn and the Karla Project Authors (SIL Open Font License, `assets/fonts/Karla-OFL.txt`). Sofia Sans is by the Sofia Sans Project Authors (SIL Open Font License, `assets/fonts/SofiaSans-OFL.txt`).

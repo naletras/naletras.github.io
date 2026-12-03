@@ -15,7 +15,10 @@
   var current = 'year';
   var observer = null;
 
-  function papers(n) { return n === 1 ? '1 paper' : n + ' papers'; }
+  // Counts are worded in the page's language (English or Greek): the text comes from the page.
+  var text = tools.dataset;
+  function plural(n, one, many) { return n === 1 ? one : many.replace('%N%', n); }
+  function papers(n) { return plural(n, text.one || '1 paper', text.many || '%N% papers'); }
 
   function visibleGroups() {
     return Array.prototype.filter.call(views[current].querySelectorAll('.pub-group'), function (g) { return !g.hidden; });
@@ -73,7 +76,7 @@
     }
     empty.hidden = total > 0;
     jumps[current].hidden = !!needle;
-    status.textContent = needle ? (total === 1 ? '1 paper matches' : total + ' papers match') : '';
+    status.textContent = needle ? plural(total, text.matchOne || '1 paper matches', text.matchMany || '%N% papers match') : '';
     fillSelect();
     watch();
   }

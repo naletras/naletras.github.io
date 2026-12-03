@@ -9,15 +9,20 @@
 # If two papers in a subtheme get the same label, they become [EMNLP25a, EMNLP25b].
 # Optional: add  note: "Back catalogue"  under a subtheme's title to show a small
 # grey note under its name (used for earlier lines of work that are no longer active).
+# Greek site (/el/): title_el, summary_el and note_el hold the Greek wording; where one is
+# missing the English text is shown. Paper lists are shared by both languages.
 #
 # Chosen in Dec 2026 to balance highly cited work with recent papers at top
 # venues (ACL, EMNLP, NAACL, CL, TACL, COLM).
 # ---------------------------------------------------------------------------
 
 - title: "Efficient language models"
+  title_el: "Αποδοτικά γλωσσικά μοντέλα"
   summary: "Making language models cheaper to train, adapt and run, especially for new domains and low-resource languages."
+  summary_el: "Γλωσσικά μοντέλα με μικρότερο κόστος εκπαίδευσης, προσαρμογής και χρήσης, ιδίως για νέα πεδία και γλώσσες με λίγους πόρους."
   subthemes:
     - title: "Language adaptation"
+      title_el: "Προσαρμογή σε νέες γλώσσες"
       papers:
         - "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates"
         - "When Tokenizers Fail: Byte-Level Chunking for Zero-Shot Transfer to Low-Resource Languages"
@@ -25,12 +30,14 @@
         - "Adapting Chat Language Models Using Only Target Unlabeled Language Data"
         - "An Empirical Study on Cross-lingual Vocabulary Adaptation for Efficient Language Model Inference"
     - title: "Model compression"
+      title_el: "Συμπίεση μοντέλων"
       papers:
         - "Compressing Language Models for Specialized Domains"
         - "Self-calibration for Language Model Quantization and Pruning"
         - "On the Impact of Calibration Data in Post-training Quantization and Pruning"
         - "Investigating Hallucinations in Pruned Large Language Models for Abstractive Summarization"
     - title: "Leaner architectures and pre-training"
+      title_el: "Ελαφρύτερες αρχιτεκτονικές και προεκπαίδευση"
       papers:
         - "Enhancing Linguistic Competence of Language Models through Pre-training with Language Learning Tasks"
         - "MultiHashFormer: Hash-based Generative Language Models"
@@ -40,6 +47,7 @@
         - "How does the pre-training objective affect what large language models learn about linguistic properties?"
         - "Frustratingly Simple Pretraining Alternatives to Masked Language Modeling"
     - title: "Data efficiency"
+      title_el: "Αποδοτική χρήση δεδομένων"
       papers:
         - "Active Learning Principles for In-Context Learning with Large Language Models"
         - "Robust Weak Supervision with Variational Auto-Encoders"
@@ -48,9 +56,12 @@
         - "Active Learning by Acquiring Contrastive Examples"
 
 - title: "Interpretability and reasoning"
+  title_el: "Ερμηνευσιμότητα και συλλογιστική"
   summary: "Understanding why language models make the predictions they do."
+  summary_el: "Γιατί τα γλωσσικά μοντέλα καταλήγουν στις προβλέψεις που κάνουν."
   subthemes:
     - title: "Reasoning"
+      title_el: "Συλλογιστική"
       papers:
         - "Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models"
         - "Fundamental Reasoning Paradigms Induce Out-of-Domain Generalization in Language Models"
@@ -58,6 +69,7 @@
         - "Analysing Chain of Thought Dynamics: Active Guidance or Unfaithful Post-hoc Rationalisation?"
         - "Enhancing Logical Reasoning in Language Models via Symbolically-Guided Monte Carlo Process Supervision"
     - title: "Faithful explanations"
+      title_el: "Πιστές εξηγήσεις"
       papers:
         - "Comparing Explanation Faithfulness between Multilingual and Monolingual Fine-tuned Language Models"
         - "Incorporating Attribution Importance for Improving Faithfulness Metrics"
@@ -67,12 +79,15 @@
         - "Enjoy the Salience: Towards Better Transformer-based Faithful Explanations with Word Salience"
         - "Improving the Faithfulness of Attention-based Explanations with Task-specific Information for Text Classification"
     - title: "Uncertainty and reliability"
+      title_el: "Αβεβαιότητα και αξιοπιστία"
       papers:
         - "Think When Unsure: Leveraging Model Confidence to Decide When to Use Chain-of-Thought"
         - "Bayesian Prompt Ensembles: Model Uncertainty Estimation for Black-Box Large Language Models"
         - "Unsupervised Quality Estimation for Neural Machine Translation"
     - title: "Interpretable topic models"
+      title_el: "Ερμηνεύσιμα θεματικά μοντέλα"
       note: "Back catalogue"
+      note_el: "Από το αρχείο"
       papers:
         - "Automatic Generation of Topic Labels"
         - "Labelling Topics using Unsupervised Graph-based Methods"
@@ -81,9 +96,12 @@
         - "Evaluating Topic Coherence Using Distributional Semantics"
 
 - title: "NLP for law and society"
+  title_el: "Επεξεργασία φυσικής γλώσσας για το δίκαιο και την κοινωνία"
   summary: "Language technology for the law and computational social science."
+  summary_el: "Γλωσσική τεχνολογία για το δίκαιο και τις υπολογιστικές κοινωνικές επιστήμες."
   subthemes:
     - title: "Legal judgment prediction and benchmarks"
+      title_el: "Πρόβλεψη δικαστικών αποφάσεων και benchmarks"
       papers:
         - "Prediction, Behaviorism and Explanation in Legal NLP: Some Deflationary Thoughts"
         - "How Much is a Human Right Worth? ECtHR-NPD: A Benchmark for Predicting Non-Pecuniary Damage Awards"
@@ -94,13 +112,16 @@
         - "Extreme Multi-Label Legal Text Classification: A case study in EU Legislation"
         - "Predicting Judicial Decisions of the European Court of Human Rights: A Natural Language Processing Perspective"
     - title: "Privacy, ethics and regulation"
+      title_el: "Ιδιωτικότητα, ηθική και ρύθμιση"
       papers:
         - "PATCH: Mitigating PII Leakage in Language Models with Privacy-Aware Targeted Circuit PatcHing"
         - "How Private are Language Models in Abstractive Summarization?"
         - "Regulation and NLP (RegNLP): Taming Large Language Models"
         - "On the Ethical Limits of Natural Language Processing on Legal Text"
     - title: "Misinformation and online content"
+      title_el: "Παραπληροφόρηση και διαδικτυακό περιεχόμενο"
       note: "Back catalogue"
+      note_el: "Από το αρχείο"
       papers:
         - "Enhancing Data Quality through Simple De-duplication: Navigating Responsible Computational Social Science Research"
         - "A Multimodal Analysis of Influencer Content on Twitter"

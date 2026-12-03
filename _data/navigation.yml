@@ -1,38 +1,46 @@
 # Main menu (top right of every page), in this order.
 #   icon: one of the names in _includes/icon.html
 #   tone: the pastel "token" colour behind the menu item
+#   title_el: the Greek name, used on the Greek pages (/el/)
 main:
   - title: "About"
+    title_el: "Σχετικά"
     url: /
     icon: about
     tone: "#DCD3FB"
 
   - title: "Publications"
+    title_el: "Δημοσιεύσεις"
     url: /publications/
     icon: publications
     tone: "#C8EEDB"
 
   - title: "Team"
+    title_el: "Ομάδα"
     url: /team/
     icon: team
     tone: "#FFD9C6"
 
   - title: "Teaching"
+    title_el: "Διδασκαλία"
     url: /teaching/
     icon: teaching
     tone: "#CFE4FA"
 
   - title: "Talks"
+    title_el: "Ομιλίες"
     url: /talks/
     icon: talks
     tone: "#F8D3E2"
 
   - title: "Press"
+    title_el: "Τύπος"
     url: /press/
     icon: press
     tone: "#DCEFC2"
 
   - title: "Join us"
+    title_el: "Ελάτε μαζί μας"
     url: /join/
     icon: join
     tone: "#FBEFAE"
