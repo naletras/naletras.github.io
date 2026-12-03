@@ -6,22 +6,25 @@
 # appears as a short link such as [ACL26] or [EMNLP24 Findings] that opens its
 # PDF; the full title shows on hover. Short venue names are set in
 # _data/publications_settings.yml (short_venues).
+# If two papers in a subtheme get the same label, they become [EMNLP25a, EMNLP25b].
+# Optional: add  note: "Back catalogue"  under a subtheme's title to show a small
+# grey note under its name (used for earlier lines of work that are no longer active).
 #
 # Chosen in Dec 2026 to balance highly cited work with recent papers at top
 # venues (ACL, EMNLP, NAACL, CL, TACL, COLM).
 # ---------------------------------------------------------------------------
 
 - title: "Efficient language models"
-  summary: "Making language models cheaper to train, adapt and run, especially for new domains and languages: vocabulary and tokenizer adaptation, compression, quantization and pruning, and leaner model architectures."
+  summary: "Making language models cheaper to train, adapt and run, especially for new domains and low-resource languages."
   subthemes:
-    - title: "Vocabulary and tokenizer adaptation"
+    - title: "Language adaptation"
       papers:
         - "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates"
         - "When Tokenizers Fail: Byte-Level Chunking for Zero-Shot Transfer to Low-Resource Languages"
         - "How Can We Effectively Expand the Vocabulary of LLMs with 0.01GB of Target Language Text?"
         - "Adapting Chat Language Models Using Only Target Unlabeled Language Data"
         - "An Empirical Study on Cross-lingual Vocabulary Adaptation for Efficient Language Model Inference"
-    - title: "Compression: quantization and pruning"
+    - title: "Model compression"
       papers:
         - "Compressing Language Models for Specialized Domains"
         - "Self-calibration for Language Model Quantization and Pruning"
@@ -36,7 +39,7 @@
         - "HashFormers: Towards Vocabulary-independent Pre-trained Transformers"
         - "How does the pre-training objective affect what large language models learn about linguistic properties?"
         - "Frustratingly Simple Pretraining Alternatives to Masked Language Modeling"
-    - title: "Learning from less labelled data"
+    - title: "Data efficiency"
       papers:
         - "Active Learning Principles for In-Context Learning with Large Language Models"
         - "Robust Weak Supervision with Variational Auto-Encoders"
@@ -45,9 +48,9 @@
         - "Active Learning by Acquiring Contrastive Examples"
 
 - title: "Interpretability and reasoning"
-  summary: "Understanding why language models make the predictions they do: faithful explanations, how chain-of-thought shapes model behaviour, and how controllable and reliable model reasoning is."
+  summary: "Understanding why language models make the predictions they do."
   subthemes:
-    - title: "Chain-of-thought and reasoning"
+    - title: "Reasoning"
       papers:
         - "Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models"
         - "Fundamental Reasoning Paradigms Induce Out-of-Domain Generalization in Language Models"
@@ -69,6 +72,7 @@
         - "Bayesian Prompt Ensembles: Model Uncertainty Estimation for Black-Box Large Language Models"
         - "Unsupervised Quality Estimation for Neural Machine Translation"
     - title: "Interpretable topic models"
+      note: "Back catalogue"
       papers:
         - "Automatic Generation of Topic Labels"
         - "Labelling Topics using Unsupervised Graph-based Methods"
@@ -77,7 +81,7 @@
         - "Evaluating Topic Coherence Using Distributional Semantics"
 
 - title: "NLP for law and society"
-  summary: "Language technology for legal text and computational social science, starting with the first NLP approach to predicting judicial decisions in 2016 and continuing with legal benchmarks and the analysis of online content."
+  summary: "Language technology for the law and computational social science."
   subthemes:
     - title: "Legal judgment prediction and benchmarks"
       papers:
@@ -96,18 +100,11 @@
         - "Regulation and NLP (RegNLP): Taming Large Language Models"
         - "On the Ethical Limits of Natural Language Processing on Legal Text"
     - title: "Misinformation and online content"
+      note: "Back catalogue"
       papers:
         - "Enhancing Data Quality through Simple De-duplication: Navigating Responsible Computational Social Science Research"
-        - "Examining the Limitations of Computational Rumor Detection Models Trained on Static Datasets"
         - "A Multimodal Analysis of Influencer Content on Twitter"
-        - "It's about Time: Rethinking Evaluation on Rumor Detection Benchmarks using Chronological Splits"
         - "Automatic Identification and Classification of Bragging in Social Media"
         - "Identifying Twitter Users who Repost Unreliable News Sources with Linguistic Information"
         - "Analyzing Political Parody in Social Media"
         - "Automatically Identifying Complaints in Social Media"
-    - title: "Social media users and society"
-      papers:
-        - "Inferring the Socioeconomic Status of Social Media Users based on Behaviour and Language"
-        - "An Analysis of the User Occupational Class through Twitter Content"
-        - "Studying User Income through Language, Behaviour and Affect in Social Media"
-        - "Predicting and Characterising User Impact on Twitter"

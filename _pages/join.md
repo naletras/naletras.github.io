@@ -1,39 +1,42 @@
 ---
 permalink: /join/
 layout: page
-title: "Join the group"
-description: "PhD, postdoc and visiting opportunities in Nikos Aletras's NLP group at the University of Sheffield."
+title: "Join the lab"
+description: "PhD, postdoc and visiting opportunities in Nikos Aletras's NLP lab at the University of Sheffield."
 ---
 
 {% include base_path %}
 
-My lab is part of the [NLP Group](https://www.sheffield.ac.uk/dcs/research/groups/natural-language-processing) at the School of Computer Science, University of Sheffield. We work on efficient language models, interpretability and reasoning, and NLP for law (see the [research themes]({{ base_path }}/#research) and [publications]({{ base_path }}/publications/)).
-
 ## PhD students
 
-**Open positions.** Funded PhD positions in my lab are advertised on this page when they become available. There are none at the moment.
+**Open positions.** I advertise funded PhD positions on this page as soon as they become available. 
 
-**Before you get in touch.** I receive far more enquiries than I can answer, so please check the following first:
 
-* If no position is advertised above, please only get in touch if you have already secured funding or have identified a specific funding source you are applying to. Unfortunately, without funding I am unable to take on PhD students, so I won't be able to help.
-* I am not able to support applications for Commonwealth Scholarships.
-* If you are applying from China, please read the University's [Sheffield–China Scholarships Council PhD Scholarship Programme](https://sheffield.ac.uk/postgraduate/phd/scholarships/csc) page before getting in touch.
+**Before you get in touch.** To help me give every enquiry the attention it deserves, please check the following first:
 
-**How to get in touch.** If you have confirmed funding, or a specific funding source you are applying to, I would be glad to hear from you. Please email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include:
+* If no position is advertised above, I'd love to hear from you once you have secured funding or identified a specific funding source you are applying to. As I can only take on students who have funding, this is the best time to get in touch.
+* Please note that I'm not able to support applications for Commonwealth Scholarships.
+* If you are interested in applying from China through CSC, the University's [Sheffield–China Scholarships Council PhD Scholarship Programme](https://sheffield.ac.uk/postgraduate/phd/scholarships/csc) page has the latest information. At the moment there are no scholarships available for 2027 entry.
+
+**How to get in touch.** If you have confirmed funding, or a specific funding source you are applying to, I'd be happy to hear from you. Please email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include:
 
 * your CV;
-* a short paragraph on the topic or area you would like to work on, and how it relates to my lab's research.
+* a short paragraph on the topic or area you'd like to work on, and how it relates to my lab's research.
 
-**Funding and applications.** Funded studentships in the School are listed on its [PhD opportunities](https://www.sheffield.ac.uk/cs/postgraduate/studentships) page, and the [application process](https://www.sheffield.ac.uk/cs/phd-study/apply) is described on the School's website. Most PhD students start in September or October.
+**How to apply.** Applications are made online through the University's [application portal](https://www.sheffield.ac.uk/cs/phd-study/apply). PhD cohorts start in October or February.
+
+## Visiting PhD researchers
+
+I'm always happy to host visiting PhD students working on topics related to my research, for visits of up to three months. Visits need to be fully funded, so please get in touch once you have funding to cover your travel, accommodation and subsistence for the whole visit. Then email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include a short plan of what you'd like to work on and the dates you have in mind. 
 
 ## Postdoctoral researchers
 
-Postdoc positions are advertised on [jobs.ac.uk](https://www.jobs.ac.uk/) and the [University of Sheffield jobs site](https://jobsite.sheffield.ac.uk/) when funding is available. If you would like to apply for a fellowship to be hosted in the group, please get in touch.
+**Open positions.** Postdoc positions are advertised on this page, as well as on [jobs.ac.uk](https://www.jobs.ac.uk/) and the [University of Sheffield jobs site](https://jobsite.sheffield.ac.uk/), whenever funding is available. 
 
-## Visiting researchers
+**Before you get in touch.** I recruit postdocs through advertised positions, so the best way to join the lab is to apply when a position is advertised.
 
-The group has hosted visiting PhD students from the University of Copenhagen, the University of Tartu and LORIA-INRIA. If you would like to visit, email me with a short plan of what you would like to work on and the dates you have in mind.
+**Fellowships.** I'm keen to support applications for [Marie Skłodowska-Curie Actions (MSCA) Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) on topics closely related to my research, from strong candidates with a proven track record of publications in top-tier NLP and ML venues. If this sounds like you, please email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include your CV and a short outline of the project you'd like to propose.
 
-## Where group members go next
+## Internships
 
-Former members have gone on to research roles at Samsung, Amazon, Spotify, Bloomberg, JP Morgan and Epic Games, and to academic posts at the University of Copenhagen, the University of Sheffield, Tilburg University and King Saud University. See the [past members]({{ base_path }}/team/#alumni) on the team page.
+Thank you for your interest in the lab. Unfortunately, I don't offer in-person or remote internships, whether for undergraduate or master's students or anyone else, so I'm not able to take up internship requests.
