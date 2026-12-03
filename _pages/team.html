@@ -2,7 +2,7 @@
 layout: default
 permalink: /team/
 title: "Team"
-description: "Members and alumni of Nikos Aletras's NLP research group at the University of Sheffield."
+description: "Members and alumni of Nikos Aletras's NLP lab at the University of Sheffield."
 ---
 {% comment %}
   People are listed in _data/team.yml. Edit that file to add or move people.
@@ -16,8 +16,8 @@ description: "Members and alumni of Nikos Aletras's NLP research group at the Un
     <img src="{{ '/images/team/group-2024-05-1200.jpg' | relative_url }}"
          srcset="{{ '/images/team/group-2024-05-800.jpg' | relative_url }} 800w, {{ '/images/team/group-2024-05-1200.jpg' | relative_url }} 1200w, {{ '/images/team/group-2024-05-1600.jpg' | relative_url }} 1600w"
          sizes="(min-width: 1180px) 1052px, 92vw" width="1200" height="900"
-         alt="Group photo of Nikos Aletras's research group standing outside a university building, May 2024">
-    <figcaption>{% include icon.html name="photo" %}<span>The group, May 2024</span></figcaption>
+         alt="Photo of Nikos Aletras's lab standing outside a university building, May 2024">
+    <figcaption>{% include icon.html name="photo" %}<span>The lab, May 2024</span></figcaption>
   </figure>
 
   {%- assign groups = "research_staff,phd_students" | split: "," -%}
@@ -43,10 +43,10 @@ description: "Members and alumni of Nikos Aletras's NLP research group at the Un
   {%- endfor %}
 
   <section class="row" aria-labelledby="alumni">
-    <div class="row__label"><h2 class="label" id="alumni">{% include icon.html name="past" px=17 %}<span>Past Members and Visitors</span></h2></div>
+    <div class="row__label"><h2 class="label" id="alumni">{% include icon.html name="past" px=17 %}<span>Past members and visitors</span></h2></div>
     <div class="row__body">
       <table class="alumni">
-        <thead><tr><th scope="col">Name</th><th scope="col">In the group</th><th scope="col">Went on to</th></tr></thead>
+        <thead><tr><th scope="col">Name</th><th scope="col">In the lab</th><th scope="col">Went on to</th></tr></thead>
         <tbody>
           {%- for a in team.alumni %}
           <tr>
@@ -66,12 +66,12 @@ description: "Members and alumni of Nikos Aletras's NLP research group at the Un
 
   {% if team.past_photos %}
   <section class="row" aria-labelledby="past-photos">
-    <div class="row__label"><h2 class="label" id="past-photos">{% include icon.html name="photo" px=17 %}<span>Past Group Photos</span></h2></div>
+    <div class="row__label"><h2 class="label" id="past-photos">{% include icon.html name="photo" px=17 %}<span>Past lab photos</span></h2></div>
     <div class="row__body">
       <ul class="photos">
         {%- for p in team.past_photos %}
         {%- assign thumb = p.url | replace: "-1600", "-800" %}
-        <li><a href="{{ p.url | relative_url }}"><img src="{{ thumb | relative_url }}" width="800" height="600" loading="lazy" alt="Group photo, {{ p.label }}"><span>{% include icon.html name="photo" %}{{ p.label }}</span></a></li>
+        <li><a href="{{ p.url | relative_url }}"><img src="{{ thumb | relative_url }}" width="800" height="600" loading="lazy" alt="Lab photo, {{ p.label }}"><span>{% include icon.html name="photo" %}{{ p.label }}</span></a></li>
         {%- endfor %}
       </ul>
     </div>

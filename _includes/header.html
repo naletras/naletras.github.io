@@ -21,5 +21,15 @@
         {%- endfor %}
       </ul>
     </nav>
+    <script>
+      /* On small screens the menu scrolls sideways: bring the current page's item into view. */
+      (function () {
+        var list = document.querySelector('.site-nav ul');
+        var cur = list && list.querySelector('[aria-current]');
+        if (cur && list.scrollWidth > list.clientWidth) {
+          list.scrollLeft += cur.getBoundingClientRect().left - list.getBoundingClientRect().left - (list.clientWidth - cur.offsetWidth) / 2;
+        }
+      })();
+    </script>
   </div>
 </header>

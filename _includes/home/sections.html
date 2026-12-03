@@ -18,23 +18,46 @@
         <ul class="subthemes">
           {%- for st in theme.subthemes %}
           <li class="subtheme">
-            <span class="subtheme__title">{{ st.title }}</span>
-            <span class="subtheme__papers">[
-              {%- assign n = 0 -%}
-              {%- for t in st.papers -%}
-                {%- assign p = pubs | where: "title", t | first -%}
-                {%- if p -%}
-                  {%- assign yy = p.year | append: "" | slice: 2, 2 -%}
-                  {%- assign v = short[p.venue] | default: p.venue -%}
-                  {%- if v contains " Findings" -%}
-                    {%- assign label = v | remove: " Findings" | append: yy | append: " Findings" -%}
-                  {%- else -%}
-                    {%- assign label = v | append: yy -%}
-                  {%- endif -%}
-                  {%- if n > 0 %}, {% endif -%}
-                  <a href="{{ p.pdf | default: '/publications/' }}" title="{{ p.title | escape }}" aria-label="{{ p.title | escape }} ({{ p.venue }} {{ p.year }})">{{ label }}</a>
-                  {%- assign n = n | plus: 1 -%}
+            <span class="subtheme__title">{{ st.title }}{% if st.note %}<span class="subtheme__note">{% include icon.html name="past" px=13 %}{{ st.note }}</span>{% endif %}</span>
+            {%- comment -%}
+              First pass: work out each paper's label (e.g. "EMNLP25" or "EMNLP24 Findings").
+              Second pass: print the links; labels that repeat within a subtheme get a, b, c…
+            {%- endcomment -%}
+            {%- assign bases = "" -%}{%- assign tails = "" -%}{%- assign found = "" -%}
+            {%- for t in st.papers -%}
+              {%- assign p = pubs | where: "title", t | first -%}
+              {%- if p -%}
+                {%- assign yy = p.year | append: "" | slice: 2, 2 -%}
+                {%- assign v = short[p.venue] | default: p.venue -%}
+                {%- if v contains " Findings" -%}
+                  {%- assign base = v | remove: " Findings" | append: yy -%}{%- assign tail = " Findings" -%}
+                {%- else -%}
+                  {%- assign base = v | append: yy -%}{%- assign tail = "" -%}
                 {%- endif -%}
+                {%- assign bases = bases | append: base | append: "|" -%}
+                {%- assign tails = tails | append: tail | append: "|" -%}
+                {%- assign found = found | append: t | append: "|" -%}
+              {%- endif -%}
+            {%- endfor -%}
+            {%- assign bases = bases | split: "|" -%}{%- assign tails = tails | split: "|" -%}{%- assign found = found | split: "|" -%}
+            <span class="subtheme__papers">[
+              {%- for t in found -%}
+                {%- assign p = pubs | where: "title", t | first -%}
+                {%- assign i = forloop.index0 -%}
+                {%- assign full = bases[i] | append: tails[i] -%}
+                {%- assign total = 0 -%}{%- assign before = 0 -%}
+                {%- for b in bases -%}
+                  {%- assign other = b | append: tails[forloop.index0] -%}
+                  {%- if other == full -%}
+                    {%- assign total = total | plus: 1 -%}
+                    {%- if forloop.index0 < i -%}{%- assign before = before | plus: 1 -%}{%- endif -%}
+                  {%- endif -%}
+                {%- endfor -%}
+                {%- assign letter = "" -%}
+                {%- if total > 1 -%}{%- assign letter = "abcdefghijklmnopqrstuvwxyz" | slice: before, 1 -%}{%- endif -%}
+                {%- assign label = bases[i] | append: letter | append: tails[i] -%}
+                {%- unless forloop.first %}, {% endunless -%}
+                <a href="{{ p.pdf | default: '/publications/' }}" title="{{ p.title | escape }}" aria-label="{{ label }}: {{ p.title | escape }}">{{ label }}</a>
               {%- endfor -%}
             ]</span>
           </li>

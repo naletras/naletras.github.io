@@ -2,13 +2,13 @@
 # Team page (/team/). Edit this file to add or move people.
 #
 # Current members:   name, url (optional), note (optional)
-# Alumni:            name, url (optional), role (role + years in the group),
+# Alumni:            name, url (optional), role (role + years in the lab),
 #                    next (list of positions since, most recent last)
 # Markdown links are allowed in "note", "role" and "next".
 # ---------------------------------------------------------------------------
 
 research_staff:
-  title: "Research Staff"
+  title: "Research staff"
   members:
     - name: "Xingwei Tan"
       url: "https://scholar.google.com/citations?user=GAUKDsYAAAAJ&hl=en"
@@ -16,7 +16,7 @@ research_staff:
       url: "https://gucci-j.github.io/about/"
 
 phd_students:
-  title: "PhD Students"
+  title: "PhD students"
   members:
     - name: "Mingzi Cao"
     - name: "Jo-Ku Cheng"
@@ -115,7 +115,7 @@ alumni:
       - "Assistant Professor, King Saud University, Saudi Arabia"
   - name: "Ilias Chalkidis"
     url: "https://iliaschalkidis.github.io/"
-    role: "PhD student, co-supervised with [Ion Androutsopoulos](http://www2.aueb.gr/users/ion//), 2018-21"
+    role: "PhD student, co-supervised with [Ion Androutsopoulos](https://www2.aueb.gr/users/ion//), 2018-21"
     next:
       - "Research Associate, University of Copenhagen, Denmark"
       - "Assistant Professor, University of Copenhagen, Denmark"
@@ -135,7 +135,7 @@ alumni:
       - "PhD student, Schütze Lab, LMU Munich, Germany"
       - "Applied Scientist, Zalando"
 
-# Earlier group photos (shown at the bottom of the page)
+# Earlier lab photos (shown at the bottom of the page)
 past_photos:
   - label: "March 2023"
     url: "/images/team/group-2023-03-1600.jpg"

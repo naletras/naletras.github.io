@@ -1,20 +1,14 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
+# Site settings for nikosaletras.com.
+# Jekyll does not reload this file while `jekyll serve` is running:
+# restart the server after changing it.
 
 # Site Settings
 locale                   : "en-US"
 title                    : "Nikos Aletras"
 title_separator          : "|"
-name                     : &name "Nikos Aletras"
-description              : &description "Nikos Aletras is a Professor of Natural Language Processing at the University of Sheffield, working on efficient language modelling, interpretability, and NLP for law and computational social science."
+description              : "Professor of Natural Language Processing at the University of Sheffield, working on efficient language models, interpretability and legal NLP."
 url                      : https://nikosaletras.com
 baseurl                  : ""
-repository               : "naletras/naletras.github.io"
-future                   : true
 
 # SEO Related
 google_site_verification :
@@ -49,14 +43,13 @@ analytics:
   google_id         :
 
 
-# Site Author (shown in the profile sidebar)
+# Site author (name, role and the contact links on the front page)
 author:
   name             : "Nikos Aletras"
   avatar           : "me.jpg"
   bio              : "Professor of Natural Language Processing"
   employer         : "University of Sheffield"
-  location         : "Sheffield, UK"
-  email            : "n dot aletras at sheffield dot ac dot uk"
+  email_words      : "n dot aletras at sheffield dot ac dot uk"   # written in words on purpose (no plain address, to avoid spam)
   googlescholar    : "https://scholar.google.co.uk/citations?user=uxRWFhoAAAAJ"
   dblp             : "https://dblp.org/pid/118/9116.html"
   acl_anthology    : "https://aclanthology.org/people/nikolaos-aletras/"
@@ -68,9 +61,8 @@ author:
   huggingface      : # e.g. "your-username"
 
 
-# Reading Files
+# Reading files
 include:
-  - .htaccess
   - _pages
   - files
 exclude:
@@ -78,36 +70,16 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - README.md
-  - scripts
   - node_modules
   - vendor
   - .bundle
   - .jekyll-cache
-keep_files:
-  - .git
-  - .svn
-encoding: "utf-8"
-markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
 
-# Conversion
+# Markdown
 markdown: kramdown
-highlighter: rouge
-lsi: false
-excerpt_separator: "\n\n"
-incremental: false
-
-
-# Markdown Processing
 kramdown:
   input: GFM
-  hard_wrap: false
-  auto_ids: true
-  footnote_nr: 1
-  entity_output: as_char
-  toc_levels: 1..6
-  smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
 
 
 # Defaults
@@ -119,12 +91,12 @@ defaults:
       layout: page
 
 
-# Outputting
+# Output
 permalink: /:categories/:title/
 timezone: Europe/London
 
 
-# Plugins (all are supported by GitHub Pages)
+# Plugins (both are supported by GitHub Pages)
 plugins:
   - jekyll-sitemap
   - jekyll-redirect-from

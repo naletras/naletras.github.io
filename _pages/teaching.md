@@ -7,18 +7,18 @@ description: "Teaching and guest lectures by Nikos Aletras, University of Sheffi
 
 {% include base_path %}
 
-## Current Teaching
+## Current teaching
 
 * COM4513/6513 - [Natural Language Processing](https://sheffieldnlp.github.io/com4513-6513/) (2018-)
 
 
-## Past Teaching
+## Past teaching
 
 * INF6024 - Researching Social Media (Spring 17-18)
 * INF6028 - Data Mining and Visualisation (Spring 17-18)
 
 
-## Guest Lectures
+## Guest lectures
 * Data Mining for the Law,&nbsp;Guest lecture at the University of Warwick (Mar 2018)
 * An&nbsp;Introduction to Topic Models, Guest lecture at the University of Warwick (Mar 2017)
 * Predicting User Demographics in Social Networks, Guest lecture&nbsp;at the University&nbsp;College London&nbsp;(Mar&nbsp;2017)

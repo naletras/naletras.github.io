@@ -14,7 +14,7 @@ Pushing to `master` publishes the site within a minute or two.
 | Talks | `_data/talks.yml` |
 | Press | `_data/press.yml` |
 | Teaching | `_pages/teaching.md` |
-| Join the group | `_pages/join.md` |
+| Join the lab | `_pages/join.md` |
 | Top menu (order, icons, pastel colours) | `_data/navigation.yml` |
 | Name, title, contact and profile links | `author:` section of `_config.yml` |
 | PDFs and other downloads | `files/` |
@@ -65,6 +65,9 @@ Each data file starts with a short comment showing a ready-to-copy block. Paste 
 * Styles: `assets/css/main.css` (plain CSS, no build step). Colours are at the top under "Tokens".
 * Font: Karla, self-hosted in `assets/fonts/` (SIL Open Font License).
 * Publications sort and search: `assets/js/publications.js`. Without JavaScript the list shows by year.
+* Talks and Press year links that stay in view: `assets/js/jump.js`.
+* Email: shown in words only, never as a link. The wording is `email_words` in the `author:` section of `_config.yml`; use `{% include email.html %}` in pages.
+* Link-preview image (shown when the site is shared): `images/social-card.png`, 1200×630.
 
 ## Previewing locally (optional)
 

@@ -4,8 +4,8 @@
 {%- endcomment -%}
 {%- assign a = site.author -%}
 <ul class="links" aria-label="{% if include.profiles_only %}Publication profiles{% else %}Contact and profiles{% endif %}">
-  {%- unless include.profiles_only %}{% if a.email %}
-  <li><span class="links__text">{% include icon.html name="email" px=18 %}<span>{% include email.html %}</span></span></li>
+  {%- unless include.profiles_only %}{% if a.email_words %}
+  <li class="links__wide"><span class="links__text">{% include icon.html name="email" px=18 %}<span>{% include email.html %}</span></span></li>
   {%- endif %}{% endunless %}
   {%- if a.googlescholar %}
   <li><a href="{{ a.googlescholar }}">{% include icon.html name="scholar" px=18 %}<span>Google Scholar</span></a></li>

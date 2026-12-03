@@ -1,5 +1,5 @@
 {%- comment -%}
-  The email address written out in words (no link), so it is harder for spam
-  bots to collect: n dot aletras at sheffield dot ac dot uk becomes "n dot aletras at sheffield dot ac dot uk".
+  The email address, written out in words and never as a link, so it is harder
+  for spam bots to collect. The wording is set in _config.yml (author: email_words).
 {%- endcomment -%}
-{{- site.author.email | replace: ".", " dot " | replace: "@", " at " -}}
+{{- site.author.email_words -}}

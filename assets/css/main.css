@@ -129,6 +129,7 @@ strong { font-weight: 600; }
 .subthemes { list-style: none; margin: 0; padding: 0; font-size: 15px; }
 .subtheme { display: flex; flex-wrap: wrap; gap: 2px 16px; padding: 8px 0; border-top: 1px solid var(--rule); }
 .subtheme__title { flex: 0 0 230px; font-weight: 500; }
+.subtheme__note { display: flex; align-items: center; gap: 5px; font-weight: 400; font-size: 13.5px; color: var(--muted); }
 .subtheme__papers { flex: 1 1 300px; min-width: 0; color: var(--muted); }
 .subtheme__papers a { color: var(--ink); white-space: nowrap; text-decoration-color: var(--soft); }
 .subtheme__papers a:hover { text-decoration-color: var(--ink); }
@@ -161,12 +162,16 @@ strong { font-weight: 600; }
 }
 @media (max-width: 959px) {
   .pub-bar:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; position: sticky; top: 0; z-index: 5; margin: 0 0 8px; padding: 10px 0; background: rgba(255, 255, 255, .97); border-bottom: 1px solid var(--rule); }
-  .side--tools .sort, .side--tools .jump { display: none !important; }
+  .js .side--tools .sort, .js .side--tools .jump { display: none !important; }
   .pub-group__title, #pub-by-year, #pub-by-type { scroll-margin-top: 76px; }
 }
 .pub-group { padding-bottom: 36px; }
 .pub-group__title { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 0; padding-bottom: 8px; border-bottom: 1px solid var(--ink); font-size: 16px; font-weight: 600; }
 .pub-group__count { font-weight: 400; color: var(--muted); }
+.pub-group__name { display: inline-flex; align-items: center; gap: 8px; }
+.pub-group__name .icon { color: var(--muted); }
+.pub-group .entries { border-top: 0; }
+.pub-bar label { margin-left: auto; }
 .pub-list { list-style: none; margin: 0; padding: 0; }
 .pub { display: flex; flex-wrap: wrap; gap: 2px 24px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
 .pub__main { flex: 1 1 380px; min-width: 0; }
@@ -230,9 +235,34 @@ a.entry__title:hover { text-decoration: underline; text-decoration-color: var(--
 .site-footer { border-top: 1px solid var(--rule); }
 .site-footer p { margin-top: 0; margin-bottom: 0; padding-top: 24px; padding-bottom: 24px; color: var(--muted); font-size: 14.5px; }
 
+/* ---- Tablets and phones: one-row menu, compact profile ---- */
+@media (max-width: 959px) {
+  .site-header__inner { gap: 10px 40px; }
+  .brand { flex-basis: 100%; }
+  /* The menu is a single row that scrolls sideways when it doesn't fit. */
+  .site-nav { flex: 1 1 100%; min-width: 0; margin: -6px calc(var(--pad) * -1); }
+  .site-nav ul { flex-wrap: nowrap; overflow-x: auto; padding: 6px var(--pad); scrollbar-width: none; }
+  .site-nav ul::-webkit-scrollbar { display: none; }
+  .site-nav li { flex: none; }
+  .site-nav a { white-space: nowrap; }
+  /* Front page: photo on the left, contact links beside it, then the text. */
+  .cols { row-gap: 36px; }
+  .side--profile { flex-basis: 100%; max-width: none; display: grid; grid-template-columns: clamp(104px, 26vw, 200px) minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 6px clamp(16px, 4vw, 32px); align-items: start; }
+  .side--profile .portrait { grid-row: 1 / span 2; max-width: none; }
+  .side--profile .links { display: flex; flex-wrap: wrap; gap: 0 18px; }
+  .side--profile .links__wide { flex-basis: 100%; }
+  .side--profile .links a, .side--profile .links__text { padding: 6px 0; }
+}
+@media (max-width: 819px) {
+  /* Fade the right edge to show the menu scrolls. */
+  .site-nav { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); }
+  .site-nav ul { padding-right: 44px; }
+}
+
 /* ---- Small screens ---- */
 @media (max-width: 640px) {
-  .site-header__inner { padding-top: 20px; padding-bottom: 18px; }
+  .site-header__inner { padding-top: 16px; padding-bottom: 12px; }
+  .brand__role { margin-top: 2px; font-size: 15px; }
   .cols, .page-rows { padding-top: 28px; padding-bottom: 64px; }
   .stack > * + * { margin-top: 44px; }
   .bio p + .label { margin-top: 44px; }

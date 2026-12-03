@@ -775,7 +775,7 @@
   year: 2017
   venue: "JASIST"
   type: journal
-  pdf: "http://onlinelibrary.wiley.com/doi/10.1002/asi.23574/epdf"
+  pdf: "https://onlinelibrary.wiley.com/doi/10.1002/asi.23574/epdf"
 
 - title: "Predicting Judicial Decisions of the European Court of Human Rights: A Natural Language Processing Perspective"
   authors: "N. Aletras, D. Tsarapatsanis, D. Preoţiuc-Pietro and V. Lampos"
@@ -794,7 +794,7 @@
   year: 2016
   venue: "JASIST"
   type: journal
-  pdf: "http://onlinelibrary.wiley.com/doi/10.1002/asi.23482/epdf"
+  pdf: "https://onlinelibrary.wiley.com/doi/10.1002/asi.23482/epdf"
 
 - title: "Inferring the Socioeconomic Status of Social Media Users based on Behaviour and Language"
   authors: "V. Lampos, N. Aletras, J. K. Geyti, B. Zou, I. J. Cox"
@@ -815,10 +815,10 @@
   year: 2015
   venue: "PLOS ONE"
   type: journal
-  pdf: "http://www.plosone.org/article/fetchObject.action?uri=info:doi/10.1371/journal.pone.0138717&representation=PDF"
+  pdf: "https://www.plosone.org/article/fetchObject.action?uri=info:doi/10.1371/journal.pone.0138717&representation=PDF"
   links:
     - label: "data"
-      url: "http://figshare.com/articles/Twitter_User_Income_Dataset/1515997"
+      url: "https://figshare.com/articles/Twitter_User_Income_Dataset/1515997"
 
 - title: "TM 2015 -- Topic Models: Post-Processing and Applications Workshop"
   authors: "N. Aletras, J. H. Lau, T. Baldwin, M. Stevenson"

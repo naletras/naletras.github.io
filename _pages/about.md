@@ -1,8 +1,8 @@
 ---
 permalink: /
 title: "About"
-seo_title: "Nikos Aletras | Professor of Natural Language Processing, University of Sheffield"
-description: "Nikos Aletras is a Professor of Natural Language Processing at the University of Sheffield, working on efficient language modelling, interpretability, and NLP for law and computational social science."
+seo_title: "Nikos Aletras | Professor of NLP, University of Sheffield"
+description: "Professor of Natural Language Processing at the University of Sheffield, working on efficient language models, interpretability and legal NLP."
 layout: home
 redirect_from:
   - /about/
