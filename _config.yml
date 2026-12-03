@@ -60,7 +60,6 @@ author:
   employer         : "University of Sheffield"
   location         : "Sheffield, UK"
   email            : "n dot aletras at sheffield dot ac dot uk"
-  cv               : # e.g. "/files/nikos_cv.pdf" (leave empty to hide the CV link)
   googlescholar    : "https://scholar.google.co.uk/citations?user=uxRWFhoAAAAJ"
   dblp             : "https://dblp.org/pid/118/9116.html"
   acl_anthology    : "https://aclanthology.org/people/nikolaos-aletras/"
@@ -138,11 +137,6 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # keep the (outdated) CV PDF out of the sitemap until it is updated and linked
-  - scope:
-      path: "files/nikos_cv.pdf"
-    values:
-      sitemap: false
 
 # Sass/SCSS
 sass:

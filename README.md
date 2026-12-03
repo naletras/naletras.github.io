@@ -17,7 +17,7 @@ Pushing to `master` publishes the site within a minute or two.
 | Teaching | `_pages/teaching.md` |
 | Join the group | `_pages/join.md` |
 | Top navigation | `_data/navigation.yml` |
-| Name, title, sidebar links, CV link | `author:` section of `_config.yml` |
+| Name, title, sidebar links | `author:` section of `_config.yml` |
 | PDFs and other downloads | `files/` |
 | Images (photos, favicons, link-preview card) | `images/` |
 
@@ -58,10 +58,6 @@ Each data file starts with a short comment showing a ready-to-copy block. Paste 
 * **Team** (`_data/team.yml`): add current members under `research_staff` or `phd_students`. When someone leaves, move them to `alumni` with their `role` and where they went `next`.
 * **News** (`_data/news.yml`): replace the `[]` with items. The News section appears on the homepage only when there is at least one item.
 
-## Adding the CV
-
-Upload the PDF to `files/` (e.g. `files/nikos_cv.pdf`) and set `cv: "/files/nikos_cv.pdf"` under `author:` in `_config.yml`.
-A "CV (PDF)" link then appears in the sidebar.
 
 ## Previewing locally (optional)
 

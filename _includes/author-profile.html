@@ -28,9 +28,6 @@
       {% if author.email %}
         <li><a href="mailto:{{ author.email }}" itemprop="email"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
       {% endif %}
-      {% if author.cv %}
-        <li><a href="{{ author.cv | prepend: base_path }}"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i> CV (PDF)</a></li>
-      {% endif %}
       {% if author.googlescholar %}
         <li><a href="{{ author.googlescholar }}"><i class="ai ai-fw ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></li>
       {% endif %}
