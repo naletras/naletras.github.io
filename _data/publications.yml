@@ -185,6 +185,8 @@
   links:
     - label: "code and models"
       url: "https://github.com/gucci-j/ssu"
+    - label: "Hugging Face"
+      url: "https://huggingface.co/collections/atsuki-yamaguchi/ssu-source-shielded-updates-68deb35654bab42181f53e81"
 
 - title: "Enhancing Linguistic Competence of Language Models through Pre-training with Language Learning Tasks"
   title_el: "Ενίσχυση της γλωσσικής ικανότητας των γλωσσικών μοντέλων μέσω προεκπαίδευσης με ασκήσεις εκμάθησης γλωσσών"
@@ -196,6 +198,8 @@
   links:
     - label: "code and models"
       url: "https://github.com/gucci-j/l2t"
+    - label: "Hugging Face"
+      url: "https://huggingface.co/collections/atsuki-yamaguchi/l2t-pre-training-with-language-learning-tasks-6811426bb2b12ba32674249c"
 
 - title: "Fundamental Reasoning Paradigms Induce Out-of-Domain Generalization in Language Models"
   title_el: "Τα θεμελιώδη παραδείγματα συλλογιστικής επιφέρουν γενίκευση εκτός πεδίου στα γλωσσικά μοντέλα"
@@ -262,6 +266,8 @@
   links:
     - label: "code and models"
       url: "https://github.com/gucci-j/lowres-cve"
+    - label: "Hugging Face"
+      url: "https://huggingface.co/collections/atsuki-yamaguchi/low-resource-vocabulary-expansion-680bb68bc0e26553bc9079ea"
 
 - title: "Adapting Chat Language Models Using Only Target Unlabeled Language Data"
   title_el: "Προσαρμογή συνομιλιακών γλωσσικών μοντέλων μόνο με μη επισημειωμένα δεδομένα της γλώσσας-στόχου"
@@ -387,6 +393,8 @@
   links:
     - label: "code and models"
       url: "https://github.com/gucci-j/llm-cva"
+    - label: "Hugging Face"
+      url: "https://huggingface.co/collections/atsuki-yamaguchi/cross-lingual-vocabulary-adaptation-for-inference-speeups-680bb71befda67c74902edf0"
 
 - title: "Investigating Hallucinations in Pruned Large Language Models for Abstractive Summarization"
   title_el: "Διερεύνηση των παραισθήσεων σε κλαδεμένα μεγάλα γλωσσικά μοντέλα για αφαιρετική περίληψη"
@@ -760,6 +768,8 @@
   links:
     - label: "code and models"
       url: "https://github.com/aajrami/acl2022-pre-training-objectives-probing"
+    - label: "Hugging Face"
+      url: "https://huggingface.co/aajrami"
 
 - title: "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English"
   title_el: "LexGLUE: ένα σύνολο δεδομένων αναφοράς για την κατανόηση της νομικής γλώσσας στα αγγλικά"
