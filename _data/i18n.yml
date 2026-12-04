@@ -23,7 +23,7 @@ en:
   profiles_label: "Publication profiles"
   research_themes: "Research themes"
   phd_callout_title: "Prospective PhD students."
-  phd_callout: "If you are interested in doing a PhD with me related to topics of my research, please drop me an email (%EMAIL%). See the <a href=\"%JOIN%\">Join us page</a> for funding, applications and what to include."
+  phd_callout: "If you are interested in doing a PhD with me related to topics of my research, please see the <a href=\"%JOIN%\">Join us page</a> before you reach out."
   # Publications
   pubs_count: "%N% papers, newest first"
   sort_search: "Sort and search"
@@ -83,7 +83,7 @@ el:
   profiles_label: "Προφίλ δημοσιεύσεων"
   research_themes: "Ερευνητικές περιοχές"
   phd_callout_title: "Υποψήφιοι διδάκτορες."
-  phd_callout: "Αν σας ενδιαφέρει ένα διδακτορικό μαζί μου σε θέματα σχετικά με την έρευνά μου, στείλτε μου ένα email (%EMAIL%). Στη σελίδα <a href=\"%JOIN%\">Γίνε μέλος</a> θα βρείτε πληροφορίες για τη χρηματοδότηση, τις αιτήσεις και το τι να συμπεριλάβετε."
+  phd_callout: "Αν σας ενδιαφέρει ένα διδακτορικό μαζί μου σε θέματα σχετικά με την έρευνά μου, δείτε τη σελίδα <a href=\"%JOIN%\">Γίνε μέλος</a> πριν επικοινωνήσετε."
   # Δημοσιεύσεις
   pubs_count: "%N% δημοσιεύσεις, οι νεότερες πρώτες"
   sort_search: "Ταξινόμηση και αναζήτηση"

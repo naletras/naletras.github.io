@@ -76,9 +76,8 @@
 </section>
 {% endif %}
 
-{%- capture email %}<span lang="en">{% include email.html %}</span>{% endcapture -%}
 {%- assign join_url = root | append: '/join/' | relative_url -%}
 <aside class="callout" id="join" aria-label="{{ t.phd_callout_title | remove: '.' }}">
   {% include icon.html name="join" px=20 %}
-  <p><strong>{{ t.phd_callout_title }}</strong> {{ t.phd_callout | replace: "%EMAIL%", email | replace: "%JOIN%", join_url }}</p>
+  <p><strong>{{ t.phd_callout_title }}</strong> {{ t.phd_callout | replace: "%JOIN%", join_url }}</p>
 </aside>
