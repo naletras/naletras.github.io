@@ -30,12 +30,42 @@
     if (select) select.value = id;
   }
 
-  if (!('IntersectionObserver' in window)) return;
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) setActive(e.target.getAttribute('aria-labelledby'));
+  // Which group is "current": the last one whose heading has reached the top of the screen.
+  // At the very bottom of the page the last groups can be too short to get there, so the
+  // one the reader clicked wins, or else the last group.
+  var pinned = null, ticking = false;
+  function currentId(headings) {
+    var active = null;
+    for (var i = 0; i < headings.length; i++) {
+      if (headings[i].getBoundingClientRect().top <= 130) active = headings[i].id;
+    }
+    var atBottom = window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 4;
+    if (atBottom && headings.length) {
+      var ids = Array.prototype.map.call(headings, function (h) { return h.id; });
+      active = pinned && ids.indexOf(pinned) !== -1 ? pinned : ids[ids.length - 1];
+    }
+    return active;
+  }
+  function onScroll(fn) {
+    function run() { ticking = false; fn(); }
+    function queue() { if (!ticking) { ticking = true; (window.requestAnimationFrame || setTimeout)(run); } }
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    // a click on a link pins that group; scrolling by hand lets go of it
+    ['wheel', 'touchmove', 'keydown'].forEach(function (ev) {
+      window.addEventListener(ev, function () { pinned = null; }, { passive: true });
     });
-  }, { rootMargin: '-80px 0px -75% 0px' });
-  var groups = document.querySelectorAll('.pub-group[aria-labelledby]');
-  for (var g = 0; g < groups.length; g++) observer.observe(groups[g]);
+  }
+
+  var headings = document.querySelectorAll('.pub-group[aria-labelledby] > .pub-group__title, .pub-group[aria-labelledby] > h2');
+  function update() { var id = currentId(headings) || (headings[0] && headings[0].id); if (id) setActive(id); }
+  nav.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    pinned = a.getAttribute('href').slice(1);
+    setActive(pinned);
+  });
+  if (select) select.addEventListener('change', function () { pinned = this.value || null; });
+  onScroll(update);
+  update();
 })();

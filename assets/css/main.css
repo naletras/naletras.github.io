@@ -179,14 +179,14 @@ strong { font-weight: 600; }
 .jump a[aria-current="true"] { background: var(--pubs); text-decoration: none; padding: 4px 6px; margin: 0 -6px; border-radius: 4px; }
 .pub-bar { display: none; }
 .pub-bar select { font: inherit; color: var(--ink); background: #FFFFFF; border: 1px solid var(--soft); border-radius: 4px; padding: 8px 10px; min-height: 40px; max-width: 100%; }
-.pub-group__title, #pub-by-year, #pub-by-type { scroll-margin-top: 24px; }
+.pub-group__title, #pub-by-year, #pub-by-type, #pub-by-venue { scroll-margin-top: 24px; }
 @media (min-width: 960px) {
   .side--tools { position: sticky; top: 24px; align-self: flex-start; max-height: calc(100vh - 48px); overflow-y: auto; }
 }
 @media (max-width: 959px) {
   .pub-bar:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; position: sticky; top: 0; z-index: 5; margin: 0 0 8px; padding: 10px 0; background: rgba(255, 255, 255, .97); border-bottom: 1px solid var(--rule); }
   .js .side--tools .sort, .js .side--tools .jump { display: none !important; }
-  .pub-group__title, #pub-by-year, #pub-by-type { scroll-margin-top: 76px; }
+  .pub-group__title, #pub-by-year, #pub-by-type, #pub-by-venue { scroll-margin-top: 76px; }
 }
 .pub-group { padding-bottom: 36px; }
 .pub-group__title { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 0; padding-bottom: 8px; border-bottom: 1px solid var(--ink); font-size: 16px; font-weight: 600; }
@@ -194,7 +194,14 @@ strong { font-weight: 600; }
 .pub-group__name { display: inline-flex; align-items: center; gap: 8px; }
 .pub-group__name .icon { color: var(--muted); }
 .pub-group .entries { border-top: 0; }
-.pub-bar label { margin-left: auto; }
+/* Main / Findings / Demo choice under a venue heading (sort by venue) */
+.tracks { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 0 2px; }
+.tracks button { font: inherit; font-size: 14.5px; color: var(--ink); background: transparent; border: 0; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--rule); padding: 5px 12px; min-height: 32px; cursor: pointer; }
+.tracks button:hover { box-shadow: inset 0 0 0 1px var(--soft); }
+.tracks button[aria-pressed="true"] { background: var(--pubs); box-shadow: none; }
+.pub-bar label { flex: 1 1 110px; min-width: 0; margin-left: auto; }
+.pub-bar label select { width: 100%; }
+.pub-bar .sort button { padding-left: 8px; padding-right: 8px; }
 .pub-list { list-style: none; margin: 0; padding: 0; }
 .pub { display: flex; flex-wrap: wrap; gap: 2px 24px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
 .pub__main { flex: 1 1 380px; min-width: 0; }

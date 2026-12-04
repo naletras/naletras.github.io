@@ -27,7 +27,13 @@
   {%- assign me_html = '<span class="pub__me">' | append: me | append: '</span>' -%}
 {%- endif -%}
 {%- capture search %}{{ pub.title }} {{ pub.authors }} {{ pub.venue }} {{ pub.year }}{% if lang == "el" %} {{ title }} {{ authors }}{% endif %}{% endcapture -%}
-<li class="pub" data-search="{{ search | downcase | strip_newlines | escape }}">
+{%- comment %} For sorting by venue: the venue family (ACL Findings -> ACL) and the track (main, findings, demo). {% endcomment -%}
+{%- assign track = "main" -%}
+{%- if pub.venue contains "Findings" %}{% assign track = "findings" %}{% elsif pub.venue contains "(demo)" %}{% assign track = "demo" %}{% endif -%}
+{%- assign family = pub.venue | remove: " Findings" | remove: " (demo)" | strip -%}
+{%- assign family = site.data.publications_settings.venue_groups[family] | default: family -%}
+{%- if pub.type == "workshop" %}{% assign family = "__workshops" %}{% assign track = "main" %}{% endif -%}
+<li class="pub" data-venue="{{ family | escape }}" data-track="{{ track }}" data-search="{{ search | downcase | strip_newlines | escape }}">
   <div class="pub__main">
     {%- if pub.pdf %}<a class="pub__title" href="{{ pub.pdf }}"{% if title_lang != lang %} lang="{{ title_lang }}"{% endif %}>{{ title }}</a>{% else %}<span class="pub__title"{% if title_lang != lang %} lang="{{ title_lang }}"{% endif %}>{{ title }}</span>{% endif %}
     <span class="pub__authors">{{ authors | replace: me, me_html }}</span>
