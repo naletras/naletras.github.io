@@ -58,6 +58,8 @@
   links:
     - label: "code"
       url: "https://github.com/HUIYINXUE/MHF"
+    - label: "Hugging Face"
+      url: "https://huggingface.co/klein9692"
 
 - title: "When Tokenizers Fail: Byte-Level Chunking for Zero-Shot Transfer to Low-Resource Languages"
   title_el: "Όταν οι tokenizers αποτυγχάνουν: τμηματοποίηση σε επίπεδο byte για zero-shot μεταφορά σε γλώσσες με λίγους πόρους"
@@ -760,7 +762,7 @@
   links:
     - label: "code"
       url: "https://github.com/coastalcph/lex-glue"
-    - label: "data"
+    - label: "Hugging Face"
       url: "https://huggingface.co/datasets/coastalcph/lex_glue"
 
 - title: "Translation Error Detection as Rationale Extraction"
@@ -956,7 +958,7 @@
   type: conference
   pdf: "https://aclanthology.org/2020.findings-emnlp.261.pdf"
   links:
-    - label: "pre-trained models"
+    - label: "Hugging Face"
       url: "https://huggingface.co/nlpaueb"
 
 - title: "Point-of-Interest Type Inference from Social Media Text"
