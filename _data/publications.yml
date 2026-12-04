@@ -13,9 +13,8 @@
 #   links:                    # optional extra links (data, code, models, ...)
 #     - label: "code"
 #       url: "https://github.com/..."
-#     - label: "Hugging Face"   # Hugging Face links use this label; the icon is "data" for
-#       url: "https://huggingface.co/datasets/..."   # /datasets/ addresses and "models" otherwise
-#       icon: data              # optional: force an icon (data, models, code, demo, link)
+#     - label: "data"           # Hugging Face links are labelled "data" or "models"
+#       url: "https://huggingface.co/datasets/..."
 #   award: "Best Paper Award" # optional
 #
 # Greek author names come from _data/authors_el.yml (add new co-authors there).
@@ -61,7 +60,7 @@
   links:
     - label: "code"
       url: "https://github.com/HUIYINXUE/MHF"
-    - label: "Hugging Face"
+    - label: "models"
       url: "https://huggingface.co/klein9692"
 
 - title: "When Tokenizers Fail: Byte-Level Chunking for Zero-Shot Transfer to Low-Resource Languages"
@@ -96,7 +95,7 @@
   links:
     - label: "code"
       url: "https://github.com/YanyiPU/ECtHR-NPD"
-    - label: "Hugging Face"
+    - label: "data"
       url: "https://huggingface.co/datasets/YanyiPU716/ECtHR-NPD"
 
 - title: "Optimal Transport Depth Up-Scaling"
@@ -172,7 +171,7 @@
   type: journal
   pdf: "https://aclanthology.org/2026.tacl-1.56.pdf"
   links:
-    - label: "Hugging Face"
+    - label: "data"
       url: "https://huggingface.co/datasets/vynsk/ID-MoCQA"
 
 - title: "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates"
@@ -185,7 +184,7 @@
   links:
     - label: "code and models"
       url: "https://github.com/gucci-j/ssu"
-    - label: "Hugging Face"
+    - label: "models"
       url: "https://huggingface.co/collections/atsuki-yamaguchi/ssu-source-shielded-updates-68deb35654bab42181f53e81"
 
 - title: "Enhancing Linguistic Competence of Language Models through Pre-training with Language Learning Tasks"
@@ -198,7 +197,7 @@
   links:
     - label: "code and models"
       url: "https://github.com/gucci-j/l2t"
-    - label: "Hugging Face"
+    - label: "models"
       url: "https://huggingface.co/collections/atsuki-yamaguchi/l2t-pre-training-with-language-learning-tasks-6811426bb2b12ba32674249c"
 
 - title: "Fundamental Reasoning Paradigms Induce Out-of-Domain Generalization in Language Models"
@@ -266,7 +265,7 @@
   links:
     - label: "code and models"
       url: "https://github.com/gucci-j/lowres-cve"
-    - label: "Hugging Face"
+    - label: "models"
       url: "https://huggingface.co/collections/atsuki-yamaguchi/low-resource-vocabulary-expansion-680bb68bc0e26553bc9079ea"
 
 - title: "Adapting Chat Language Models Using Only Target Unlabeled Language Data"
@@ -279,7 +278,7 @@
   links:
     - label: "code"
       url: "https://github.com/gucci-j/chat-cve"
-    - label: "Hugging Face"
+    - label: "models"
       url: "https://huggingface.co/collections/atsuki-yamaguchi/elchat-680bb4831dd248e734015d27"
 
 - title: "Analysing Chain of Thought Dynamics: Active Guidance or Unfaithful Post-hoc Rationalisation?"
@@ -303,9 +302,8 @@
   links:
     - label: "code and data"
       url: "https://github.com/Xingwei-Tan/Symbolic-Guided_MC"
-    - label: "Hugging Face"
+    - label: "data"
       url: "https://huggingface.co/collections/XingweiT/symbreact-trace-68c422ec5edf4750d2f01add"
-      icon: data
 
 - title: "How Private are Language Models in Abstractive Summarization?"
   title_el: "Πόσο προστατεύουν την ιδιωτικότητα τα γλωσσικά μοντέλα στην αφαιρετική περίληψη;"
@@ -328,7 +326,7 @@
   links:
     - label: "code"
       url: "https://github.com/nlpaueb/greek-bar-bench"
-    - label: "Hugging Face"
+    - label: "data"
       url: "https://huggingface.co/datasets/AUEB-NLP/greek-bar-bench"
 
 - title: "Bridging the Gap: From Ad-hoc to Proactive Search in Conversations"
@@ -393,7 +391,7 @@
   links:
     - label: "code and models"
       url: "https://github.com/gucci-j/llm-cva"
-    - label: "Hugging Face"
+    - label: "models"
       url: "https://huggingface.co/collections/atsuki-yamaguchi/cross-lingual-vocabulary-adaptation-for-inference-speeups-680bb71befda67c74902edf0"
 
 - title: "Investigating Hallucinations in Pruned Large Language Models for Abstractive Summarization"
@@ -646,7 +644,7 @@
   links:
     - label: "code"
       url: "https://github.com/HUIYINXUE/hashformer"
-    - label: "Hugging Face"
+    - label: "models"
       url: "https://huggingface.co/klein9692"
 
 - title: "On the Impact of Temporal Concept Drift on Model Explanations"
@@ -768,7 +766,7 @@
   links:
     - label: "code and models"
       url: "https://github.com/aajrami/acl2022-pre-training-objectives-probing"
-    - label: "Hugging Face"
+    - label: "models"
       url: "https://huggingface.co/aajrami"
 
 - title: "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English"
@@ -781,7 +779,7 @@
   links:
     - label: "code"
       url: "https://github.com/coastalcph/lex-glue"
-    - label: "Hugging Face"
+    - label: "data"
       url: "https://huggingface.co/datasets/coastalcph/lex_glue"
 
 - title: "Translation Error Detection as Rationale Extraction"
@@ -939,7 +937,7 @@
   type: conference
   pdf: "https://aclanthology.org/2021.naacl-main.22.pdf"
   links:
-    - label: "Hugging Face"
+    - label: "data"
       url: "https://huggingface.co/datasets/AUEB-NLP/ecthr_cases"
 
 - title: "Unsupervised Quality Estimation for Neural Machine Translation"
@@ -977,7 +975,7 @@
   type: conference
   pdf: "https://aclanthology.org/2020.findings-emnlp.261.pdf"
   links:
-    - label: "Hugging Face"
+    - label: "models"
       url: "https://huggingface.co/nlpaueb"
 
 - title: "Point-of-Interest Type Inference from Social Media Text"

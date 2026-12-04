@@ -4,8 +4,6 @@
 {% endcomment %}
 {%- include lang.html -%}
 {%- assign pubs = site.data.publications -%}
-{%- comment %} The official Hugging Face logo is used on Hugging Face links once the file images/hf-logo.svg exists. {% endcomment -%}
-{%- assign hf_logo = site.static_files | where: "path", "/images/hf-logo.svg" | first -%}
 {%- assign years = pubs | group_by: "year" | sort: "name" | reverse -%}
 {%- assign type_order = "journal,conference,workshop,preprint,thesis" | split: "," -%}
 {%- assign labels = t.type_labels -%}
