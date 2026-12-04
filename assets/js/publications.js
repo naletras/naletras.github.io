@@ -22,7 +22,7 @@
   // ---- By venue -------------------------------------------------------------
   // Built here from the by-year list. Each paper carries its venue family (ACL Findings
   // and ACL (demo) both belong to ACL) and its track (main, findings or demo).
-  // Venues with one paper share an "Other venues" group; workshop papers share one too.
+  // Every venue has its own group, largest first; workshop papers share one group at the end.
   function buildVenues() {
     var view = views.venue, nav = jumps.venue;
     if (!view || !nav || view.firstChild) return;
@@ -33,20 +33,12 @@
       if (!byName[name]) { byName[name] = []; order.push(name); }
       byName[name].push(items[i]);
     }
-    var groups = [], other = [];
+    var groups = [];
     order.forEach(function (name) {
-      if (name === '__workshops') return;
-      if (byName[name].length > 1) { groups.push({ name: name, label: name, items: byName[name] }); }
-      else { other.push(byName[name][0]); }
+      if (name !== '__workshops') groups.push({ name: name, label: name, items: byName[name] });
     });
     groups.sort(function (a, b) { return b.items.length - a.items.length || a.label.localeCompare(b.label); });
     if (byName.__workshops) groups.push({ name: 'workshops', label: text.workshops || 'Workshops', items: byName.__workshops });
-    if (other.length) {
-      // keep the papers in the page's order (newest first)
-      var all = Array.prototype.slice.call(items);
-      other.sort(function (a, b) { return all.indexOf(a) - all.indexOf(b); });
-      groups.push({ name: 'other', label: text.other || 'Other venues', items: other });
-    }
     var trackNames = { main: text.trackMain || 'Main', findings: text.trackFindings || 'Findings', demo: text.trackDemo || 'Demo' };
     groups.forEach(function (g) {
       var id = 'v-' + g.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -65,7 +57,7 @@
       // Main / Findings / Demo buttons, for venues that have more than one of them
       var tracks = [];
       g.items.forEach(function (it) { var t = it.getAttribute('data-track'); if (tracks.indexOf(t) === -1) tracks.push(t); });
-      if (tracks.length > 1 && g.name !== 'other' && g.name !== 'workshops') {
+      if (tracks.length > 1 && g.name !== 'workshops') {
         var box = document.createElement('div');
         box.className = 'tracks';
         box.setAttribute('role', 'group');
