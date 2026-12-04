@@ -27,6 +27,7 @@ icons:
 **How to get in touch.** If you have confirmed funding, or a specific funding source you are applying to, I'd be happy to hear from you. Please email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include:
 
 * your CV;
+* your funding source;
 * a short paragraph on the topic or area you'd like to work on, and how it relates to my lab's research.
 
 **How to apply.** Applications are made online through the University's [application portal](https://www.sheffield.ac.uk/cs/phd-study/apply). PhD cohorts start in October or February.
