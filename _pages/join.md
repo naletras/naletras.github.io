@@ -34,7 +34,7 @@ icons:
 
 ## Visiting PhD researchers {#visiting-phd-researchers}
 
-I'm always happy to host visiting PhD students working on topics related to my research, for visits of up to three months. Visits need to be fully funded, so please get in touch once you have funding to cover your travel, accommodation and subsistence for the whole visit. Then email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include a short plan of what you'd like to work on and the dates you have in mind. 
+I'm always happy to host visiting PhD students working on topics related to my research, for visits of up to three months. Visits need to be fully funded, so please get in touch once you have funding to cover your travel, accommodation and subsistence for the whole visit. Then email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include your CV, a short plan of what you'd like to work on and the dates you have in mind. 
 
 ## Postdoctoral researchers {#postdoctoral-researchers}
 
