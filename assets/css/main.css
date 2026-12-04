@@ -35,7 +35,7 @@
   --rule: #E4E4E8;
   --soft: #C9C9CF;
   --wash: #FDF8DC;          /* light wash of the "Join us" lemon, for call-outs */
-  --pubs: #C8EEDB;          /* the "Publications" mint, for the active sort button */
+  --page: #EDEDF0;          /* the current page's pastel; each page sets its own (see _layouts/default.html) */
   --side: 320px;
   --measure: 700px;
   --gap: clamp(48px, 8vw, 140px);
@@ -114,6 +114,8 @@ strong { font-weight: 600; }
 .stack > * + * { margin-top: 56px; }
 .page-title { margin: 0; font-size: 22px; font-weight: 600; line-height: 1.3; }
 .page-title + .muted { margin: 4px 0 0; }
+/* Section-heading icons sit on a small tile in the page's pastel. */
+.label > .icon, .prose h2 > .icon, .pub-group__name > .icon { box-sizing: content-box; padding: 5px; border-radius: 6px; background: var(--page); color: var(--ink); }
 .label { display: flex; align-items: center; gap: 8px; margin: 0 0 16px; font-size: 16px; font-weight: 400; color: var(--muted); }
 
 /* Pages built from rows: a label on the left, content on the right */
@@ -171,7 +173,7 @@ html[lang="el"] .side--tools .sort .muted { flex-basis: 100%; }
 html[lang="el"] .side--tools .sort .muted + button { margin-left: -10px; }
 .sort button { font: inherit; color: var(--ink); background: transparent; border: 0; border-radius: 4px; padding: 8px 10px; min-height: 40px; cursor: pointer; }
 .sort button:hover { box-shadow: inset 0 0 0 1px var(--soft); }
-.sort button[aria-pressed="true"] { background: var(--pubs); }
+.sort button[aria-pressed="true"] { background: var(--page); }
 .search { display: flex; flex-direction: column; gap: 6px; }
 .search__box { display: flex; align-items: center; gap: 8px; padding: 0 10px; border: 1px solid var(--soft); border-radius: 4px; color: var(--muted); }
 .search__box:focus-within { outline: 2px solid var(--ink); outline-offset: 2px; }
@@ -180,7 +182,7 @@ html[lang="el"] .side--tools .sort .muted + button { margin-left: -10px; }
 .pub-status:empty { display: none; }
 .side__label { margin: 0 0 4px; }
 .body--wide { max-width: 720px; }
-.jump a[aria-current="true"] { background: var(--pubs); text-decoration: none; padding: 4px 6px; margin: 0 -6px; border-radius: 4px; }
+.jump a[aria-current="true"] { background: var(--page); text-decoration: none; padding: 4px 6px; margin: 0 -6px; border-radius: 4px; }
 .pub-bar { display: none; }
 .pub-bar select { font: inherit; color: var(--ink); background: #FFFFFF; border: 1px solid var(--soft); border-radius: 4px; padding: 8px 10px; min-height: 40px; max-width: 100%; }
 .pub-group__title, #pub-by-year, #pub-by-type, #pub-by-venue { scroll-margin-top: 24px; }
@@ -196,13 +198,12 @@ html[lang="el"] .side--tools .sort .muted + button { margin-left: -10px; }
 .pub-group__title { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 0; padding-bottom: 8px; border-bottom: 1px solid var(--ink); font-size: 16px; font-weight: 600; }
 .pub-group__count { font-weight: 400; color: var(--muted); }
 .pub-group__name { display: inline-flex; align-items: center; gap: 8px; }
-.pub-group__name .icon { color: var(--muted); }
 .pub-group .entries { border-top: 0; }
 /* Main / Findings / Demo choice under a venue heading (sort by venue) */
 .tracks { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 0 2px; }
 .tracks button { font: inherit; font-size: 14.5px; color: var(--ink); background: transparent; border: 0; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--rule); padding: 5px 12px; min-height: 32px; cursor: pointer; }
 .tracks button:hover { box-shadow: inset 0 0 0 1px var(--soft); }
-.tracks button[aria-pressed="true"] { background: var(--pubs); box-shadow: none; }
+.tracks button[aria-pressed="true"] { background: var(--page); box-shadow: none; }
 .pub-bar label { flex: 1 1 110px; min-width: 0; margin-left: auto; }
 .pub-bar label select { width: 100%; }
 .pub-bar .sort button { padding-left: 8px; padding-right: 8px; }
@@ -225,7 +226,7 @@ a.pub__title:hover { text-decoration: underline; text-decoration-color: var(--in
 .team-photo figcaption { display: flex; align-items: center; gap: 8px; margin-top: 10px; color: var(--muted); }
 .people { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; column-gap: 32px; }
 .person { flex: 1 1 260px; display: flex; align-items: center; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--rule); }
-.person__initials { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 999px; background: #F2F2F4; font-size: 13.5px; font-weight: 600; }
+.person__initials { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 999px; background: var(--page); font-size: 13.5px; font-weight: 600; }
 .person__name { font-weight: 500; text-decoration: none; }
 a.person__name:hover { text-decoration: underline; text-decoration-color: var(--ink); }
 .person__name .icon, .alumni__name .icon { margin-left: 5px; color: var(--muted); }
@@ -262,12 +263,12 @@ a.entry__title:hover { text-decoration: underline; text-decoration-color: var(--
 .prose > :first-child { margin-top: 0; }
 .prose p { margin: 0 0 16px; }
 .prose h2 { margin: 40px 0 12px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 16px; font-weight: 600; }
-.prose h2 .icon { margin-right: 8px; vertical-align: -3px; color: var(--muted); }
+.prose h2 > .icon { margin-right: 10px; vertical-align: -8px; }
 .prose ul { margin: 0 0 16px; padding-left: 1.1em; }
 .prose li { margin: 6px 0; }
 .prose h3 { margin: 28px 0 10px; font-size: 16px; font-weight: 600; }
 .prose ul ul { margin: 2px 0 6px; }
-.prose blockquote { margin: 0 0 16px; padding: 12px 16px; border-left: 3px solid var(--soft); background: #F7F7F8; border-radius: 0 4px 4px 0; color: #33333A; }
+.prose blockquote { margin: 0 0 16px; padding: 12px 16px; border-left: 3px solid var(--page); background: #F7F7F8; border-radius: 0 4px 4px 0; color: #33333A; }
 .prose blockquote p:last-child { margin-bottom: 0; }
 .prose code { padding: 1px 5px; border-radius: 3px; background: #F2F2F4; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; overflow-wrap: anywhere; }
 .prose .muted .icon { vertical-align: -3px; margin-right: 6px; }
