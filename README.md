@@ -70,6 +70,10 @@ The site is in English at `/` and in Greek at `/el/`. The link beside the name (
 * **Greek wording inside data files** is optional and sits next to the English: `title_el`, `summary_el`, `note_el` in `_data/research.yml`; `title_el`, `note_el`, `role_el`, `label_el` in `_data/team.yml`. Where it is missing, the English text is shown.
 * A new page needs `lang: el` and a permalink starting with `/el/` in its Greek file.
 
+## Hugging Face logo
+
+Links to Hugging Face on the Publications page show the official logo once the file `images/hf-logo.svg` exists. Download it from <https://huggingface.co/brand> ("Hugging Face Logo" or "Monochrome Logo", SVG) and save it under that name. Without the file the links show the plain models or data icon.
+
 ## Design
 
 * Layouts: `_layouts/` (`default`, `home` for the front page, `page` for text pages such as Teaching and Join).

@@ -41,7 +41,7 @@
         {%- assign lab = l.label | downcase -%}
         {%- if lab contains "code" %}{% assign ic = "code" %}{% elsif lab contains "data" %}{% assign ic = "data" %}{% elsif lab contains "model" %}{% assign ic = "models" %}{% elsif lab contains "demo" %}{% assign ic = "demo" %}{% elsif l.url contains "huggingface.co/datasets" %}{% assign ic = "data" %}{% elsif l.url contains "huggingface.co" %}{% assign ic = "models" %}{% else %}{% assign ic = "link" %}{% endif -%}
         {%- if l.icon %}{% assign ic = l.icon %}{% endif -%}
-        <a href="{{ l.url }}">{% include icon.html name=ic px=15 %}<span>{{ t.link_labels[l.label] | default: l.label }}</span></a>
+        <a href="{{ l.url }}">{% if hf_logo and l.url contains "huggingface.co" %}<img class="icon" src="{{ hf_logo.path | relative_url }}" width="16" height="16" alt="">{% else %}{% include icon.html name=ic px=15 %}{% endif %}<span>{{ t.link_labels[l.label] | default: l.label }}</span></a>
       {%- endfor -%}
     </span>
     {%- endif %}
