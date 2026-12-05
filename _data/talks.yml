@@ -9,20 +9,23 @@
 #   video: "https://..."          # optional
 # ---------------------------------------------------------------------------
 
-- title: "Teaching Machines to Learn Like Humans"
-  event: "CHIA Cambridge"
+- title: "The Illusion of Thought: On the Faithfulness of LM Reasoning"
+  event: "Keynote at Bloomberg Headquarters"
+  month: Jun
   year: 2026
 
 - title: "Teaching Machines to Learn Like Humans"
-  event: "CMI Sheffield"
+  event: "CHIA Cambridge"
+  month: Apr
   year: 2026
 
 - title: "The Illusion of Thought: On the Faithfulness of LM Reasoning"
   event: "Keynote at FEVER Workshop (EACL)"
+  month: Mar
   year: 2026
 
-- title: "The Illusion of Thought: On the Faithfulness of LM Reasoning"
-  event: "Keynote at Bloomberg Headquarters"
+- title: "Teaching Machines to Learn Like Humans"
+  event: "CMI Sheffield"
   year: 2026
 
 - title: "How Private are Language Models in Abstractive Summarization?"
