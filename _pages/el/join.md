@@ -3,7 +3,7 @@ permalink: /el/join/
 lang: el
 layout: page
 title: "Γίνε μέλος της ομάδας"
-description: "Θέσεις για διδακτορικό, μεταδιδακτορική έρευνα και ερευνητικές επισκέψεις στην ερευνητική ομάδα Επεξεργασίας Φυσικής Γλώσσας του Νίκου Αλετρά στο Πανεπιστήμιο Σέφιλντ."
+description: "Διδακτορικό, μεταδιδακτορική έρευνα και ερευνητικές επισκέψεις στην ομάδα Επεξεργασίας Φυσικής Γλώσσας του Νίκου Αλετρά, Πανεπιστήμιο Σέφιλντ."
 # Icon for each section heading: the heading's {#name} on the left, an icon from _includes/icon.html on the right.
 icons:
   phd-students: scholar

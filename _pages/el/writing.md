@@ -3,7 +3,7 @@ permalink: /el/writing/
 lang: el
 layout: page
 title: "Πώς να γράψετε άρθρα για τα συνέδρια *ACL"
-description: "Σύντομος οδηγός του Νίκου Αλετρά για τη συγγραφή άρθρων για τα ACL, EMNLP, NAACL και άλλα συνέδρια Επεξεργασίας Φυσικής Γλώσσας: δομή, συμβουλές ανά ενότητα, σαφήνεια και LaTeX."
+description: "Οδηγός του Νίκου Αλετρά για τη συγγραφή άρθρων για τα ACL, EMNLP, NAACL και άλλα συνέδρια: δομή, συμβουλές ανά ενότητα, σαφήνεια και LaTeX."
 # Icon for each main section heading: the heading's {#name} on the left, an icon from _includes/icon.html on the right.
 icons:
   venues: publications

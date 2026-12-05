@@ -184,13 +184,16 @@ html[lang="el"] .side--tools .sort .muted + button { margin-left: -10px; }
 .body--wide { max-width: 720px; }
 .jump a[aria-current="true"] { background: var(--page); text-decoration: none; padding: 4px 6px; margin: 0 -6px; border-radius: 4px; }
 .pub-bar { display: none; }
+/* The controls need JavaScript. They show from the first paint when it is on (the class "js" is set
+   in the page head), so nothing jumps when the script arrives. */
+html:not(.js) .pub-tools { display: none; }
 .pub-bar select { font: inherit; color: var(--ink); background: #FFFFFF; border: 1px solid var(--soft); border-radius: 4px; padding: 8px 10px; min-height: 40px; max-width: 100%; }
 .pub-group__title, #pub-by-year, #pub-by-type, #pub-by-venue { scroll-margin-top: 24px; }
 @media (min-width: 960px) {
   .side--tools { position: sticky; top: 24px; align-self: flex-start; max-height: calc(100vh - 48px); overflow-y: auto; }
 }
 @media (max-width: 959px) {
-  .pub-bar:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; position: sticky; top: 0; z-index: 5; margin: 0 0 8px; padding: 10px 0; background: rgba(255, 255, 255, .97); border-bottom: 1px solid var(--rule); }
+  .js .pub-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; position: sticky; top: 0; z-index: 5; margin: 0 0 8px; padding: 10px 0; background: rgba(255, 255, 255, .97); border-bottom: 1px solid var(--rule); }
   .js .side--tools .sort, .js .side--tools .jump { display: none !important; }
   .pub-group__title, #pub-by-year, #pub-by-type, #pub-by-venue { scroll-margin-top: 76px; }
 }
@@ -252,11 +255,8 @@ a.person__name:hover { text-decoration: underline; text-decoration-color: var(--
 .entries { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
 .entry { display: flex; flex-wrap: wrap; gap: 2px 20px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
 .entry__date { flex: 0 0 40px; color: var(--muted); }
-.entry__date--wide { flex-basis: 150px; }
 .entry__main { flex: 1 1 340px; min-width: 0; }
 .entry__title { display: block; font-weight: 500; }
-a.entry__title { text-decoration: none; }
-a.entry__title:hover { text-decoration: underline; text-decoration-color: var(--ink); }
 .entry__meta { display: block; color: var(--muted); }
 
 /* ---- Text pages (Teaching, Join, 404) ---- */
@@ -275,7 +275,11 @@ a.entry__title:hover { text-decoration: underline; text-decoration-color: var(--
 
 /* ---- Footer ---- */
 .site-footer { border-top: 1px solid var(--rule); }
-.site-footer p { margin-top: 0; margin-bottom: 0; padding-top: 24px; padding-bottom: 24px; color: var(--muted); font-size: 14.5px; }
+.site-footer__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-top: 20px; padding-bottom: 20px; color: var(--muted); font-size: 14.5px; }
+.site-footer p { margin: 0; }
+.to-top { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; color: var(--muted); text-decoration: none; }
+.to-top:hover { color: var(--ink); }
+.to-top:hover span { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---- Tablets and phones: one-row menu, compact profile ---- */
 @media (max-width: 959px) {
@@ -326,6 +330,6 @@ a.entry__title:hover { text-decoration: underline; text-decoration-color: var(--
 }
 
 @media print {
-  .site-nav, .skip-link, .pub-tools, .jump { display: none !important; }
+  .site-nav, .skip-link, .pub-tools, .jump, .to-top { display: none !important; }
   a { text-decoration: none; }
 }

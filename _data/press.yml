@@ -6,8 +6,7 @@
 #   source: "Reporter, Outlet (UK)"
 #   year: 2027
 #   lang: el            # optional: language of a non-English headline (el, es, de, ...)
-#   featured: true      # optional: also show in "Featured coverage" at the top
-#   outlet: "BBC"       # short outlet name for the featured card
+#   featured: true      # optional: show in "Featured coverage" at the top instead of under its year
 # ---------------------------------------------------------------------------
 
 - title: "Fake News στο διαδίκτυο και πόλεμος στην Ουκρανία"

@@ -10,7 +10,7 @@
   {%- assign link_url = root | append: link.url -%}
   {%- if page.url == link_url %}{% assign page_tone = link.tone %}{% endif -%}
 {%- endfor %}
-<body{% if page_tone != "" %} style="--page: {{ page_tone }}"{% endif %}>
+<body id="top"{% if page_tone != "" %} style="--page: {{ page_tone }}"{% endif %}>
 <a class="skip-link" href="#main">{{ t.skip }}</a>
 {% include header.html %}
 <main id="main">

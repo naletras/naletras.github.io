@@ -16,7 +16,7 @@
       <p class="muted">{{ t.pubs_count | replace: "%N%", pubs.size }}</p>
     </div>
 
-    <div class="pub-tools" id="pub-tools" hidden data-one="{{ t.paper_one }}" data-many="{{ t.paper_many }}" data-match-one="{{ t.match_one }}" data-match-many="{{ t.match_many }}" data-track="{{ t.track }}" data-track-all="{{ t.track_all }}" data-track-main="{{ t.track_main }}" data-track-findings="{{ t.track_findings }}" data-track-demo="{{ t.track_demo }}" data-workshops="{{ t.venue_workshops }}">
+    <div class="pub-tools" id="pub-tools" data-one="{{ t.paper_one }}" data-many="{{ t.paper_many }}" data-match-one="{{ t.match_one }}" data-match-many="{{ t.match_many }}" data-track="{{ t.track }}" data-track-all="{{ t.track_all }}" data-track-main="{{ t.track_main }}" data-track-findings="{{ t.track_findings }}" data-track-demo="{{ t.track_demo }}" data-workshops="{{ t.venue_workshops }}">
       <div class="sort" role="group" aria-labelledby="sort-label">
         <span class="muted" id="sort-label">{{ t.sort_by }}</span>
         <button type="button" data-sort="year" aria-pressed="true">{{ t.year }}</button>
@@ -47,7 +47,7 @@
   </aside>
 
   <div class="body body--wide">
-    <div class="pub-bar" id="pub-bar" hidden>
+    <div class="pub-bar" id="pub-bar">
       <div class="sort" role="group" aria-label="{{ t.sort_pubs }}">
         <button type="button" data-sort="year" aria-pressed="true">{{ t.year }}</button>
         <button type="button" data-sort="type" aria-pressed="false">{{ t.type }}</button>

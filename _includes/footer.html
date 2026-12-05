@@ -1,3 +1,6 @@
 <footer class="site-footer">
-  <p class="wrap">&copy; {{ site.time | date: '%Y' }} {{ t.name }}, {{ t.school }}, {{ t.employer }}</p>
+  <div class="wrap site-footer__inner">
+    <p>&copy; {{ site.time | date: '%Y' }} {{ t.name }}, {{ t.school }}, {{ t.employer }}</p>
+    <a class="to-top" href="#top">{% include icon.html name="up" px=15 %}<span>{{ t.back_to_top }}</span></a>
+  </div>
 </footer>

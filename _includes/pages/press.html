@@ -4,7 +4,9 @@
 {%- include lang.html -%}
 {%- assign press = site.data.press -%}
 {%- assign featured = press | where: "featured", true -%}
-{%- assign years = press | group_by: "year" | sort: "name" | reverse -%}
+{%- comment %} Featured items show once, in the Featured block; the year lists hold the rest. {% endcomment -%}
+{%- assign rest = press | where_exp: "p", "p.featured != true" -%}
+{%- assign years = rest | group_by: "year" | sort: "name" | reverse -%}
 
 <div class="wrap cols">
   <aside class="side side--tools" aria-label="{{ t.jump_year }}">
@@ -18,7 +20,7 @@
   <div class="body body--wide">
     <p class="lede">{{ t.press_lede }}</p>
 
-    <div class="pub-bar" id="jump-bar" hidden>
+    <div class="pub-bar" id="jump-bar">
       <label><span class="visually-hidden">{{ t.jump_to }}</span>
         <select><option value="">{{ t.jump_to_option }}</option></select>
       </label>
@@ -31,8 +33,10 @@
         {%- for p in featured %}
         {%- assign hl = p.lang | default: "en" %}
         <li class="entry">
-          <span class="entry__date entry__date--wide">{{ p.outlet | default: p.source | escape_once }}</span>
-          <span class="entry__main"><a class="entry__title" href="{{ p.url }}"{% if hl != lang %} lang="{{ hl }}"{% endif %}>{{ p.title | escape_once }}</a><span class="entry__meta">{{ p.year }}</span></span>
+          <span class="entry__main">
+            <a class="entry__title" href="{{ p.url }}"{% if hl != lang %} lang="{{ hl }}"{% endif %}>{{ p.title | escape_once }}</a>
+            <span class="entry__meta">{{ p.source | default: p.outlet | escape_once }}, {{ p.year }}</span>
+          </span>
         </li>
         {%- endfor %}
       </ul>
