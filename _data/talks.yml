@@ -3,11 +3,27 @@
 #
 # - title: "Talk title"          # optional
 #   event: "Invited talk at ..."  # where / what
-#   month: Jan
+#   month: Jan                   # optional
 #   year: 2027
 #   slides: "https://..."         # optional
 #   video: "https://..."          # optional
 # ---------------------------------------------------------------------------
+
+- title: "Teaching Machines to Learn Like Humans"
+  event: "CHIA Cambridge"
+  year: 2026
+
+- title: "Teaching Machines to Learn Like Humans"
+  event: "CMI Sheffield"
+  year: 2026
+
+- title: "The Illusion of Thought: On the Faithfulness of LM Reasoning"
+  event: "Keynote at FEVER Workshop (EACL)"
+  year: 2026
+
+- title: "The Illusion of Thought: On the Faithfulness of LM Reasoning"
+  event: "Keynote at Bloomberg Headquarters"
+  year: 2026
 
 - title: "How Private are Language Models in Abstractive Summarization?"
   event: "Invited talk at AI and the Law Conference organised by the Royal Society, London, UK"
