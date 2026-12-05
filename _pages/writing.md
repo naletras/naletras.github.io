@@ -191,7 +191,7 @@ If your paper presents a new dataset, then you should include a dedicated sectio
 - Write your own papers. GenAI will not do a good job on its own!
 - Ask for feedback.
 - Follow academic writing cookbooks:
-  - [Scientific writing for computer science students](http://www.cs.joensuu.fi/pages/whamalai/sciwri/sciwri.pdf) (PDF)
+  - [Scientific writing for computer science students](https://www.cs.joensuu.fi/pages/whamalai/sciwri/sciwri.pdf) (PDF)
   - [Writing guide](https://docs.google.com/document/d/16R1E2ExKUCP5SlXWHr-KzbVDx9DBUclra-EbU8IB-iE) (Google Doc)
 - Attend and present at the reading group!
 - Non-native English speakers have to try harder than native speakers! Check for grammar/syntax structure (I personally do web look-ups, now you can use LLMs), watch films/series using English subtitles.

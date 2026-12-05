@@ -196,7 +196,7 @@ icons:
 - Γράφετε εσείς τα άρθρα σας. Το GenAI δεν θα κάνει καλή δουλειά από μόνο του!
 - Ζητήστε σχόλια.
 - Ακολουθήστε οδηγούς ακαδημαϊκής γραφής:
-  - [Scientific writing for computer science students](http://www.cs.joensuu.fi/pages/whamalai/sciwri/sciwri.pdf) (PDF, στα αγγλικά)
+  - [Scientific writing for computer science students](https://www.cs.joensuu.fi/pages/whamalai/sciwri/sciwri.pdf) (PDF, στα αγγλικά)
   - [Οδηγός συγγραφής](https://docs.google.com/document/d/16R1E2ExKUCP5SlXWHr-KzbVDx9DBUclra-EbU8IB-iE) (Google Doc, στα αγγλικά)
 - Ελάτε στην ομάδα μελέτης (reading group) και παρουσιάστε!
 - Όσοι δεν έχουν τα αγγλικά ως μητρική γλώσσα πρέπει να προσπαθήσουν περισσότερο από τους φυσικούς ομιλητές! Ελέγχετε τη γραμματική και τη σύνταξη (εγώ προσωπικά ψάχνω στο διαδίκτυο, τώρα μπορείτε να χρησιμοποιήσετε LLMs), βλέπετε ταινίες και σειρές με αγγλικούς υπότιτλους.

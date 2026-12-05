@@ -1,6 +1,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.className = "js";</script>
+{%- unless site.analytics.provider == "google" %}
+<script>
+  /* The old site used Google Analytics. This one does not, so remove the cookies it left in returning visitors' browsers. */
+  (function () {
+    if (document.cookie.indexOf('_g') === -1) return;
+    var host = location.hostname.replace(/^www\./, '');
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (!/^_(ga|gid|gat)/.test(name)) return;
+      ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) {
+        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+      });
+    });
+  })();
+</script>
+{%- endunless %}
 {% include seo.html %}
 <link rel="preload" href="{{ '/assets/fonts/karla-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
