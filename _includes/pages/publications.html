@@ -30,6 +30,8 @@
       <p class="pub-status muted" id="pub-status" role="status" aria-live="polite"></p>
     </div>
 
+    {%- comment %} Above the jump links, so it stays in view even when the venue list is long. {% endcomment %}
+    <a class="to-top to-top--side" href="#top">{% include icon.html name="up" px=15 %}<span>{{ t.back_to_top }}</span></a>
     <nav class="jump" id="jump-year" aria-label="{{ t.jump_year }}">
       {%- for y in years %}<a href="#y{{ y.name }}">{{ y.name }}</a>{% endfor -%}
     </nav>

@@ -279,6 +279,9 @@ a.person__name:hover { text-decoration: underline; text-decoration-color: var(--
 .site-footer p { margin: 0; }
 .to-top { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; color: var(--muted); text-decoration: none; }
 .to-top:hover { color: var(--ink); }
+/* In the Publications side column (wide screens, where the column stays in view) */
+.to-top--side { display: none; align-self: flex-start; margin: -12px 0; }
+@media (min-width: 960px) { .to-top--side { display: inline-flex; } }
 .to-top:hover span { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---- Tablets and phones: one-row menu, compact profile ---- */
