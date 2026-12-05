@@ -48,6 +48,9 @@ alumni:
     role_el: "Διδακτορικό, 2022-26"
     next:
       - "Research Scientist, Samsung AI Center, UK"
+  - name: "Sanjeev Kumar"
+    role: "Visitor from IIT Mumbai, 2026"
+    role_el: "Επίσκεψη, από το IIT Mumbai, 2026"
   - name: "Huiyin Xue"
     url: "https://huiyinxue.github.io/"
     role: "PhD student, 2021-25"
