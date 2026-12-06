@@ -1,0 +1,157 @@
+# ---------------------------------------------------------------------------
+# Themes for "Sort by theme" on the Publications page.
+#
+# A paper can be listed under as many themes as you like; it then appears under
+# each of them. Papers listed nowhere appear under "Other". List papers by their
+# exact title in _data/publications.yml; the page orders them newest first.
+#
+# Two themes take their subthemes (and the buttons that go with them) from the
+# front-page list in _data/research.yml:  home_theme: "<title there>".
+#   except:  subthemes of that front-page theme to leave out here
+#   papers:  further papers that belong to the theme but to none of its subthemes
+# So a paper added to a subtheme in _data/research.yml needs no line here.
+# All other themes are a plain list of papers.
+# title_el is the Greek name; the paper lists are shared by both languages.
+# ---------------------------------------------------------------------------
+
+- title: "Efficient language models"
+  title_el: "Αποδοτικά γλωσσικά μοντέλα"
+  home_theme: "Efficient language models"
+  papers:
+    - "Improving Efficiency of Ternary Large Language Models through Pruning"
+    - "Deconstructing Attention: Investigating Design Principles for Effective Language Modeling"
+    - "Vocabulary-level Memory Efficiency for Language Model Fine-tuning"
+    - "Pit One Against Many: Leveraging Attention-head Embeddings for Parameter-efficient Multi-head Attention"
+    - "On the Limitations of Simulating Active Learning"
+    - "Knowledge Distillation for Quality Estimation"
+
+- title: "Interpretability and reasoning"
+  title_el: "Ερμηνευσιμότητα και συλλογιστική"
+  home_theme: "Interpretability and reasoning"
+  except:
+    - "Interpretable topic models"
+  papers:
+    - "On the Impact of Temporal Concept Drift on Model Explanations"
+    - "Translation Error Detection as Rationale Extraction"
+
+- title: "Agents and multi-agent systems"
+  title_el: "Πράκτορες και πολυπρακτορικά συστήματα"
+  papers:
+    - "BusMA: A Bus Communication Substrate for Multi-Agent Systems"
+    - "StateBridge: Training-free Hidden-state Alignment for Latent Communication in LLM Multi-Agent Systems"
+    - "On Effectiveness and Efficiency of Agentic Tool-calling and RL Training"
+    - "A comprehensive survey of self-evolving ai agents: A new paradigm bridging foundation models and lifelong agentic systems"
+
+- title: "Legal NLP"
+  title_el: "Επεξεργασία φυσικής γλώσσας για το δίκαιο"
+  papers:
+    - "Prediction, Behaviorism and Explanation in Legal NLP: Some Deflationary Thoughts"
+    - "How Much is a Human Right Worth? ECtHR-NPD: A Benchmark for Predicting Non-Pecuniary Damage Awards"
+    - "PATCH: Mitigating PII Leakage in Language Models with Privacy-Aware Targeted Circuit PatcHing"
+    - "How Private are Language Models in Abstractive Summarization?"
+    - "GreekBarBench: A Challenging Benchmark for Free-Text Legal Reasoning and Citations"
+    - "Regulation and NLP (RegNLP): Taming Large Language Models"
+    - "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English"
+    - "On the Ethical Limits of Natural Language Processing on Legal Text"
+    - "Paragraph-level Rationale Extraction through Regularization: A case study on European Court of Human Rights Cases"
+    - "An Empirical Study on Large-Scale Multi-Label Text Classification including Few and Zero-Shot Labels"
+    - "LEGAL-BERT: The Muppets straight out of Law School"
+    - "Neural Legal Judgment Prediction in English"
+    - "Extreme Multi-Label Legal Text Classification: A case study in EU Legislation"
+    - "Predicting Judicial Decisions of the European Court of Human Rights: A Natural Language Processing Perspective"
+
+- title: "Misinformation and fact-checking"
+  title_el: "Παραπληροφόρηση και επαλήθευση γεγονότων"
+  papers:
+    - "Evaluating and Improving Evidence-Grounded Fact-Checking in LLMs via Multi-Round Evidence Ablation"
+    - "Examining the Limitations of Computational Rumor Detection Models Trained on Static Datasets"
+    - "Predicting and Analyzing the Popularity of False Rumors in Weibo"
+    - "It's about Time: Rethinking Evaluation on Rumor Detection Benchmarks using Chronological Splits"
+    - "Identifying and Characterizing Active Citizens who Refute Misinformation in Social Media"
+    - "Identifying Twitter Users who Repost Unreliable News Sources with Linguistic Information"
+    - "Journalist-in-the-Loop: Continuous Learning as a Service for Rumour Analysis"
+
+- title: "Social media"
+  title_el: "Μέσα κοινωνικής δικτύωσης"
+  papers:
+    - "Enhancing Data Quality through Simple De-duplication: Navigating Responsible Computational Social Science Research"
+    - "Who is bragging more online? A large scale analysis of bragging in social media"
+    - "Examining the Limitations of Computational Rumor Detection Models Trained on Static Datasets"
+    - "Navigating Prompt Complexity for Zero-Shot Classification: A Study of Large Language Models in Computational Social Science"
+    - "RISE: Robust Early-exiting Internal Classifiers for Suicide Risk Evaluation"
+    - "Improving Multimodal Classification of Social Media Posts by Leveraging Image-Text Auxiliary tasks"
+    - "Predicting and Analyzing the Popularity of False Rumors in Weibo"
+    - "A Multimodal Analysis of Influencer Content on Twitter"
+    - "Is there a permanent campaign for online political advertising? Investigating partisan and non-party campaign activity in the UK between 2018-2021"
+    - "It's about Time: Rethinking Evaluation on Rumor Detection Benchmarks using Chronological Splits"
+    - "Domain Classification-based Source-specific Term Penalization for Domain Adaptation in Hate-speech Detection"
+    - "Combining Humor and Sarcasm for Improving Political Parody Detection"
+    - "Towards Suicide Ideation Detection Through Online Conversational Context"
+    - "Identifying and Characterizing Active Citizens who Refute Misinformation in Social Media"
+    - "Automatic Identification and Classification of Bragging in Social Media"
+    - "Dynamically Refined Regularization for Improving Cross-corpora Hate Speech Detection"
+    - "Point-of-Interest Type Prediction using Text and Images"
+    - "Analyzing Online Political Advertisements"
+    - "Modeling the Severity of Complaints in Social Media"
+    - "Complaint Identification in Social Media with Transformer Networks"
+    - "Point-of-Interest Type Inference from Social Media Text"
+    - "Analyzing Political Parody in Social Media"
+    - "Identifying Twitter Users who Repost Unreliable News Sources with Linguistic Information"
+    - "Journalist-in-the-Loop: Continuous Learning as a Service for Rumour Analysis"
+    - "Automatically Identifying Complaints in Social Media"
+    - "Nowcasting the Stance of Social Media Users in a Sudden Vote: The Case of the Greek Referendum"
+    - "Predicting Twitter User Socioeconomic Attributes with Network and Language Information"
+    - "Inferring the Socioeconomic Status of Social Media Users based on Behaviour and Language"
+    - "An Analysis of the User Occupational Class through Twitter Content"
+    - "Studying User Income through Language, Behaviour and Affect in Social Media"
+    - "Predicting and Characterising User Impact on Twitter"
+
+- title: "Computational pragmatics"
+  title_el: "Υπολογιστική πραγματολογία"
+  papers:
+    - "Who is bragging more online? A large scale analysis of bragging in social media"
+    - "Domain Classification-based Source-specific Term Penalization for Domain Adaptation in Hate-speech Detection"
+    - "Combining Humor and Sarcasm for Improving Political Parody Detection"
+    - "Automatic Identification and Classification of Bragging in Social Media"
+    - "Dynamically Refined Regularization for Improving Cross-corpora Hate Speech Detection"
+    - "Modeling the Severity of Complaints in Social Media"
+    - "Complaint Identification in Social Media with Transformer Networks"
+    - "Analyzing Political Parody in Social Media"
+    - "Automatically Identifying Complaints in Social Media"
+
+- title: "Topic models"
+  title_el: "Θεματικά μοντέλα"
+  papers:
+    - "Automatic Generation of Topic Labels"
+    - "Re-Ranking Words to Improve Interpretability of Automatically Generated Topics"
+    - "Multimodal Topic Labelling"
+    - "Labeling Topics with Images using Neural Networks"
+    - "Evaluating Topic Representations for Exploring Document Collections"
+    - "TM 2015 -- Topic Models: Post-Processing and Applications Workshop"
+    - "Representing Topics Labels for Exploring Digital Libraries"
+    - "Labelling Topics using Unsupervised Graph-based Methods"
+    - "Measuring the Similarity between Automatically Generated Topics"
+    - "Interpreting Document Collections with Topic Models"
+    - "Representing Topics Using Images"
+    - "Evaluating Topic Coherence Using Distributional Semantics"
+
+- title: "Translation quality estimation"
+  title_el: "Εκτίμηση ποιότητας μετάφρασης"
+  papers:
+    - "Translation Error Detection as Rationale Extraction"
+    - "Knowledge Distillation for Quality Estimation"
+    - "Unsupervised Quality Estimation for Neural Machine Translation"
+    - "Quality In, Quality Out: Learning from Actual Mistakes"
+
+- title: "Digital libraries and cultural heritage"
+  title_el: "Ψηφιακές βιβλιοθήκες και πολιτιστική κληρονομιά"
+  papers:
+    - "Why are these similar? Investigating item similarity types in a large Digital Library"
+    - "A Hybrid Distributional and Knowledge-based Model of Lexical Semantics"
+    - "Representing Topics Labels for Exploring Digital Libraries"
+    - "UBC UOS-TYPED: Regression for typed-similarity"
+    - "PATHS: A System for Accessing Cultural Heritage Collections"
+    - "Computing Similarity between Items in a Digital Library of Cultural Heritage"
+    - "PATHS - Exploring Digital Cultural Heritage Spaces"
+    - "Computing similarity between cultural heritage items using multimodal features"
+    - "User-Centred Design to Support Exploration and Path Creation in Cultural Heritage Collections"

@@ -94,8 +94,8 @@
   }
 
   // ---- By theme -------------------------------------------------------------
-  // Built from the by-year list and the research themes in the page (from _data/research.yml).
-  // Each theme is a group with a button per subtheme; a paper can sit in more than one.
+  // Built from the by-year list and the themes in the page (from _data/publication_themes.yml).
+  // Each theme is a group, some with a button per subtheme; a paper can sit in more than one.
   // Papers that are in no theme go under "Other".
   function makeGroup(view, nav, id, label, items, choices, subsOf) {
     var section = document.createElement('section');
@@ -152,6 +152,7 @@
     var placed = {};
     themes.forEach(function (theme) {
       var subsByTitle = {};
+      (theme.papers || []).forEach(function (title) { subsByTitle[title] = []; });   // in the theme, in no subtheme
       theme.subs.forEach(function (s) {
         (s.papers || []).forEach(function (title) { (subsByTitle[title] = subsByTitle[title] || []).push(s.id); });
       });

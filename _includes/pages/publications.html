@@ -90,15 +90,23 @@
 
     <div id="pub-by-venue" data-view="venue" hidden></div>
     <div id="pub-by-theme" data-view="theme" hidden></div>
-    {%- comment %} Research themes and their papers (from _data/research.yml), for "Sort by theme". {% endcomment %}
+    {%- comment %} Themes and their papers (from _data/publication_themes.yml), for "Sort by theme".
+        A theme with home_theme takes its subthemes from the front-page list in _data/research.yml. {% endcomment %}
     <script type="application/json" id="pub-themes">[
-      {%- for theme in site.data.research -%}
-        {%- assign th_title = theme.title -%}{%- if lang == "el" and theme.title_el %}{% assign th_title = theme.title_el %}{% endif -%}
-        {"id": {{ theme.title | slugify | jsonify }}, "title": {{ th_title | jsonify }}, "subs": [
-        {%- for st in theme.subthemes -%}
+      {%- for pt in site.data.publication_themes -%}
+        {%- assign th_title = pt.title -%}{%- if lang == "el" and pt.title_el %}{% assign th_title = pt.title_el %}{% endif -%}
+        {%- assign home = nil -%}
+        {%- if pt.home_theme %}{% assign home = site.data.research | where: "title", pt.home_theme | first %}{% endif -%}
+        {%- assign first_sub = true -%}
+        {"id": {{ pt.title | slugify | jsonify }}, "title": {{ th_title | jsonify }}, "papers": {{ pt.papers | default: empty | jsonify }}, "subs": [
+        {%- if home -%}
+        {%- for st in home.subthemes -%}
+          {%- if pt.except contains st.title %}{% continue %}{% endif -%}
           {%- assign st_title = st.title -%}{%- if lang == "el" and st.title_el %}{% assign st_title = st.title_el %}{% endif -%}
-          {"id": {{ st.title | slugify | jsonify }}, "title": {{ st_title | jsonify }}, "papers": {{ st.papers | jsonify }}}{% unless forloop.last %},{% endunless %}
+          {%- unless first_sub %},{% endunless -%}{%- assign first_sub = false -%}
+          {"id": {{ st.title | slugify | jsonify }}, "title": {{ st_title | jsonify }}, "papers": {{ st.papers | jsonify }}}
         {%- endfor -%}
+        {%- endif -%}
         ]}{% unless forloop.last %},{% endunless %}
       {%- endfor -%}
     ]</script>

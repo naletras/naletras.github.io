@@ -65,8 +65,10 @@
                 <a href="{{ p.pdf | default: fallback }}" title="{{ ptitle | escape }}" aria-label="{{ label }}: {{ ptitle | escape }}">{{ label }}</a>
               {%- endfor -%}
             ]</span>
-            {%- comment %} Opens the Publications page sorted by theme, showing this subtheme. {% endcomment %}
-            <a class="subtheme__all" href="{{ root | append: '/publications/' | relative_url }}?sort=theme&amp;sub={{ st.title | slugify }}" aria-label="{{ t.all_papers }}: {{ st_title }}">{% include icon.html name="publications" px=14 %}<span>{{ t.all_papers }}</span></a>
+            {%- comment %} Opens the Publications page sorted by theme, at this subtheme (or at the theme named in pub_theme). {% endcomment %}
+            {%- capture all_q %}?sort=theme&amp;sub={{ st.title | slugify }}{% endcapture -%}
+            {%- if st.pub_theme %}{% capture all_q %}?sort=theme#th-{{ st.pub_theme | slugify }}{% endcapture %}{% endif %}
+            <a class="subtheme__all" href="{{ root | append: '/publications/' | relative_url }}{{ all_q }}" aria-label="{{ t.all_papers }}: {{ st_title }}">{% include icon.html name="publications" px=14 %}<span>{{ t.all_papers }}</span></a>
           </li>
           {%- endfor %}
         </ul>

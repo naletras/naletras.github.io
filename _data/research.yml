@@ -4,10 +4,13 @@
 # Each theme has a summary and subthemes. Each subtheme lists papers by their
 # exact title in _data/publications.yml (newest first). On the page every paper
 # appears as a short link such as [ACL26] or [EMNLP24 Findings] that opens its
-# PDF; the full title shows on hover. The same lists drive "Sort by theme" on the
-# Publications page: a paper listed here appears under its theme there, and papers
-# listed nowhere appear under "Other". Short venue names are set in
+# PDF; the full title shows on hover. Short venue names are set in
 # _data/publications_settings.yml (short_venues).
+# "Sort by theme" on the Publications page has its own, longer list of themes in
+# _data/publication_themes.yml. The first two themes here feed it directly, so a
+# paper added to one of their subthemes shows up there too. For the other subthemes,
+#   pub_theme: "<theme title in publication_themes.yml>"
+# says which theme the "All papers" link opens.
 # If two papers in a subtheme get the same label, they become [EMNLP25a, EMNLP25b].
 # Optional: add  note: "Back catalogue"  under a subtheme's title to show a small
 # grey note under its name (used for earlier lines of work that are no longer active).
@@ -31,6 +34,15 @@
         - "How Can We Effectively Expand the Vocabulary of LLMs with 0.01GB of Target Language Text?"
         - "Adapting Chat Language Models Using Only Target Unlabeled Language Data"
         - "An Empirical Study on Cross-lingual Vocabulary Adaptation for Efficient Language Model Inference"
+    - title: "Domain adaptation"
+      title_el: "Προσαρμογή σε νέα πεδία"
+      papers:
+        - "An Empirical Study on Preference Tuning Generalization and Diversity Under Domain Shift"
+        - "Compressing Language Models for Specialized Domains"
+        - "Self-training through Classifier Disagreement for Cross-Domain Opinion Target Extraction"
+        - "Domain Classification-based Source-specific Term Penalization for Domain Adaptation in Hate-speech Detection"
+        - "Dynamically Refined Regularization for Improving Cross-corpora Hate Speech Detection"
+        - "LEGAL-BERT: The Muppets straight out of Law School"
     - title: "Model compression"
       title_el: "Συμπίεση μοντέλων"
       papers:
@@ -90,6 +102,7 @@
         - "Bayesian Prompt Ensembles: Model Uncertainty Estimation for Black-Box Large Language Models"
         - "Unsupervised Quality Estimation for Neural Machine Translation"
     - title: "Interpretable topic models"
+      pub_theme: "Topic models"
       title_el: "Ερμηνεύσιμα θεματικά μοντέλα"
       note: "Back catalogue"
       note_el: "Από το αρχείο"
@@ -106,6 +119,7 @@
   summary_el: "Γλωσσική τεχνολογία για το δίκαιο και τις υπολογιστικές κοινωνικές επιστήμες."
   subthemes:
     - title: "Legal judgment prediction and benchmarks"
+      pub_theme: "Legal NLP"
       title_el: "Πρόβλεψη δικαστικών αποφάσεων και benchmarks"
       papers:
         - "Prediction, Behaviorism and Explanation in Legal NLP: Some Deflationary Thoughts"
@@ -117,6 +131,7 @@
         - "Neural Legal Judgment Prediction in English"
         - "Predicting Judicial Decisions of the European Court of Human Rights: A Natural Language Processing Perspective"
     - title: "Privacy, ethics and regulation"
+      pub_theme: "Legal NLP"
       title_el: "Ιδιωτικότητα, ηθική και ρύθμιση"
       papers:
         - "PATCH: Mitigating PII Leakage in Language Models with Privacy-Aware Targeted Circuit PatcHing"
@@ -124,6 +139,7 @@
         - "Regulation and NLP (RegNLP): Taming Large Language Models"
         - "On the Ethical Limits of Natural Language Processing on Legal Text"
     - title: "Misinformation and online content"
+      pub_theme: "Social media"
       title_el: "Παραπληροφόρηση και διαδικτυακό περιεχόμενο"
       note: "Back catalogue"
       note_el: "Από το αρχείο"
