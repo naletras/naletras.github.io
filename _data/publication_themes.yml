@@ -147,7 +147,6 @@
   title_el: "Ψηφιακές βιβλιοθήκες και πολιτιστική κληρονομιά"
   papers:
     - "Why are these similar? Investigating item similarity types in a large Digital Library"
-    - "A Hybrid Distributional and Knowledge-based Model of Lexical Semantics"
     - "Representing Topics Labels for Exploring Digital Libraries"
     - "UBC UOS-TYPED: Regression for typed-similarity"
     - "PATHS: A System for Accessing Cultural Heritage Collections"
