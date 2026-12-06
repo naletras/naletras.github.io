@@ -16,12 +16,13 @@
       <p class="muted">{{ t.pubs_count | replace: "%N%", pubs.size }}</p>
     </div>
 
-    <div class="pub-tools" id="pub-tools" data-one="{{ t.paper_one }}" data-many="{{ t.paper_many }}" data-match-one="{{ t.match_one }}" data-match-many="{{ t.match_many }}" data-track="{{ t.track }}" data-track-all="{{ t.track_all }}" data-track-main="{{ t.track_main }}" data-track-findings="{{ t.track_findings }}" data-track-demo="{{ t.track_demo }}" data-workshops="{{ t.venue_workshops }}">
+    <div class="pub-tools" id="pub-tools" data-one="{{ t.paper_one }}" data-many="{{ t.paper_many }}" data-match-one="{{ t.match_one }}" data-match-many="{{ t.match_many }}" data-track="{{ t.track }}" data-track-all="{{ t.track_all }}" data-track-main="{{ t.track_main }}" data-track-findings="{{ t.track_findings }}" data-track-demo="{{ t.track_demo }}" data-workshops="{{ t.venue_workshops }}" data-theme-other="{{ t.theme_other }}">
       <div class="sort" role="group" aria-labelledby="sort-label">
         <span class="muted" id="sort-label">{{ t.sort_by }}</span>
         <button type="button" data-sort="year" aria-pressed="true">{{ t.year }}</button>
         <button type="button" data-sort="type" aria-pressed="false">{{ t.type }}</button>
         <button type="button" data-sort="venue" aria-pressed="false">{{ t.venue }}</button>
+        <button type="button" data-sort="theme" aria-pressed="false">{{ t.theme }}</button>
       </div>
       <label class="search">
         <span class="muted">{{ t.search }}</span>
@@ -41,6 +42,7 @@
 
     {%- comment %} Filled in by assets/js/publications.js, which also builds the by-venue list. {% endcomment %}
     <nav class="jump" id="jump-venue" aria-label="{{ t.jump_venue }}" hidden></nav>
+    <nav class="jump" id="jump-theme" aria-label="{{ t.jump_theme }}" hidden></nav>
 
     <div class="side__profiles">
       <p class="muted side__label">{{ t.also_listed }}</p>
@@ -54,6 +56,7 @@
         <button type="button" data-sort="year" aria-pressed="true">{{ t.year }}</button>
         <button type="button" data-sort="type" aria-pressed="false">{{ t.type }}</button>
         <button type="button" data-sort="venue" aria-pressed="false">{{ t.venue }}</button>
+        <button type="button" data-sort="theme" aria-pressed="false">{{ t.theme }}</button>
       </div>
       <label class="pub-bar__jump"><span class="visually-hidden">{{ t.jump_to }}</span>
         <select id="pub-jump"><option value="">{{ t.jump_to_option }}</option></select>
@@ -86,6 +89,19 @@
     </div>
 
     <div id="pub-by-venue" data-view="venue" hidden></div>
+    <div id="pub-by-theme" data-view="theme" hidden></div>
+    {%- comment %} Research themes and their papers (from _data/research.yml), for "Sort by theme". {% endcomment %}
+    <script type="application/json" id="pub-themes">[
+      {%- for theme in site.data.research -%}
+        {%- assign th_title = theme.title -%}{%- if lang == "el" and theme.title_el %}{% assign th_title = theme.title_el %}{% endif -%}
+        {"id": {{ theme.title | slugify | jsonify }}, "title": {{ th_title | jsonify }}, "subs": [
+        {%- for st in theme.subthemes -%}
+          {%- assign st_title = st.title -%}{%- if lang == "el" and st.title_el %}{% assign st_title = st.title_el %}{% endif -%}
+          {"id": {{ st.title | slugify | jsonify }}, "title": {{ st_title | jsonify }}, "papers": {{ st.papers | jsonify }}}{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+        ]}{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    ]</script>
 
     <p class="muted" id="pub-empty" hidden>{{ t.no_match | replace: "%N%", pubs.size }}</p>
   </div>

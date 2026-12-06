@@ -4,7 +4,9 @@
 # Each theme has a summary and subthemes. Each subtheme lists papers by their
 # exact title in _data/publications.yml (newest first). On the page every paper
 # appears as a short link such as [ACL26] or [EMNLP24 Findings] that opens its
-# PDF; the full title shows on hover. Short venue names are set in
+# PDF; the full title shows on hover. The same lists drive "Sort by theme" on the
+# Publications page: a paper listed here appears under its theme there, and papers
+# listed nowhere appear under "Other". Short venue names are set in
 # _data/publications_settings.yml (short_venues).
 # If two papers in a subtheme get the same label, they become [EMNLP25a, EMNLP25b].
 # Optional: add  note: "Back catalogue"  under a subtheme's title to show a small
@@ -36,14 +38,17 @@
         - "Self-calibration for Language Model Quantization and Pruning"
         - "On the Impact of Calibration Data in Post-training Quantization and Pruning"
         - "Investigating Hallucinations in Pruned Large Language Models for Abstractive Summarization"
-    - title: "Leaner architectures and pre-training"
-      title_el: "Ελαφρύτερες αρχιτεκτονικές και προεκπαίδευση"
+    - title: "Leaner architectures"
+      title_el: "Ελαφρύτερες αρχιτεκτονικές"
       papers:
-        - "Enhancing Linguistic Competence of Language Models through Pre-training with Language Learning Tasks"
         - "MultiHashFormer: Hash-based Generative Language Models"
         - "Optimal Transport Depth Up-Scaling"
-        - "Understanding the Role of Input Token Characters in Language Models: How Does Information Loss Affect Performance?"
         - "HashFormers: Towards Vocabulary-independent Pre-trained Transformers"
+    - title: "Pre-training"
+      title_el: "Προεκπαίδευση"
+      papers:
+        - "Enhancing Linguistic Competence of Language Models through Pre-training with Language Learning Tasks"
+        - "Understanding the Role of Input Token Characters in Language Models: How Does Information Loss Affect Performance?"
         - "How does the pre-training objective affect what large language models learn about linguistic properties?"
         - "Frustratingly Simple Pretraining Alternatives to Masked Language Modeling"
     - title: "Data efficiency"

@@ -158,6 +158,11 @@ strong { font-weight: 600; }
 .subtheme__papers { flex: 1 1 300px; min-width: 0; color: var(--muted); }
 .subtheme__papers a { color: var(--ink); white-space: nowrap; text-decoration-color: var(--soft); }
 .subtheme__papers a:hover { text-decoration-color: var(--ink); }
+/* Theme names are long: one per line in the side column. */
+#jump-theme { flex-direction: column; align-items: flex-start; }
+.subtheme__all { flex: none; display: inline-flex; align-items: center; gap: 5px; align-self: flex-start; color: var(--muted); font-size: 14px; text-decoration: none; white-space: nowrap; }
+.subtheme__all:hover { color: var(--ink); }
+.subtheme__all:hover span { text-decoration: underline; text-underline-offset: 3px; }
 .callout { display: flex; gap: 14px; padding: 18px 20px; background: var(--wash); border-radius: 4px; }
 .callout p { margin: 0; }
 .callout .icon { margin-top: 2px; }
@@ -167,10 +172,10 @@ strong { font-weight: 600; }
 .pub-tools { display: flex; flex-direction: column; gap: 20px; }
 .sort { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .sort .muted { margin-right: 6px; }
-/* Greek: the label is longer, so it takes its own line above the three buttons. */
-html[lang="el"] .side--tools .sort { row-gap: 2px; }
-html[lang="el"] .side--tools .sort .muted { flex-basis: 100%; }
-html[lang="el"] .side--tools .sort .muted + button { margin-left: -10px; }
+/* In the side column the label takes its own line, above the four sort buttons. */
+.side--tools .sort { row-gap: 2px; }
+.side--tools .sort .muted { flex-basis: 100%; }
+.side--tools .sort .muted + button { margin-left: -10px; }
 .sort button { font: inherit; color: var(--ink); background: transparent; border: 0; border-radius: 4px; padding: 8px 10px; min-height: 40px; cursor: pointer; }
 .sort button:hover { box-shadow: inset 0 0 0 1px var(--soft); }
 .sort button[aria-pressed="true"] { background: var(--page); }
@@ -189,7 +194,7 @@ html[lang="el"] .side--tools .sort .muted + button { margin-left: -10px; }
    in the page head), so nothing jumps when the script arrives. */
 html:not(.js) .pub-tools { display: none; }
 .pub-bar select { font: inherit; color: var(--ink); background: #FFFFFF; border: 1px solid var(--soft); border-radius: 4px; padding: 8px 10px; min-height: 40px; max-width: 100%; }
-.pub-group__title, #pub-by-year, #pub-by-type, #pub-by-venue { scroll-margin-top: 24px; }
+.pub-group__title, #pub-by-year, #pub-by-type, #pub-by-venue, #pub-by-theme { scroll-margin-top: 24px; }
 @media (min-width: 960px) {
   /* The side padding (cancelled by the margin) keeps the highlight pill and focus rings from being cut off. */
   .side--tools { position: sticky; top: 24px; align-self: flex-start; max-height: calc(100vh - 48px); overflow-y: auto; padding: 4px 10px; margin: -4px -10px; }
@@ -197,7 +202,7 @@ html:not(.js) .pub-tools { display: none; }
 @media (max-width: 959px) {
   .js .pub-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; position: sticky; top: 0; z-index: 5; margin: 0 0 8px; padding: 10px 0; background: rgba(255, 255, 255, .97); border-bottom: 1px solid var(--rule); }
   .js .side--tools .sort, .js .side--tools .jump { display: none !important; }
-  .pub-group__title, #pub-by-year, #pub-by-type, #pub-by-venue { scroll-margin-top: 76px; }
+  .pub-group__title, #pub-by-year, #pub-by-type, #pub-by-venue, #pub-by-theme { scroll-margin-top: 76px; }
 }
 .pub-group { padding-bottom: 36px; }
 .pub-group__title { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 0; padding-bottom: 8px; border-bottom: 1px solid var(--ink); font-size: 16px; font-weight: 600; }

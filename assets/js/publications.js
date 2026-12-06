@@ -1,11 +1,11 @@
-/* Publications page: sort by year, type or venue, filter by a search term, and
+/* Publications page: sort by year, type, venue or research theme, filter by a search term, and
    keep the year/type navigation at hand while scrolling.
    Without JavaScript the page shows the full list by year. */
 (function () {
   var tools = document.getElementById('pub-tools');
   if (!tools) return;
-  var views = { year: document.getElementById('pub-by-year'), type: document.getElementById('pub-by-type'), venue: document.getElementById('pub-by-venue') };
-  var jumps = { year: document.getElementById('jump-year'), type: document.getElementById('jump-type'), venue: document.getElementById('jump-venue') };
+  var views = { year: document.getElementById('pub-by-year'), type: document.getElementById('pub-by-type'), venue: document.getElementById('pub-by-venue'), theme: document.getElementById('pub-by-theme') };
+  var jumps = { year: document.getElementById('jump-year'), type: document.getElementById('jump-type'), venue: document.getElementById('jump-venue'), theme: document.getElementById('jump-theme') };
   var buttons = document.querySelectorAll('[data-sort]');
   var input = document.getElementById('pub-q');
   var status = document.getElementById('pub-status');
@@ -93,6 +93,79 @@
     });
   }
 
+  // ---- By theme -------------------------------------------------------------
+  // Built from the by-year list and the research themes in the page (from _data/research.yml).
+  // Each theme is a group with a button per subtheme; a paper can sit in more than one.
+  // Papers that are in no theme go under "Other".
+  function makeGroup(view, nav, id, label, items, choices, subsOf) {
+    var section = document.createElement('section');
+    section.className = 'pub-group';
+    section.setAttribute('aria-labelledby', id);
+    var h = document.createElement('h2');
+    h.className = 'pub-group__title';
+    h.id = id;
+    h.appendChild(document.createTextNode(label + ' '));
+    h.appendChild(document.createElement('span')).className = 'pub-group__count';
+    section.appendChild(h);
+    if (choices.length > 1) {
+      var box = document.createElement('div');
+      box.className = 'tracks';
+      box.setAttribute('role', 'group');
+      box.setAttribute('aria-label', (text.track || 'Show') + ': ' + label);
+      [{ id: '', title: text.trackAll || 'All', n: items.length }].concat(choices).forEach(function (c) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('data-track-choice', c.id);
+        btn.setAttribute('aria-pressed', c.id ? 'false' : 'true');
+        btn.textContent = c.title + ' ' + c.n;
+        btn.addEventListener('click', function () {
+          section.setAttribute('data-track-filter', c.id);
+          var all = box.querySelectorAll('button');
+          for (var k = 0; k < all.length; k++) all[k].setAttribute('aria-pressed', all[k] === btn ? 'true' : 'false');
+          filter();
+        });
+        box.appendChild(btn);
+      });
+      section.appendChild(box);
+    }
+    var list = document.createElement('ul');
+    list.className = 'pub-list';
+    items.forEach(function (it) {
+      var copy = it.cloneNode(true);
+      if (subsOf) copy.setAttribute('data-subs', subsOf(it).join(' '));
+      list.appendChild(copy);
+    });
+    section.appendChild(list);
+    view.appendChild(section);
+    var link = document.createElement('a');
+    link.href = '#' + id;
+    link.textContent = label;
+    nav.appendChild(link);
+  }
+
+  function buildThemes() {
+    var view = views.theme, nav = jumps.theme, data = document.getElementById('pub-themes');
+    if (!view || !nav || !data || view.firstChild) return;
+    var themes;
+    try { themes = JSON.parse(data.textContent); } catch (e) { return; }
+    var items = Array.prototype.slice.call(views.year.querySelectorAll('.pub'));
+    var placed = {};
+    themes.forEach(function (theme) {
+      var subsByTitle = {};
+      theme.subs.forEach(function (s) {
+        (s.papers || []).forEach(function (title) { (subsByTitle[title] = subsByTitle[title] || []).push(s.id); });
+      });
+      var mine = items.filter(function (it) { return subsByTitle[it.getAttribute('data-title')]; });
+      mine.forEach(function (it) { placed[it.getAttribute('data-title')] = true; });
+      var choices = theme.subs.map(function (s) {
+        return { id: s.id, title: s.title, n: mine.filter(function (it) { return subsByTitle[it.getAttribute('data-title')].indexOf(s.id) !== -1; }).length };
+      }).filter(function (c) { return c.n > 0; });
+      if (mine.length) makeGroup(view, nav, 'th-' + theme.id, theme.title, mine, choices, function (it) { return subsByTitle[it.getAttribute('data-title')]; });
+    });
+    var rest = items.filter(function (it) { return !placed[it.getAttribute('data-title')]; });
+    if (rest.length) makeGroup(view, nav, 'th-other', text.themeOther || 'Other', rest, [], null);
+  }
+
   function visibleGroups() {
     return Array.prototype.filter.call(views[current].querySelectorAll('.pub-group'), function (g) { return !g.hidden; });
   }
@@ -162,7 +235,8 @@
       var shown = 0;
       for (var i = 0; i < items.length; i++) {
         var ok = (!needle || items[i].getAttribute('data-search').indexOf(needle) !== -1) &&
-                 (!track || items[i].getAttribute('data-track') === track);
+                 (!track || items[i].getAttribute('data-track') === track ||
+                  (' ' + (items[i].getAttribute('data-subs') || '') + ' ').indexOf(' ' + track + ' ') !== -1);
         items[i].hidden = !ok;
         if (ok) shown++;
       }
@@ -199,11 +273,24 @@
 
   var params = new URLSearchParams(window.location.search);
   var hash = window.location.hash;
-  var initial = params.get('sort') || (hash.indexOf('#t-') === 0 ? 'type' : hash.indexOf('#v-') === 0 ? 'venue' : 'year');
+  var initial = params.get('sort') || (hash.indexOf('#t-') === 0 ? 'type' : hash.indexOf('#v-') === 0 ? 'venue' : hash.indexOf('#th-') === 0 ? 'theme' : 'year');
   buildVenues();
+  buildThemes();
   tools.hidden = false;
   if (bar) bar.hidden = false;
   apply(initial, false);
+
+  // Links from the front page open one subtheme: /publications/?sort=theme&sub=model-compression
+  var wanted = (params.get('sub') || '').replace(/[^a-z0-9-]/g, '');
+  var choice = initial === 'theme' && wanted ? views.theme.querySelector('[data-track-choice="' + wanted + '"]') : null;
+  if (choice) {
+    choice.click();
+    choice.parentNode.parentNode.scrollIntoView();
+  } else if (hash.length > 1 && (current === 'venue' || current === 'theme')) {
+    // these lists are built here, after the browser has already looked for the #target
+    var target = document.getElementById(hash.slice(1));
+    if (target) target.scrollIntoView();
+  }
 
   for (var b = 0; b < buttons.length; b++) {
     buttons[b].addEventListener('click', function () {

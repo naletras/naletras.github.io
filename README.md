@@ -60,6 +60,10 @@ Each data file starts with a short comment showing a ready-to-copy block. Paste 
 * **Team** (`_data/team.yml`): add current members under `research_staff` or `phd_students`. When someone leaves, move them to `alumni` with their `role` and where they went `next`.
 
 
+## Sort by theme
+
+On the Publications page, "theme" groups papers by the research themes in `_data/research.yml`, with a button for each subtheme. A paper appears under a theme when its exact title is listed under one of that theme's subthemes; papers listed nowhere appear under "Other". The "All papers" links on the front page open this view on one subtheme.
+
 ## Greek version
 
 The site is in English at `/` and in Greek at `/el/`. The link beside the name (ΕΛ / EN) opens the same page in the other language.

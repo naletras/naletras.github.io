@@ -33,7 +33,7 @@
 {%- assign family = pub.venue | remove: " Findings" | remove: " (demo)" | strip -%}
 {%- assign family = site.data.publications_settings.venue_groups[family] | default: family -%}
 {%- if pub.type == "workshop" %}{% assign family = "__workshops" %}{% assign track = "main" %}{% endif -%}
-<li class="pub" data-venue="{{ family | escape }}" data-track="{{ track }}" data-search="{{ search | downcase | strip_newlines | escape }}">
+<li class="pub" data-title="{{ pub.title | escape }}" data-venue="{{ family | escape }}" data-track="{{ track }}" data-search="{{ search | downcase | strip_newlines | escape }}">
   <div class="pub__main">
     {%- if pub.pdf %}<a class="pub__title" href="{{ pub.pdf }}"{% if title_lang != lang %} lang="{{ title_lang }}"{% endif %}>{{ title }}</a>{% else %}<span class="pub__title"{% if title_lang != lang %} lang="{{ title_lang }}"{% endif %}>{{ title }}</span>{% endif %}
     <span class="pub__authors">{{ authors | replace: me, me_html }}</span>
