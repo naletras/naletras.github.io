@@ -1,6 +1,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>document.documentElement.className = "js";</script>
+<script>
+  /* Dark mode is optional: light unless the visitor has switched it on (remembered in this browser). */
+  document.documentElement.className = "js";
+  try { if (localStorage.getItem("theme") === "dark") document.documentElement.className = "js dark"; } catch (e) {}
+</script>
 {%- unless site.analytics.provider == "google" %}
 <script>
   /* The old site used Google Analytics. This one does not, so remove the cookies it left in returning visitors' browsers. */
@@ -25,5 +29,5 @@
 <link rel="icon" type="image/png" sizes="16x16" href="{{ '/images/favicon-16x16.png' | relative_url }}">
 <link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
 <link rel="manifest" href="{{ '/images/site.webmanifest' | relative_url }}">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#ffffff" id="theme-color">
 {% include analytics.html %}

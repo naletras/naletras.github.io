@@ -14,6 +14,7 @@ en:
   country: "UK"
   skip: "Skip to content"
   back_to_top: "Back to top"
+  dark_mode: "Dark mode"
   nav_label: "Main"
   switch_label: "Ελληνικά"          # the link to the other language, written in that language
   switch_short: "ΕΛ"
@@ -87,6 +88,7 @@ el:
   country: "Ηνωμένο Βασίλειο"
   skip: "Μετάβαση στο περιεχόμενο"
   back_to_top: "Στην αρχή"
+  dark_mode: "Σκούρο θέμα"
   nav_label: "Κύριο μενού"
   switch_label: "English"
   switch_short: "EN"

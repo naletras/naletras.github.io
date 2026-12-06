@@ -1,6 +1,7 @@
 # Main menu (top right of every page), in this order.
 #   icon: one of the names in _includes/icon.html
 #   tone: the pastel "token" colour behind the menu item
+#   tone_dark: its deep version, used when the visitor switches dark mode on
 #   title_el: the Greek name, used on the Greek pages (/el/)
 main:
   - title: "About"
@@ -8,45 +9,53 @@ main:
     url: /
     icon: about
     tone: "#DCD3FB"
+    tone_dark: "#3D3470"
 
   - title: "Publications"
     title_el: "Δημοσιεύσεις"
     url: /publications/
     icon: publications
     tone: "#C8EEDB"
+    tone_dark: "#1E4D3B"
 
   - title: "Team"
     title_el: "Ομάδα"
     url: /team/
     icon: team
     tone: "#FFD9C6"
+    tone_dark: "#5E3523"
 
   - title: "Teaching"
     title_el: "Διδασκαλία"
     url: /teaching/
     icon: teaching
     tone: "#CFE4FA"
+    tone_dark: "#23415F"
 
   - title: "Talks"
     title_el: "Ομιλίες"
     url: /talks/
     icon: talks
     tone: "#F8D3E2"
+    tone_dark: "#5A2A40"
 
   - title: "Press"
     title_el: "Τύπος"
     url: /press/
     icon: press
     tone: "#DCEFC2"
+    tone_dark: "#384B20"
 
   - title: "Writing"
     title_el: "Συγγραφή"
     url: /writing/
     icon: writing
     tone: "#BFE9EC"
+    tone_dark: "#1D4B50"
 
   - title: "Join us"
     title_el: "Γίνε μέλος"
     url: /join/
     icon: join
     tone: "#FBEFAE"
+    tone_dark: "#574B14"

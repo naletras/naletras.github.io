@@ -24,6 +24,7 @@
         {%- unless page.translated == false %}
         <a class="lang-switch" href="{{ other_url | relative_url }}" lang="{{ other_lang }}" hreflang="{{ other_lang }}" title="{{ t.switch_label }}">{% include icon.html name="globe" px=16 %}<span aria-hidden="true">{{ t.switch_short }}</span><span class="visually-hidden">{{ t.switch_label }}</span></a>
         {%- endunless %}
+        <button class="theme-switch" type="button" id="theme-switch" aria-pressed="false" aria-label="{{ t.dark_mode }}" title="{{ t.dark_mode }}">{% include icon.html name="moon" px=15 %}{% include icon.html name="sun" px=15 %}</button>
       </div>
       <p class="brand__role">{{ t.role }}, {{ t.employer }}</p>
     </div>
@@ -35,10 +36,28 @@
         {%- if lang == "el" and link.title_el %}{% assign title = link.title_el %}{% endif -%}
         {%- assign current = false -%}
         {%- if page.url == url %}{% assign current = true %}{% endif %}
-        <li><a href="{{ url | relative_url }}" style="--tone: {{ link.tone }}"{% if current %} aria-current="page"{% endif %}>{% include icon.html name=link.icon %}<span>{{ title }}</span></a></li>
+        <li><a href="{{ url | relative_url }}" style="--tone: {{ link.tone }}{% if link.tone_dark %}; --tone-dark: {{ link.tone_dark }}{% endif %}"{% if current %} aria-current="page"{% endif %}>{% include icon.html name=link.icon %}<span>{{ title }}</span></a></li>
         {%- endfor %}
       </ul>
     </nav>
+    <script>
+      /* Dark mode switch: remembers the choice in this browser. */
+      (function () {
+        var btn = document.getElementById('theme-switch'), root = document.documentElement;
+        var meta = document.getElementById('theme-color');
+        function show() {
+          var dark = root.classList.contains('dark');
+          btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+          if (meta) meta.setAttribute('content', dark ? '#16151b' : '#ffffff');
+        }
+        btn.addEventListener('click', function () {
+          var dark = root.classList.toggle('dark');
+          try { if (dark) { localStorage.setItem('theme', 'dark'); } else { localStorage.removeItem('theme'); } } catch (e) {}
+          show();
+        });
+        show();
+      })();
+    </script>
     <script>
       /* On small screens the menu scrolls sideways: bring the current page's item into view. */
       (function () {

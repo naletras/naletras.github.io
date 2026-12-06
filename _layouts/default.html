@@ -5,12 +5,12 @@
 {% include head.html %}
 </head>
 {%- comment %} Each page carries its menu colour (from _data/navigation.yml) into its own highlights. {% endcomment -%}
-{%- assign page_tone = "" -%}
+{%- assign page_tone = "" -%}{%- assign page_tone_dark = "" -%}
 {%- for link in site.data.navigation.main -%}
   {%- assign link_url = root | append: link.url -%}
-  {%- if page.url == link_url %}{% assign page_tone = link.tone %}{% endif -%}
+  {%- if page.url == link_url %}{% assign page_tone = link.tone %}{% assign page_tone_dark = link.tone_dark %}{% endif -%}
 {%- endfor %}
-<body id="top"{% if page_tone != "" %} style="--page: {{ page_tone }}"{% endif %}>
+<body id="top"{% if page_tone != "" %} style="--page: {{ page_tone }}{% if page_tone_dark != "" %}; --page-dark: {{ page_tone_dark }}{% endif %}"{% endif %}>
 <a class="skip-link" href="#main">{{ t.skip }}</a>
 {% include header.html %}
 <main id="main">
