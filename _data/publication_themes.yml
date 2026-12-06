@@ -34,8 +34,8 @@
     - "On the Impact of Temporal Concept Drift on Model Explanations"
     - "Translation Error Detection as Rationale Extraction"
 
-- title: "Agents and multi-agent systems"
-  title_el: "Πράκτορες και πολυπρακτορικά συστήματα"
+- title: "Agents"
+  title_el: "Πράκτορες"
   papers:
     - "BusMA: A Bus Communication Substrate for Multi-Agent Systems"
     - "StateBridge: Training-free Hidden-state Alignment for Latent Communication in LLM Multi-Agent Systems"
@@ -134,14 +134,6 @@
     - "Interpreting Document Collections with Topic Models"
     - "Representing Topics Using Images"
     - "Evaluating Topic Coherence Using Distributional Semantics"
-
-- title: "Translation quality estimation"
-  title_el: "Εκτίμηση ποιότητας μετάφρασης"
-  papers:
-    - "Translation Error Detection as Rationale Extraction"
-    - "Knowledge Distillation for Quality Estimation"
-    - "Unsupervised Quality Estimation for Neural Machine Translation"
-    - "Quality In, Quality Out: Learning from Actual Mistakes"
 
 - title: "Digital libraries and cultural heritage"
   title_el: "Ψηφιακές βιβλιοθήκες και πολιτιστική κληρονομιά"
