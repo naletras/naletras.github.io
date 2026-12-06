@@ -138,9 +138,9 @@
         - "How Private are Language Models in Abstractive Summarization?"
         - "Regulation and NLP (RegNLP): Taming Large Language Models"
         - "On the Ethical Limits of Natural Language Processing on Legal Text"
-    - title: "Misinformation and online content"
+    - title: "Online content"
       pub_theme: "Social media"
-      title_el: "Παραπληροφόρηση και διαδικτυακό περιεχόμενο"
+      title_el: "Διαδικτυακό περιεχόμενο"
       note: "Back catalogue"
       note_el: "Από το αρχείο"
       papers:
