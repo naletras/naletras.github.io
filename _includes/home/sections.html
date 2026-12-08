@@ -23,7 +23,7 @@
             {%- if lang == "el" -%}{%- if st.title_el %}{% assign st_title = st.title_el %}{% endif -%}{%- if st.note_el %}{% assign st_note = st.note_el %}{% endif -%}{%- endif %}
             <span class="subtheme__title">{{ st_title }}{% if st_note %}<span class="subtheme__note">{% include icon.html name="past" px=13 %}{{ st_note }}</span>{% endif %}</span>
             {%- comment -%}
-              First pass: work out each paper's label (e.g. "EMNLP25" or "EMNLP24 Findings").
+              First pass: work out each paper's label (e.g. "EMNLP25", or "EMNLP24 F" for a Findings paper; screen readers get "Findings" in full).
               Second pass: print the links; labels that repeat within a subtheme get a, b, c…
             {%- endcomment -%}
             {%- assign bases = "" -%}{%- assign tails = "" -%}{%- assign found = "" -%}
@@ -33,7 +33,7 @@
                 {%- assign yy = p.year | append: "" | slice: 2, 2 -%}
                 {%- assign v = short[p.venue] | default: p.venue -%}
                 {%- if v contains " Findings" -%}
-                  {%- assign base = v | remove: " Findings" | append: yy -%}{%- assign tail = " Findings" -%}
+                  {%- assign base = v | remove: " Findings" | append: yy -%}{%- assign tail = " F" -%}
                 {%- else -%}
                   {%- assign base = v | append: yy -%}{%- assign tail = "" -%}
                 {%- endif -%}
@@ -59,10 +59,11 @@
                 {%- assign letter = "" -%}
                 {%- if total > 1 -%}{%- assign letter = "abcdefghijklmnopqrstuvwxyz" | slice: before, 1 -%}{%- endif -%}
                 {%- assign label = bases[i] | append: letter | append: tails[i] -%}
+                {%- assign spoken = bases[i] | append: letter -%}{%- if tails[i] != "" %}{% assign spoken = spoken | append: " Findings" %}{% endif -%}
                 {%- assign ptitle = p.title -%}{%- if lang == "el" and p.title_el %}{% assign ptitle = p.title_el %}{% endif -%}
                 {%- unless forloop.first %}, {% endunless -%}
                 {%- assign fallback = root | append: '/publications/' -%}
-                <a href="{{ p.pdf | default: fallback }}" title="{{ ptitle | escape }}" aria-label="{{ label }}: {{ ptitle | escape }}">{{ label }}</a>
+                <a href="{{ p.pdf | default: fallback }}" title="{{ ptitle | escape }}" aria-label="{{ spoken }}: {{ ptitle | escape }}">{{ label }}</a>
               {%- endfor -%}
             ]</span>
             {%- comment %} Opens the Publications page sorted by theme, at this subtheme (or at the theme named in pub_theme). {% endcomment %}
