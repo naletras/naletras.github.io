@@ -18,6 +18,7 @@ short_venues:
   "PLOS ONE": "PLOS-ONE"
   "NAACL-HLT": "NAACL"
   "Natural Legal Language Processing Workshop (NAACL)": "NLLP"
+  "Representation Learning for NLP Workshop (NAACL)": "RepL4NLP"
 
 # Sorting by venue: names on the left are filed under the venue on the right.
 # "Findings" and "(demo)" are recognised automatically (ACL Findings and ACL (demo) go under ACL),
