@@ -59,7 +59,7 @@
                 {%- assign letter = "" -%}
                 {%- if total > 1 -%}{%- assign letter = "abcdefghijklmnopqrstuvwxyz" | slice: before, 1 -%}{%- endif -%}
                 {%- assign label = bases[i] | append: letter | append: tails[i] -%}
-                {%- assign spoken = bases[i] | append: letter -%}{%- if tails[i] != "" %}{% assign spoken = spoken | append: " Findings" %}{% endif -%}
+                {%- assign spoken = label -%}{%- if tails[i] != "" %}{% assign spoken = label | append: " (Findings)" %}{% endif -%}
                 {%- assign ptitle = p.title -%}{%- if lang == "el" and p.title_el %}{% assign ptitle = p.title_el %}{% endif -%}
                 {%- unless forloop.first %}, {% endunless -%}
                 {%- assign fallback = root | append: '/publications/' -%}
