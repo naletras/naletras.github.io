@@ -105,7 +105,6 @@
     - title: "Uncertainty and reliability"
       title_el: "Αβεβαιότητα και αξιοπιστία"
       papers:
-        - "Think When Unsure: Leveraging Model Confidence to Decide When to Use Chain-of-Thought"
         - "Bayesian Prompt Ensembles: Model Uncertainty Estimation for Black-Box Large Language Models"
         - "Unsupervised Quality Estimation for Neural Machine Translation"
     - title: "Interpretable topic models"

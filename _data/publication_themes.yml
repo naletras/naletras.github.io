@@ -32,6 +32,7 @@
   except:
     - "Interpretable topic models"
   papers:
+    - "Think When Unsure: Leveraging Model Confidence to Decide When to Use Chain-of-Thought"
     - "On the Impact of Temporal Concept Drift on Model Explanations"
     - "Translation Error Detection as Rationale Extraction"
 
