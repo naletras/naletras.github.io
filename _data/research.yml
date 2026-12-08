@@ -70,7 +70,6 @@
         - "On Effectiveness and Efficiency of Agentic Tool-calling and RL Training"
         - "Fine-Tuning on Noisy Instructions: Effects on Generalization and Performance"
         - "Adapting Chat Language Models Using Only Target Unlabeled Language Data"
-        - "Vocabulary-level Memory Efficiency for Language Model Fine-tuning"
     - title: "Data efficiency"
       title_el: "Αποδοτική χρήση δεδομένων"
       papers:
