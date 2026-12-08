@@ -7,7 +7,7 @@
 # PDF; the full title shows on hover. Short venue names are set in
 # _data/publications_settings.yml (short_venues).
 # "Sort by theme" on the Publications page has its own, longer list of themes in
-# _data/publication_themes.yml. The first two themes here feed it directly, so a
+# _data/publication_themes.yml. The first three themes here feed it directly, so a
 # paper added to one of their subthemes shows up there too. For the other subthemes,
 #   pub_theme: "<theme title in publication_themes.yml>"
 # says which theme the "All papers" link opens.
@@ -126,6 +126,22 @@
         - "Measuring the Similarity between Automatically Generated Topics"
         - "Representing Topics Using Images"
         - "Evaluating Topic Coherence Using Distributional Semantics"
+
+- title: "Agents"
+  title_el: "Πράκτορες"
+  summary: "Language models that use tools, learn from experience and work together."
+  summary_el: "Γλωσσικά μοντέλα που χρησιμοποιούν εργαλεία, μαθαίνουν από την εμπειρία και συνεργάζονται."
+  subthemes:
+    - title: "Multi-agent communication"
+      title_el: "Επικοινωνία μεταξύ πρακτόρων"
+      papers:
+        - "BusMA: A Bus Communication Substrate for Multi-Agent Systems"
+        - "StateBridge: Training-free Hidden-state Alignment for Latent Communication in LLM Multi-Agent Systems"
+    - title: "Tool use and self-evolving agents"
+      title_el: "Χρήση εργαλείων και αυτοεξελισσόμενοι πράκτορες"
+      papers:
+        - "On Effectiveness and Efficiency of Agentic Tool-calling and RL Training"
+        - "A comprehensive survey of self-evolving ai agents: A new paradigm bridging foundation models and lifelong agentic systems"
 
 - title: "NLP for law and society"
   title_el: "Επεξεργασία φυσικής γλώσσας για το δίκαιο και την κοινωνία"

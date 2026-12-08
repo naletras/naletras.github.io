@@ -5,7 +5,7 @@
 # each of them. Papers listed nowhere appear under "Other". List papers by their
 # exact title in _data/publications.yml; the page orders them newest first.
 #
-# Two themes take their subthemes (and the buttons that go with them) from the
+# Three themes take their subthemes (and the buttons that go with them) from the
 # front-page list in _data/research.yml:  home_theme: "<title there>".
 #   except:  subthemes of that front-page theme to leave out here
 #   papers:  further papers that belong to the theme but to none of its subthemes
@@ -35,11 +35,7 @@
 
 - title: "Agents"
   title_el: "Πράκτορες"
-  papers:
-    - "BusMA: A Bus Communication Substrate for Multi-Agent Systems"
-    - "StateBridge: Training-free Hidden-state Alignment for Latent Communication in LLM Multi-Agent Systems"
-    - "On Effectiveness and Efficiency of Agentic Tool-calling and RL Training"
-    - "A comprehensive survey of self-evolving ai agents: A new paradigm bridging foundation models and lifelong agentic systems"
+  home_theme: "Agents"
 
 - title: "Legal NLP"
   title_el: "Επεξεργασία φυσικής γλώσσας για το δίκαιο"
