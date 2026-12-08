@@ -40,7 +40,6 @@
         - "An Empirical Study on Preference Tuning Generalization and Diversity Under Domain Shift"
         - "Compressing Language Models for Specialized Domains"
         - "Self-training through Classifier Disagreement for Cross-Domain Opinion Target Extraction"
-        - "Domain Classification-based Source-specific Term Penalization for Domain Adaptation in Hate-speech Detection"
         - "Dynamically Refined Regularization for Improving Cross-corpora Hate Speech Detection"
         - "LEGAL-BERT: The Muppets straight out of Law School"
     - title: "Model compression"
