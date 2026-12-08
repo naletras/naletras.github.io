@@ -9,6 +9,11 @@
 #   video: "https://..."          # optional
 # ---------------------------------------------------------------------------
 
+- title: "Frustratingly Simple and Efficient Multilingual Language Model Adaptation"
+  event: "UCREL Summer School, Lancaster"
+  month: Jul
+  year: 2026
+
 - title: "The Illusion of Thought: On the Faithfulness of LM Reasoning"
   event: "Keynote at Bloomberg Headquarters"
   month: Jun
