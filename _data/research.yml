@@ -12,6 +12,8 @@
 #   pub_theme: "<theme title in publication_themes.yml>"
 # says which theme the "All papers" link opens.
 # If two papers in a subtheme get the same label, they become [EMNLP25a, EMNLP25b].
+# Optional: under a subtheme,  more:  lists papers that belong to it on the Publications
+# page (its button there) but are not shown on the front page.
 # Optional: add  note: "Back catalogue"  under a subtheme's title to show a small
 # grey note under its name (used for earlier lines of work that are no longer active).
 # Greek site (/el/): title_el, summary_el and note_el hold the Greek wording; where one is
@@ -36,6 +38,8 @@
         - "An Empirical Study on Cross-lingual Vocabulary Adaptation for Efficient Language Model Inference"
     - title: "Domain adaptation"
       title_el: "Προσαρμογή σε νέα πεδία"
+      more:
+        - "Domain Classification-based Source-specific Term Penalization for Domain Adaptation in Hate-speech Detection"
       papers:
         - "An Empirical Study on Preference Tuning Generalization and Diversity Under Domain Shift"
         - "Compressing Language Models for Specialized Domains"
@@ -64,6 +68,8 @@
         - "Frustratingly Simple Pretraining Alternatives to Masked Language Modeling"
     - title: "Post-training"
       title_el: "Μετεκπαίδευση"
+      more:
+        - "Vocabulary-level Memory Efficiency for Language Model Fine-tuning"
       papers:
         - "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates"
         - "An Empirical Study on Preference Tuning Generalization and Diversity Under Domain Shift"
@@ -104,6 +110,8 @@
         - "Improving the Faithfulness of Attention-based Explanations with Task-specific Information for Text Classification"
     - title: "Uncertainty and reliability"
       title_el: "Αβεβαιότητα και αξιοπιστία"
+      more:
+        - "Think When Unsure: Leveraging Model Confidence to Decide When to Use Chain-of-Thought"
       papers:
         - "Bayesian Prompt Ensembles: Model Uncertainty Estimation for Black-Box Large Language Models"
         - "Unsupervised Quality Estimation for Neural Machine Translation"

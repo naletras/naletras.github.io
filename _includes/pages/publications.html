@@ -104,7 +104,7 @@
           {%- if pt.except contains st.title %}{% continue %}{% endif -%}
           {%- assign st_title = st.title -%}{%- if lang == "el" and st.title_el %}{% assign st_title = st.title_el %}{% endif -%}
           {%- unless first_sub %},{% endunless -%}{%- assign first_sub = false -%}
-          {"id": {{ st.title | slugify | jsonify }}, "title": {{ st_title | jsonify }}, "papers": {{ st.papers | jsonify }}}
+          {"id": {{ st.title | slugify | jsonify }}, "title": {{ st_title | jsonify }}, "papers": {% if st.more %}{{ st.papers | concat: st.more | jsonify }}{% else %}{{ st.papers | jsonify }}{% endif %}}
         {%- endfor -%}
         {%- endif -%}
         ]}{% unless forloop.last %},{% endunless %}

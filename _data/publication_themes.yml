@@ -18,8 +18,6 @@
   title_el: "Αποδοτικά γλωσσικά μοντέλα"
   home_theme: "Efficient language models"
   papers:
-    - "Vocabulary-level Memory Efficiency for Language Model Fine-tuning"
-    - "Domain Classification-based Source-specific Term Penalization for Domain Adaptation in Hate-speech Detection"
     - "Improving Efficiency of Ternary Large Language Models through Pruning"
     - "Deconstructing Attention: Investigating Design Principles for Effective Language Modeling"
     - "Pit One Against Many: Leveraging Attention-head Embeddings for Parameter-efficient Multi-head Attention"
@@ -32,7 +30,6 @@
   except:
     - "Interpretable topic models"
   papers:
-    - "Think When Unsure: Leveraging Model Confidence to Decide When to Use Chain-of-Thought"
     - "On the Impact of Temporal Concept Drift on Model Explanations"
     - "Translation Error Detection as Rationale Extraction"
 
