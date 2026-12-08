@@ -63,6 +63,15 @@
         - "Understanding the Role of Input Token Characters in Language Models: How Does Information Loss Affect Performance?"
         - "How does the pre-training objective affect what large language models learn about linguistic properties?"
         - "Frustratingly Simple Pretraining Alternatives to Masked Language Modeling"
+    - title: "Post-training"
+      title_el: "Μετεκπαίδευση"
+      papers:
+        - "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates"
+        - "An Empirical Study on Preference Tuning Generalization and Diversity Under Domain Shift"
+        - "On Effectiveness and Efficiency of Agentic Tool-calling and RL Training"
+        - "Fine-Tuning on Noisy Instructions: Effects on Generalization and Performance"
+        - "Adapting Chat Language Models Using Only Target Unlabeled Language Data"
+        - "Vocabulary-level Memory Efficiency for Language Model Fine-tuning"
     - title: "Data efficiency"
       title_el: "Αποδοτική χρήση δεδομένων"
       papers:

@@ -20,7 +20,6 @@
   papers:
     - "Improving Efficiency of Ternary Large Language Models through Pruning"
     - "Deconstructing Attention: Investigating Design Principles for Effective Language Modeling"
-    - "Vocabulary-level Memory Efficiency for Language Model Fine-tuning"
     - "Pit One Against Many: Leveraging Attention-head Embeddings for Parameter-efficient Multi-head Attention"
     - "On the Limitations of Simulating Active Learning"
     - "Knowledge Distillation for Quality Estimation"
