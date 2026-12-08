@@ -186,9 +186,11 @@ strong { font-weight: 600; }
 .sort { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .sort .muted { margin-right: 6px; }
 /* In the side column the label takes its own line, above the four sort buttons. */
-.side--tools .sort { row-gap: 2px; }
+/* four buttons must fit on one line even when the side column is at its narrowest (260px) */
+.side--tools .sort { gap: 2px 0; }
 .side--tools .sort .muted { flex-basis: 100%; }
-.side--tools .sort .muted + button { margin-left: -10px; }
+.side--tools .sort button { padding-left: 9px; padding-right: 9px; }
+.side--tools .sort .muted + button { margin-left: -9px; }
 .sort button { font: inherit; color: var(--ink); background: transparent; border: 0; border-radius: 4px; padding: 8px 10px; min-height: 40px; cursor: pointer; }
 .sort button:hover { box-shadow: inset 0 0 0 1px var(--soft); }
 .sort button[aria-pressed="true"] { background: var(--page); }
