@@ -55,17 +55,6 @@
     - "Extreme Multi-Label Legal Text Classification: A case study in EU Legislation"
     - "Predicting Judicial Decisions of the European Court of Human Rights: A Natural Language Processing Perspective"
 
-- title: "Misinformation and fact-checking"
-  title_el: "Παραπληροφόρηση και επαλήθευση γεγονότων"
-  papers:
-    - "Evaluating and Improving Evidence-Grounded Fact-Checking in LLMs via Multi-Round Evidence Ablation"
-    - "Examining the Limitations of Computational Rumor Detection Models Trained on Static Datasets"
-    - "Predicting and Analyzing the Popularity of False Rumors in Weibo"
-    - "It's about Time: Rethinking Evaluation on Rumor Detection Benchmarks using Chronological Splits"
-    - "Identifying and Characterizing Active Citizens who Refute Misinformation in Social Media"
-    - "Identifying Twitter Users who Repost Unreliable News Sources with Linguistic Information"
-    - "Journalist-in-the-Loop: Continuous Learning as a Service for Rumour Analysis"
-
 - title: "Social media"
   title_el: "Μέσα κοινωνικής δικτύωσης"
   papers:
