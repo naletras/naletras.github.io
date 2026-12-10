@@ -4,6 +4,11 @@ layout: default
 {%- comment -%}
   Text pages (Teaching, Join, Writing, 404): title on the left, text on the right.
   A page can give its section headings icons with an "icons:" list in its front matter.
+  Join page extras, also set in front matter:
+    openings: true   the funded-openings box (_includes/openings.html) above the page
+    routes:          a list of choices (id of a section heading, label, icon); the visitor
+                     picks one and sees only that section (assets/js/join.js). Without
+                     JavaScript the choices are hidden and every section shows.
 {%- endcomment -%}
 {%- assign html = content -%}
 {%- for pair in page.icons -%}
@@ -13,10 +18,26 @@ layout: default
   {%- assign html = html | replace: plain, with_icon -%}
 {%- endfor -%}
 <div class="wrap cols">
+  {%- if page.openings %}
+  {% include openings.html %}
+  {%- endif %}
   <div class="side">
     <h1 class="page-title">{{ page.title }}</h1>
+    {%- if page.routes %}
+    <div class="routes" id="routes">
+      <p class="muted" id="routes-hint">{{ page.routes_hint }}</p>
+      <ul aria-labelledby="routes-hint">
+        {%- for r in page.routes %}
+        <li><button type="button" data-route="{{ r.id }}" aria-pressed="false">{% include icon.html name=r.icon px=17 %}<span>{{ r.label }}</span></button></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endif %}
   </div>
   <div class="body prose">
 {{ html }}
   </div>
 </div>
+{%- if page.routes %}
+<script src="{{ '/assets/js/join.js' | relative_url }}" defer></script>
+{%- endif %}

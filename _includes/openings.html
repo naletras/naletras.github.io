@@ -1,0 +1,20 @@
+{%- comment -%}
+  Coloured box at the top of the Join page: current funded PhD and postdoc openings,
+  from _data/openings.yml, or a "none at the moment" line while that list is empty.
+{%- endcomment -%}
+{%- include lang.html -%}
+<section class="openings" aria-labelledby="openings-title">
+  <h2 class="openings__title" id="openings-title">{% include icon.html name="flag" px=18 %}{{ t.openings_title }}</h2>
+  {%- if site.data.openings and site.data.openings.size > 0 %}
+  <ul class="openings__list">
+    {%- for o in site.data.openings %}
+    {%- assign o_title = o.title -%}{%- if lang == "el" and o.title_el %}{% assign o_title = o.title_el %}{% endif -%}
+    {%- assign o_deadline = o.deadline -%}{%- if lang == "el" and o.deadline_el %}{% assign o_deadline = o.deadline_el %}{% endif -%}
+    {%- assign o_kind = t.opening_phd -%}{%- if o.kind == "postdoc" %}{% assign o_kind = t.opening_postdoc %}{% endif %}
+    <li><span class="openings__kind">{{ o_kind }}</span> {% if o.url %}<a href="{{ o.url }}">{{ o_title }}</a>{% else %}<strong>{{ o_title }}</strong>{% endif %}{% if o_deadline %} <span class="openings__deadline">{{ t.apply_by }} {{ o_deadline }}</span>{% endif %}</li>
+    {%- endfor %}
+  </ul>
+  {%- else %}
+  <p>{{ t.openings_none }}</p>
+  {%- endif %}
+</section>

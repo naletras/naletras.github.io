@@ -1,0 +1,14 @@
+{%- comment -%}
+  The subject line for an email, with a button that copies it (Join page).
+  Usage, on a line of its own:  {% include subject.html text="[Club Silencio] PhD enquiry" %}
+  The button shows only when JavaScript is on (assets/js/join.js).
+{%- endcomment -%}
+{%- include lang.html -%}
+<div class="subject">
+  <div class="subject__text">
+    <span class="subject__label">{{ t.subject_label }}</span>
+    <strong lang="en">{{ include.text }}</strong>
+  </div>
+  <button class="subject__copy" type="button" data-subject="{{ include.text | escape }}" data-copied="{{ t.copied }}">{% include icon.html name="copy" px=17 %}<span aria-live="polite">{{ t.copy_subject }}</span></button>
+  <p class="subject__to">{{ t.send_to }} <span lang="en">{% include email.html %}</span></p>
+</div>

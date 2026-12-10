@@ -1,0 +1,16 @@
+# ---------------------------------------------------------------------------
+# Funded openings shown in the coloured box at the top of the Join page (both
+# languages). While this list is empty the box reads "No funded opportunities
+# available at the moment."
+#
+# To advertise a position, replace the [] below with one block per position:
+#
+# - kind: phd                 # phd or postdoc
+#   title: "PhD position in efficient language models"
+#   title_el: "..."           # optional Greek title; the English one is used if absent
+#   url: "https://..."        # the advert or application page
+#   deadline: "31 January 2027"       # optional
+#   deadline_el: "31 Ιανουαρίου 2027" # optional
+# ---------------------------------------------------------------------------
+
+[]
