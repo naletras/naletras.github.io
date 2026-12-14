@@ -78,7 +78,7 @@ routes:
 
 **Πριν επικοινωνήσετε.** Οι προσλήψεις μεταδιδακτορικών ερευνητών γίνονται μέσω ανακοινωμένων θέσεων, επομένως ο καλύτερος τρόπος για να έρθετε στην ομάδα είναι να κάνετε αίτηση όταν ανακοινωθεί μια θέση.
 
-**Υποτροφίες.** Υποστηρίζω με χαρά αιτήσεις για [Marie Skłodowska-Curie Actions (MSCA) Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) και [Royal Society Newton International Fellowships](https://royalsociety.org/grants/newton-international/) σε θέματα που συνδέονται στενά με την έρευνά μου, από ισχυρούς υποψηφίους με αποδεδειγμένο έργο και δημοσιεύσεις σε κορυφαία συνέδρια και περιοδικά Επεξεργασίας Φυσικής Γλώσσας (π.χ. \*ACL, COLM) και Μηχανικής Μάθησης (π.χ. NeurIPS, ICML, ICLR). Αν αυτό σας περιγράφει, στείλτε μου email στο {{ email }} με **[Club Silencio]** στο θέμα, και συμπεριλάβετε:
+**Υποτροφίες.** Υποστηρίζω με χαρά αιτήσεις για [Marie Skłodowska-Curie Actions (MSCA) Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) και [Royal Society Newton International Fellowships](https://royalsociety.org/grants/newton-international/) σε θέματα που συνδέονται στενά με την έρευνά μου, από ισχυρούς υποψηφίους με αποδεδειγμένο έργο και δημοσιεύσεις σε κορυφαία συνέδρια και περιοδικά Επεξεργασίας Φυσικής Γλώσσας (π.χ. \*ACL, COLM) ή Μηχανικής Μάθησης (π.χ. NeurIPS, ICML, ICLR). Αν αυτό σας περιγράφει, στείλτε μου email στο {{ email }} με **[Club Silencio]** στο θέμα, και συμπεριλάβετε:
 
 * το βιογραφικό σας·
 * ένα σύντομο περίγραμμα του έργου που θα θέλατε να προτείνετε.

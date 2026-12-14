@@ -75,7 +75,7 @@ I'm always happy to host visiting PhD students working on topics related to my r
 
 **Before you get in touch.** I recruit postdocs through advertised positions, so the best way to join the lab is to apply when a position is advertised.
 
-**Fellowships.** I'm keen to support applications for [Marie Skłodowska-Curie Actions (MSCA) Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) and [Royal Society Newton International Fellowships](https://royalsociety.org/grants/newton-international/) on topics closely related to my research, from strong candidates with a proven track record of publications in top-tier NLP (e.g., \*ACL, COLM) and ML venues (e.g., NeurIPS, ICML, ICLR). If this sounds like you, please email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include:
+**Fellowships.** I'm keen to support applications for [Marie Skłodowska-Curie Actions (MSCA) Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) and [Royal Society Newton International Fellowships](https://royalsociety.org/grants/newton-international/) on topics closely related to my research, from strong candidates with a proven track record of publications in top-tier NLP (e.g., \*ACL, COLM) or ML venues (e.g., NeurIPS, ICML, ICLR). If this sounds like you, please email me at {% include email.html %} with **[Club Silencio]** in the subject line, and include:
 
 * your CV;
 * a short outline of the project you'd like to propose.
