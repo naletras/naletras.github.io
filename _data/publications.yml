@@ -20,6 +20,43 @@
 # Greek author names come from _data/authors_el.yml (add new co-authors there).
 # ---------------------------------------------------------------------------
 
+- title: "Steerable Multi-Objective Group-Relative Preference Optimization with Jointly Trained Low-Rank Adapters"
+  title_el: ""
+  authors: "C. Karouzos, N. Aletras"
+  year: 2027
+  venue: "ICLR"
+  type: conference
+  pdf: "https://arxiv.org/pdf/2611.09634"
+  links:
+    - label: "code"
+      url: "https://github.com/ckarouzos/lambdamix"
+
+- title: "Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior"
+  title_el: ""
+  authors: "A. Yamaguchi, T. Inaba, J. Niklaus, M. Štefánik, A. Villavicencio and N. Aletras"
+  year: 2027
+  venue: "ICLR"
+  type: conference
+  pdf: "https://arxiv.org/pdf/2609.39827"
+  links:
+    - label: "code"
+      url: "https://github.com/gucci-j/verify-ppt-at-scale"
+    - label: "models"
+      url: "https://huggingface.co/verify-ppt"
+
+- title: "Efficient Reasoning Training Does Not Always Harm CoT Faithfulness and Monitorability"
+  title_el: ""
+  authors: "S. Lewis-Lim, X. Tan, M. Sänger, Z. Zhao and N. Aletras"
+  year: 2027
+  venue: "ICLR"
+  type: conference
+  pdf: "https://arxiv.org/pdf/2610.03509"
+  links:
+    - label: "code"
+      url: "https://github.com/samlewislim/efficient-reasoning-training"
+    - label: "models"
+      url: "https://huggingface.co/collections/Samll/efficient-reasoning"
+
 - title: "Prediction, Behaviorism and Explanation in Legal NLP: Some Deflationary Thoughts"
   title_el: "Πρόβλεψη, συμπεριφορισμός και εξήγηση στη νομική Επεξεργασία Φυσικής Γλώσσας: μερικές απομυθοποιητικές σκέψεις"
   authors: "D. Tsarapatsanis and N. Aletras"
