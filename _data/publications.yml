@@ -21,8 +21,8 @@
 # ---------------------------------------------------------------------------
 
 - title: "Steerable Multi-Objective Group-Relative Preference Optimization with Jointly Trained Low-Rank Adapters"
-  title_el: ""
-  authors: "C. Karouzos, N. Aletras"
+  title_el: "Κατευθυνόμενη πολυκριτηριακή βελτιστοποίηση προτιμήσεων σχετική με την ομάδα, με από κοινού εκπαιδευμένους προσαρμογείς χαμηλής τάξης"
+  authors: "C. Karouzos and N. Aletras"
   year: 2027
   venue: "ICLR"
   type: conference
@@ -32,7 +32,7 @@
       url: "https://github.com/ckarouzos/lambdamix"
 
 - title: "Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior"
-  title_el: ""
+  title_el: "Η συνθετική προ-προεκπαίδευση αντέχει στην κλίμακα, αλλά όχι ως γραμματική εκ των προτέρων γνώση"
   authors: "A. Yamaguchi, T. Inaba, J. Niklaus, M. Štefánik, A. Villavicencio and N. Aletras"
   year: 2027
   venue: "ICLR"
@@ -45,7 +45,7 @@
       url: "https://huggingface.co/verify-ppt"
 
 - title: "Efficient Reasoning Training Does Not Always Harm CoT Faithfulness and Monitorability"
-  title_el: ""
+  title_el: "Η εκπαίδευση για αποδοτική συλλογιστική δεν βλάπτει πάντα την πιστότητα και τη δυνατότητα παρακολούθησης της αλυσίδας σκέψης"
   authors: "S. Lewis-Lim, X. Tan, M. Sänger, Z. Zhao and N. Aletras"
   year: 2027
   venue: "ICLR"

@@ -22,7 +22,7 @@ short_venues:
 
 # Sorting by venue: names on the left are filed under the venue on the right.
 # "Findings" and "(demo)" are recognised automatically (ACL Findings and ACL (demo) go under ACL),
-# and workshop papers are grouped together. Every other venue gets its own group.
+# and workshop papers are grouped together. Every other venue gets its own group; groups are listed alphabetically.
 venue_groups:
   "NAACL-HLT": "NAACL"
   "ACM CIKM": "CIKM"

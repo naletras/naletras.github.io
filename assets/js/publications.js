@@ -22,7 +22,7 @@
   // ---- By venue -------------------------------------------------------------
   // Built here from the by-year list. Each paper carries its venue family (ACL Findings
   // and ACL (demo) both belong to ACL) and its track (main, findings or demo).
-  // Every venue has its own group, largest first; workshop papers share one group at the end.
+  // Every venue has its own group, in alphabetical order; workshop papers share one group at the end.
   function buildVenues() {
     var view = views.venue, nav = jumps.venue;
     if (!view || !nav || view.firstChild) return;
@@ -37,7 +37,9 @@
     order.forEach(function (name) {
       if (name !== '__workshops') groups.push({ name: name, label: name, items: byName[name] });
     });
-    groups.sort(function (a, b) { return b.items.length - a.items.length || a.label.localeCompare(b.label); });
+    // alphabetical, ignoring case and leading symbols (so *SEM files under S); workshops stay last
+    var sortKey = function (g) { return g.label.replace(/^[^A-Za-z0-9\u0370-\u03FF]+/, ''); };
+    groups.sort(function (a, b) { return sortKey(a).localeCompare(sortKey(b), undefined, { sensitivity: 'base' }); });
     if (byName.__workshops) groups.push({ name: 'workshops', label: text.workshops || 'Workshops', items: byName.__workshops });
     var trackNames = { main: text.trackMain || 'Main', findings: text.trackFindings || 'Findings', demo: text.trackDemo || 'Demo' };
     groups.forEach(function (g) {

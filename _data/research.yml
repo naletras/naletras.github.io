@@ -61,6 +61,8 @@
         - "HashFormers: Towards Vocabulary-independent Pre-trained Transformers"
     - title: "Pre-training"
       title_el: "Προεκπαίδευση"
+      more:
+        - "Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior"
       papers:
         - "Enhancing Linguistic Competence of Language Models through Pre-training with Language Learning Tasks"
         - "Understanding the Role of Input Token Characters in Language Models: How Does Information Loss Affect Performance?"
@@ -69,6 +71,7 @@
     - title: "Post-training"
       title_el: "Μετεκπαίδευση"
       more:
+        - "Steerable Multi-Objective Group-Relative Preference Optimization with Jointly Trained Low-Rank Adapters"
         - "Vocabulary-level Memory Efficiency for Language Model Fine-tuning"
       papers:
         - "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates"
@@ -100,6 +103,8 @@
         - "Enhancing Logical Reasoning in Language Models via Symbolically-Guided Monte Carlo Process Supervision"
     - title: "Faithful explanations"
       title_el: "Πιστές εξηγήσεις"
+      more:
+        - "Efficient Reasoning Training Does Not Always Harm CoT Faithfulness and Monitorability"
       papers:
         - "Comparing Explanation Faithfulness between Multilingual and Monolingual Fine-tuned Language Models"
         - "Incorporating Attribution Importance for Improving Faithfulness Metrics"
