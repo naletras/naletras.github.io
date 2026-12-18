@@ -22,7 +22,7 @@
   // ---- By venue -------------------------------------------------------------
   // Built here from the by-year list. Each paper carries its venue family (ACL Findings
   // and ACL (demo) both belong to ACL) and its track (main, findings or demo).
-  // Every venue has its own group, in alphabetical order; workshop papers share one group at the end.
+  // Every venue has its own group; workshop papers share one group. Groups are listed by area.
   function buildVenues() {
     var view = views.venue, nav = jumps.venue;
     if (!view || !nav || view.firstChild) return;
@@ -37,16 +37,52 @@
     order.forEach(function (name) {
       if (name !== '__workshops') groups.push({ name: name, label: name, items: byName[name] });
     });
-    // alphabetical, ignoring case and leading symbols (so *SEM files under S); workshops stay last
+    // Venues are listed by area (venue_areas in _data/publications_settings.yml), in the order
+    // written there. Anything not named goes to "Other", alphabetically, with the Workshops
+    // group; in "Other", venues with one paper come last and are folded in the side list.
+    var cfg = { areas: [], short: {} };
+    try { cfg = JSON.parse(document.getElementById('pub-venue-areas').textContent) || cfg; } catch (e) {}
+    var areas = cfg.areas || [], shortNames = cfg.short || {};
+    var otherTitle = nav.getAttribute('data-other') || 'Other';
     var sortKey = function (g) { return g.label.replace(/^[^A-Za-z0-9\u0370-\u03FF]+/, ''); };
-    groups.sort(function (a, b) { return sortKey(a).localeCompare(sortKey(b), undefined, { sensitivity: 'base' }); });
-    if (byName.__workshops) groups.push({ name: 'workshops', label: text.workshops || 'Workshops', items: byName.__workshops });
+    if (byName.__workshops) groups.push({ name: 'workshops', label: text.workshops || 'Workshops', items: byName.__workshops, workshops: true });
+    groups.forEach(function (g) {
+      g.area = areas.length; g.rank = 0;
+      for (var a = 0; a < areas.length && !g.workshops; a++) {
+        var at = (areas[a].venues || []).indexOf(g.name);
+        if (at !== -1) { g.area = a; g.rank = at; break; }
+      }
+      g.areaTitle = g.area < areas.length ? areas[g.area].title : otherTitle;
+      g.folded = g.area === areas.length && g.items.length === 1 && !g.workshops;
+    });
+    groups.sort(function (a, b) {
+      return a.area - b.area || (a.folded - b.folded) || (a.workshops ? 1 : 0) - (b.workshops ? 1 : 0) || a.rank - b.rank ||
+             sortKey(a).localeCompare(sortKey(b), undefined, { sensitivity: 'base' });
+    });
+    var single = groups.filter(function (g) { return g.folded; });
+    var rest = document.createElement('div');   // the folded links, opened by the "More venues" button
+    rest.className = 'jump__rest';
+    rest.id = 'jump-venue-rest';
+    rest.hidden = true;
+    var lastArea = -1;
     var trackNames = { main: text.trackMain || 'Main', findings: text.trackFindings || 'Findings', demo: text.trackDemo || 'Demo' };
     groups.forEach(function (g) {
+      if (g.area !== lastArea) {   // a new area: its name above the venues, in the page and in the side list
+        lastArea = g.area;
+        var areaLabel = document.createElement('p');
+        areaLabel.className = 'pub-area';
+        areaLabel.textContent = g.areaTitle;
+        view.appendChild(areaLabel);
+        var areaNav = document.createElement('strong');
+        areaNav.className = 'jump__area';
+        areaNav.textContent = g.areaTitle;
+        nav.appendChild(areaNav);
+      }
       var id = 'v-' + g.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       var section = document.createElement('section');
       section.className = 'pub-group';
       section.setAttribute('aria-labelledby', id);
+      section.setAttribute('data-area', g.areaTitle);
       var h = document.createElement('h2');
       h.className = 'pub-group__title';
       h.id = id;
@@ -90,9 +126,24 @@
 
       var link = document.createElement('a');
       link.href = '#' + id;
-      link.textContent = g.label;
-      nav.appendChild(link);
+      link.textContent = shortNames[g.label] || g.label;
+      if (shortNames[g.label]) link.title = g.label;
+      (g.folded ? rest : nav).appendChild(link);
     });
+    if (single.length) {
+      var more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'jump__more';
+      more.setAttribute('aria-expanded', 'false');
+      more.setAttribute('aria-controls', rest.id);
+      more.textContent = nav.getAttribute('data-more') || 'More venues';
+      more.addEventListener('click', function () {
+        rest.hidden = !rest.hidden;
+        more.setAttribute('aria-expanded', rest.hidden ? 'false' : 'true');
+      });
+      nav.appendChild(more);
+      nav.appendChild(rest);
+    }
   }
 
   // ---- By theme -------------------------------------------------------------
@@ -177,7 +228,12 @@
   function setActive(id) {
     var links = jumps[current].querySelectorAll('a');
     for (var i = 0; i < links.length; i++) {
-      if (links[i].getAttribute('href') === '#' + id) { links[i].setAttribute('aria-current', 'true'); }
+      if (links[i].getAttribute('href') === '#' + id) {
+        links[i].setAttribute('aria-current', 'true');
+        // a folded venue that becomes current opens the fold
+        var fold = links[i].parentNode;
+        if (fold.className === 'jump__rest' && fold.hidden) { fold.hidden = false; fold.previousSibling.setAttribute('aria-expanded', 'true'); }
+      }
       else { links[i].removeAttribute('aria-current'); }
     }
     if (select) select.value = id || '';
@@ -218,13 +274,20 @@
 
   function fillSelect() {
     if (!select) return;
-    select.length = 1;
+    while (select.children.length > 1) select.removeChild(select.lastChild);
+    var box = select, boxArea = null;
     visibleGroups().forEach(function (g) {
       var h = g.querySelector('.pub-group__title');
+      var area = g.getAttribute('data-area');   // by venue: venues sit under their area
+      if (area !== boxArea) {
+        boxArea = area;
+        box = select;
+        if (area) { box = document.createElement('optgroup'); box.label = area; select.appendChild(box); }
+      }
       var opt = document.createElement('option');
       opt.value = h.id;
       opt.textContent = h.firstChild.textContent.trim();
-      select.appendChild(opt);
+      box.appendChild(opt);
     });
   }
 
@@ -247,6 +310,12 @@
       var count = groups[g].querySelector('.pub-group__count');
       if (count) count.textContent = papers(shown);
       total += shown;
+    }
+    var labels = views[current].querySelectorAll('.pub-area');
+    for (var l = 0; l < labels.length; l++) {
+      var any = false;
+      for (var n = labels[l].nextElementSibling; n && n.className !== 'pub-area'; n = n.nextElementSibling) { if (!n.hidden) { any = true; break; } }
+      labels[l].hidden = !any;
     }
     empty.hidden = total > 0;
     jumps[current].hidden = !!needle;

@@ -41,7 +41,7 @@
     </nav>
 
     {%- comment %} Filled in by assets/js/publications.js, which also builds the by-venue list. {% endcomment %}
-    <nav class="jump" id="jump-venue" aria-label="{{ t.jump_venue }}" hidden></nav>
+    <nav class="jump jump--areas" id="jump-venue" aria-label="{{ t.jump_venue }}" data-more="{{ t.more_venues }}" data-other="{{ t.theme_other }}" hidden></nav>
     <nav class="jump" id="jump-theme" aria-label="{{ t.jump_theme }}" hidden></nav>
 
     <div class="side__profiles">
@@ -92,6 +92,13 @@
     <div id="pub-by-theme" data-view="theme" hidden></div>
     {%- comment %} Themes and their papers (from _data/publication_themes.yml), for "Sort by theme".
         A theme with home_theme takes its subthemes from the front-page list in _data/research.yml. {% endcomment %}
+    {%- comment %} Areas for "Sort by venue" (venue_areas and venue_side_labels in _data/publications_settings.yml). {% endcomment %}
+    <script type="application/json" id="pub-venue-areas">{"short": {{ site.data.publications_settings.venue_side_labels | default: empty | jsonify }}, "areas": [
+      {%- for va in site.data.publications_settings.venue_areas -%}
+        {%- assign va_title = va.title -%}{%- if lang == "el" and va.title_el %}{% assign va_title = va.title_el %}{% endif -%}
+        {"title": {{ va_title | jsonify }}, "venues": {{ va.venues | jsonify }}}{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    ]}</script>
     <script type="application/json" id="pub-themes">[
       {%- for pt in site.data.publication_themes -%}
         {%- assign th_title = pt.title -%}{%- if lang == "el" and pt.title_el %}{% assign th_title = pt.title_el %}{% endif -%}

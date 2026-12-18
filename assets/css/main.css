@@ -142,6 +142,17 @@ strong { font-weight: 600; }
 .lede { margin: 0 0 12px; }
 .jump { display: flex; flex-wrap: wrap; gap: 2px 14px; }
 .jump a { padding: 4px 0; }
+/* By venue: area names (NLP, ML & AI, …) above their venues, in the side list and in the page */
+.jump__area { flex-basis: 100%; margin-top: 12px; font-weight: 600; color: var(--ink); }
+.jump__area:first-child { margin-top: 0; }
+.pub-area { margin: 12px 0 14px; color: var(--muted); font-weight: 600; }
+.pub-area:first-child { margin-top: 0; }
+/* "More venues": folds the venues with a single paper */
+.jump__more { flex-basis: 100%; display: flex; align-items: center; gap: 6px; margin-top: 6px; padding: 6px 0; border: 0; background: none; font: inherit; color: var(--muted); text-align: left; cursor: pointer; }
+.jump__more::after { content: ""; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+.jump__more[aria-expanded="true"]::after { transform: translateY(1px) rotate(-135deg); }
+.jump__more:hover { color: var(--ink); }
+.jump__rest { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 2px 14px; }
 
 /* ---- Lists of links with icons (contact, profiles) ---- */
 .links { list-style: none; margin: 0; padding: 0; }

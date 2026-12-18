@@ -22,7 +22,32 @@ short_venues:
 
 # Sorting by venue: names on the left are filed under the venue on the right.
 # "Findings" and "(demo)" are recognised automatically (ACL Findings and ACL (demo) go under ACL),
-# and workshop papers are grouped together. Every other venue gets its own group; groups are listed alphabetically.
+# and workshop papers are grouped together. Every other venue gets its own group.
+# Sorting by venue: venues are listed by area, in the order written here.
+# A venue not named under any area goes to "Other" (alphabetical), together with the
+# Workshops group; in "Other", venues with a single paper are folded under "More venues".
+# title_el is the Greek heading.
+venue_areas:
+  - title: "NLP"
+    title_el: "Επεξεργασία Φυσικής Γλώσσας"
+    venues: ["ACL", "EMNLP", "NAACL", "EACL", "AACL", "COLING", "TACL", "CL", "COLM", "*SEM", "IWCS", "EAMT"]
+  - title: "ML & AI"
+    title_el: "Μηχανική Μάθηση & Τεχνητή Νοημοσύνη"
+    venues: ["ICLR", "ICML", "TMLR", "AAAI"]
+  - title: "Web & IR"
+    title_el: "Παγκόσμιος Ιστός & Ανάκτηση Πληροφορίας"
+    venues: ["SIGIR", "WWW", "CIKM", "ECIR", "ACM WebSci", "ACM HyperText", "IEEE/ACM JCDL", "TPDL"]
+
+# Shorter names for the venue links in the side column (the headings keep the full name).
+venue_side_labels:
+  "ACM WebSci": "WebSci"
+  "ACM HyperText": "HyperText"
+  "IEEE/ACM JCDL": "JCDL"
+  "ACM JOCCH": "JOCCH"
+  "PeerJ Computer Science": "PeerJ"
+  "Expert Systems with Applications": "ESWA"
+  "Journal of Political Marketing": "JPM"
+
 venue_groups:
   "NAACL-HLT": "NAACL"
   "ACM CIKM": "CIKM"
