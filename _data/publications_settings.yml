@@ -30,7 +30,7 @@ short_venues:
 venue_areas:
   - title: "NLP"
     title_el: "Επεξεργασία Φυσικής Γλώσσας"
-    venues: ["ACL", "EMNLP", "NAACL", "EACL", "AACL", "COLING", "TACL", "CL", "COLM", "*SEM", "IWCS", "EAMT"]
+    venues: ["ACL", "EMNLP", "TACL", "NAACL", "CL", "COLM", "EACL", "AACL", "COLING", "*SEM", "IWCS", "EAMT"]
   - title: "ML & AI"
     title_el: "Μηχανική Μάθηση & Τεχνητή Νοημοσύνη"
     venues: ["ICLR", "ICML", "TMLR", "AAAI"]
