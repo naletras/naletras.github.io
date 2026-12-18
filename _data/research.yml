@@ -61,9 +61,8 @@
         - "HashFormers: Towards Vocabulary-independent Pre-trained Transformers"
     - title: "Pre-training"
       title_el: "Προεκπαίδευση"
-      more:
-        - "Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior"
       papers:
+        - "Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior"
         - "Enhancing Linguistic Competence of Language Models through Pre-training with Language Learning Tasks"
         - "Understanding the Role of Input Token Characters in Language Models: How Does Information Loss Affect Performance?"
         - "How does the pre-training objective affect what large language models learn about linguistic properties?"
@@ -71,9 +70,9 @@
     - title: "Post-training"
       title_el: "Μετεκπαίδευση"
       more:
-        - "Steerable Multi-Objective Group-Relative Preference Optimization with Jointly Trained Low-Rank Adapters"
         - "Vocabulary-level Memory Efficiency for Language Model Fine-tuning"
       papers:
+        - "Steerable Multi-Objective Group-Relative Preference Optimization with Jointly Trained Low-Rank Adapters"
         - "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates"
         - "An Empirical Study on Preference Tuning Generalization and Diversity Under Domain Shift"
         - "On Effectiveness and Efficiency of Agentic Tool-calling and RL Training"
