@@ -93,7 +93,7 @@
     {%- comment %} Themes and their papers (from _data/publication_themes.yml), for "Sort by theme".
         A theme with home_theme takes its subthemes from the front-page list in _data/research.yml. {% endcomment %}
     {%- comment %} Areas for "Sort by venue" (venue_areas and venue_side_labels in _data/publications_settings.yml). {% endcomment %}
-    <script type="application/json" id="pub-venue-areas">{"short": {{ site.data.publications_settings.venue_side_labels | default: empty | jsonify }}, "areas": [
+    <script type="application/json" id="pub-venue-areas">{"short": {{ site.data.publications_settings.venue_side_labels | default: empty | jsonify }}, "otherShown": {{ site.data.publications_settings.venue_other_shown | default: empty | jsonify }}, "areas": [
       {%- for va in site.data.publications_settings.venue_areas -%}
         {%- assign va_title = va.title -%}{%- if lang == "el" and va.title_el %}{% assign va_title = va.title_el %}{% endif -%}
         {"title": {{ va_title | jsonify }}, "venues": {{ va.venues | jsonify }}}{% unless forloop.last %},{% endunless %}

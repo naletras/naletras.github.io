@@ -38,11 +38,11 @@
       if (name !== '__workshops') groups.push({ name: name, label: name, items: byName[name] });
     });
     // Venues are listed by area (venue_areas in _data/publications_settings.yml), in the order
-    // written there. Anything not named goes to "Other", alphabetically, with the Workshops
-    // group; in "Other", venues with one paper come last and are folded in the side list.
+    // written there. Anything not named goes to "Other" with the Workshops group; there, the
+    // venues named in venue_other_shown show first and the rest are folded in the side list.
     var cfg = { areas: [], short: {} };
     try { cfg = JSON.parse(document.getElementById('pub-venue-areas').textContent) || cfg; } catch (e) {}
-    var areas = cfg.areas || [], shortNames = cfg.short || {};
+    var areas = cfg.areas || [], shortNames = cfg.short || {}, otherShown = cfg.otherShown || [];
     var otherTitle = nav.getAttribute('data-other') || 'Other';
     var sortKey = function (g) { return g.label.replace(/^[^A-Za-z0-9\u0370-\u03FF]+/, ''); };
     if (byName.__workshops) groups.push({ name: 'workshops', label: text.workshops || 'Workshops', items: byName.__workshops, workshops: true });
@@ -53,7 +53,8 @@
         if (at !== -1) { g.area = a; g.rank = at; break; }
       }
       g.areaTitle = g.area < areas.length ? areas[g.area].title : otherTitle;
-      g.folded = g.area === areas.length && g.items.length === 1 && !g.workshops;
+      if (g.area === areas.length && otherShown.indexOf(g.name) !== -1) g.rank = otherShown.indexOf(g.name);
+      g.folded = g.area === areas.length && !g.workshops && otherShown.indexOf(g.name) === -1;
     });
     groups.sort(function (a, b) {
       return a.area - b.area || (a.folded - b.folded) || (a.workshops ? 1 : 0) - (b.workshops ? 1 : 0) || a.rank - b.rank ||

@@ -147,7 +147,7 @@ strong { font-weight: 600; }
 .jump__area:first-child { margin-top: 0; }
 .pub-area { margin: 12px 0 14px; color: var(--muted); font-weight: 600; }
 .pub-area:first-child { margin-top: 0; }
-/* "More venues": folds the venues with a single paper */
+/* "More venues": folds the less central venues in Other */
 .jump__more { flex-basis: 100%; display: flex; align-items: center; gap: 6px; margin-top: 6px; padding: 6px 0; border: 0; background: none; font: inherit; color: var(--muted); text-align: left; cursor: pointer; }
 .jump__more::after { content: ""; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); }
 .jump__more[aria-expanded="true"]::after { transform: translateY(1px) rotate(-135deg); }

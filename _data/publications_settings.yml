@@ -24,8 +24,8 @@ short_venues:
 # "Findings" and "(demo)" are recognised automatically (ACL Findings and ACL (demo) go under ACL),
 # and workshop papers are grouped together. Every other venue gets its own group.
 # Sorting by venue: venues are listed by area, in the order written here.
-# A venue not named under any area goes to "Other" (alphabetical), together with the
-# Workshops group; in "Other", venues with a single paper are folded under "More venues".
+# A venue not named under any area goes to "Other", together with the Workshops group
+# (see venue_other_shown below for which of them show and which are folded).
 # title_el is the Greek heading.
 venue_areas:
   - title: "NLP"
@@ -36,7 +36,11 @@ venue_areas:
     venues: ["ICLR", "ICML", "TMLR", "AAAI"]
   - title: "Web & IR"
     title_el: "Παγκόσμιος Ιστός & Ανάκτηση Πληροφορίας"
-    venues: ["SIGIR", "WWW", "CIKM", "ECIR", "ACM WebSci", "ACM HyperText", "IEEE/ACM JCDL", "TPDL"]
+    venues: ["SIGIR", "WWW", "CIKM", "ECIR", "JASIST", "ACM WebSci", "ACM HyperText", "IEEE/ACM JCDL", "TPDL"]
+
+# The venues shown under "Other" in the side list, in this order; the Workshops group
+# follows them. Every other venue in "Other" is folded under "More venues".
+venue_other_shown: ["PLOS ONE", "PeerJ Computer Science"]
 
 # Shorter names for the venue links in the side column (the headings keep the full name).
 venue_side_labels:
