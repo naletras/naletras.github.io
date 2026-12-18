@@ -42,7 +42,7 @@
     {%- endif %}
     {%- if pub.pdf or pub.links %}
     <span class="pub__links">
-      {%- if pub.pdf %}<a href="{{ pub.pdf }}">{% include icon.html name="pdf" px=15 %}<span>PDF</span></a>{% endif -%}
+      {%- if pub.pdf %}<a class="pub__pdf" href="{{ pub.pdf }}">{% include icon.html name="pdf" px=15 %}<span>PDF</span></a>{% endif -%}
       {%- for l in pub.links -%}
         {%- assign lab = l.label | downcase -%}
         {%- if lab contains "code" %}{% assign ic = "code" %}{% elsif lab contains "data" %}{% assign ic = "data" %}{% elsif lab contains "model" %}{% assign ic = "models" %}{% elsif lab contains "demo" %}{% assign ic = "demo" %}{% elsif l.url contains "huggingface.co/datasets" %}{% assign ic = "data" %}{% elsif l.url contains "huggingface.co" %}{% assign ic = "models" %}{% else %}{% assign ic = "link" %}{% endif -%}

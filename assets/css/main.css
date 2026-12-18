@@ -41,6 +41,8 @@
   --quote: #33333A;
   --hover: var(--hover);
   --bar: rgba(255, 255, 255, .97);
+  --link-paper: #E07A5F;    /* PDF icon on Publications */
+  --link-use: #4F9D8F;      /* code, models, data and demo icons */
   --page: #EDEDF0;          /* the current page's pastel; each page sets its own (see _layouts/default.html) */
   --side: 320px;
   --measure: 700px;
@@ -253,6 +255,9 @@ a.pub__title:hover { text-decoration: underline; text-decoration-color: var(--in
 .pub__award { display: flex; align-items: center; gap: 6px; margin-top: 2px; font-size: 14.5px; }
 .pub__links { display: flex; flex-wrap: wrap; gap: 0 18px; font-size: 14.5px; }
 .pub__links a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 0; text-decoration: none; }
+/* Two icon colours: the paper itself (PDF), and what comes with it (code, models, data, demo) */
+.pub__links .icon { color: var(--link-use); }
+.pub__links .pub__pdf .icon { color: var(--link-paper); }
 .pub__links a:hover span { text-decoration: underline; text-decoration-color: var(--ink); }
 .pub__venue { flex: 0 0 150px; color: var(--muted); }
 
@@ -414,6 +419,8 @@ html.dark {
   --quote: #D6D3E0;
   --hover: rgba(255, 255, 255, .5);
   --bar: rgba(22, 21, 27, .97);
+  --link-paper: #F0997B;
+  --link-use: #6FC0B1;
 }
 html.dark body { --page: var(--page-dark, #2C2B35) !important; }
 html.dark .site-nav a, html.dark .tokens a { --tone: var(--tone-dark, #282731) !important; }
