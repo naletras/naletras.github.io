@@ -95,6 +95,8 @@
   subthemes:
     - title: "Reasoning"
       title_el: "Συλλογιστική"
+      more:
+        - "Efficient Reasoning Training Does Not Always Harm CoT Faithfulness and Monitorability"
       papers:
         - "Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models"
         - "Fundamental Reasoning Paradigms Induce Out-of-Domain Generalization in Language Models"
@@ -103,9 +105,8 @@
         - "Enhancing Logical Reasoning in Language Models via Symbolically-Guided Monte Carlo Process Supervision"
     - title: "Faithful explanations"
       title_el: "Πιστές εξηγήσεις"
-      more:
-        - "Efficient Reasoning Training Does Not Always Harm CoT Faithfulness and Monitorability"
       papers:
+        - "Efficient Reasoning Training Does Not Always Harm CoT Faithfulness and Monitorability"
         - "Comparing Explanation Faithfulness between Multilingual and Monolingual Fine-tuned Language Models"
         - "Incorporating Attribution Importance for Improving Faithfulness Metrics"
         - "An Empirical Study on Explanations in Out-of-Domain Settings"

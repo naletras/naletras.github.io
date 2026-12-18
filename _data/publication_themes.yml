@@ -18,6 +18,7 @@
   title_el: "Αποδοτικά γλωσσικά μοντέλα"
   home_theme: "Efficient language models"
   papers:
+    - "Efficient Reasoning Training Does Not Always Harm CoT Faithfulness and Monitorability"
     - "Improving Efficiency of Ternary Large Language Models through Pruning"
     - "Deconstructing Attention: Investigating Design Principles for Effective Language Modeling"
     - "Pit One Against Many: Leveraging Attention-head Embeddings for Parameter-efficient Multi-head Attention"
