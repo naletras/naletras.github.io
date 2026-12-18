@@ -23,7 +23,8 @@
 {%- endunless %}
 {% include seo.html %}
 <link rel="preload" href="{{ '/assets/fonts/karla-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+{%- comment %} ?v= changes with every build, so a page never runs an older or newer copy of its styles and scripts than the one it was built with. {% endcomment %}
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
 <link rel="icon" type="image/png" sizes="16x16" href="{{ '/images/favicon-16x16.png' | relative_url }}">

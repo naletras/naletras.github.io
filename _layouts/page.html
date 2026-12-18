@@ -39,5 +39,5 @@ layout: default
   </div>
 </div>
 {%- if page.routes %}
-<script src="{{ '/assets/js/join.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/join.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 {%- endif %}
