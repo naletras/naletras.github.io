@@ -33,7 +33,7 @@ venue_areas:
     venues: ["ACL", "EMNLP", "TACL", "NAACL", "CL", "COLM", "EACL", "AACL", "COLING", "*SEM", "IWCS", "EAMT"]
   - title: "ML & AI"
     title_el: "Μηχανική Μάθηση & Τεχνητή Νοημοσύνη"
-    venues: ["ICLR", "ICML", "TMLR", "AAAI"]
+    venues: ["ICLR", "ICML", "TMLR", "AAAI", "Pattern Recognition"]
   - title: "Web & IR"
     title_el: "Παγκόσμιος Ιστός & Ανάκτηση Πληροφορίας"
     venues: ["SIGIR", "WWW", "CIKM", "ECIR", "JASIST", "ACM WebSci", "ACM HyperText", "IEEE/ACM JCDL", "TPDL"]
